@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+data/runs/
+.pytest_cache/
+*.bak
+judge_gap/misses.csv
+roles/items.jsonl

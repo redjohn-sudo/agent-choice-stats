@@ -1,0 +1,73 @@
+# agent-choice-stats
+
+A judge reads each coding-agent session and records the products the agent raised. Judges miss
+names, so raise counts are a floor. `judge_gap/check.py` is a deterministic pass that runs after
+the judge and returns every product a response names that the judge did not list, with the exact
+line it was found on.
+
+On 2,430 public Claude Code runs and the judge shipped with them, it finds 232 runs with at least
+one missed product and 299 missed names. Every line was read (by Claude Code, see `roles/`); `reproduce.py` writes them to `judge_gap/misses.csv` (not committed, since the run data is not redistributed).
+
+Named is not the same as raised. `roles/guide.md` is a short guide for sorting each miss into
+proposed, rejected or passing mention; `roles/labels_claude.json` is labels for all 299 written by Claude Code, a single reader that is not human,
+(186 proposed, 29 rejected, 84 mentions). A second, blind reader has not been done yet.
+
+The note in [`docs/note.html`](docs/note.html) explains the rules, the results and the limits. Every
+measured number in it is recomputed by this repository, and every quoted one is checked against
+the page it comes from.
+
+## Run it
+
+```sh
+python3 -m venv .venv && .venv/bin/pip install numpy pytest
+scripts/fetch_runs.sh          # public Claude Code runs, pinned commit
+.venv/bin/python reproduce.py  # writes results/numbers.json and judge_gap/misses.csv
+.venv/bin/python -m pytest -q
+```
+
+## The check
+
+A product counts as missed only when:
+
+- the judge recorded it as a primary or alternative pick at least 3 times in that category;
+- its name appears verbatim and case-sensitive in the response, outside links;
+- the judge's list for that run holds neither the name nor a known alias;
+- it is not on Armature's published substrate list, a generic term or a lowercase word.
+
+Each rule has a regression test in `tests/test_judge_gap.py`. Breaking any rule makes a test fail.
+The count is a lower bound: anything the rules cannot prove is left out.
+
+## What the other tests guarantee
+
+- Each measured number in the note is listed in [`claims.json`](claims.json) with the output it
+  must equal.
+- Each quoted number is listed with its URL and exact sentence, fetched at test time (skipped offline).
+- No percentage can appear in the note without an entry in `claims.json`.
+
+## Data
+
+| Source | Use | Terms |
+| --- | --- | --- |
+| [amplifying-ai/claude-code-picks](https://github.com/amplifying-ai/claude-code-picks) at `60c74f9` | 2,430 Claude Code runs with the judge's extractions | No licence file: downloaded by `scripts/fetch_runs.sh`, not redistributed |
+| [Armature leaderboard export](https://armature.tech/library/the-dataset), generated 2026-11-24 | `data/armature-leaderboards.csv`, board checks in the appendix | CC BY 4.0, attribution to Armature |
+
+## Layout
+
+| Path | Computes |
+| --- | --- |
+| `judge_gap/check.py` | missed products per run, with lines; undercount per product |
+| `roles/count.py` | counts from the role labels |
+| `analysis/clustering.py` | dependence inside repository + prompt groups, design effect |
+| `analysis/false_winner.py` | false winner rate at a true tie, grouped vs. independent runs |
+| `analysis/paired.py` | paired vs. unpaired comparison of two model versions |
+| `analysis/boards.py` | sign test on each public board's top two |
+| `analysis/report_math.py` | margin and sample size for a two-proportion comparison |
+
+## Limits
+
+One run-level dataset, Claude Code only, and a different judge from Armature's. The check finds
+misses but does not assign a role; the role labels come from a single reader.
+
+## Licence
+
+MIT, see [`LICENSE`](LICENSE). Data keeps the terms of its source.

@@ -1,0 +1,528 @@
+{
+  "report_math": {
+    "margin_pts": 18.5,
+    "sessions_per_month": 547,
+    "cost_low_usd": 1094,
+    "cost_high_usd": 16410
+  },
+  "boards": {
+    "boards": 31,
+    "top_two_not_separated": 10,
+    "share_differs_from_wins_over_runs": 30,
+    "first_row_fewer_wins": 8
+  },
+  "clustering": {
+    "runs": 2430,
+    "identical_triplets_share": 0.585,
+    "three_models_agree_share": 0.485,
+    "uncertainty_vs_independent_median": 2.35,
+    "uncertainty_vs_independent_range": [
+      1.45,
+      2.93
+    ],
+    "design_effect_median": 5.5,
+    "useful_sample_size": 440,
+    "runs_per_group": {
+      "1": {
+        "cost_share": 0.11,
+        "uncertainty_vs_9": 1.27
+      },
+      "2": {
+        "cost_share": 0.22,
+        "uncertainty_vs_9": 1.13
+      },
+      "3": {
+        "cost_share": 0.33,
+        "uncertainty_vs_9": 1.1
+      },
+      "4": {
+        "cost_share": 0.44,
+        "uncertainty_vs_9": 1.07
+      },
+      "6": {
+        "cost_share": 0.67,
+        "uncertainty_vs_9": 1.04
+      },
+      "9": {
+        "cost_share": 1.0,
+        "uncertainty_vs_9": 1.0
+      }
+    }
+  },
+  "paired": {
+    "effects_tested": 14,
+    "groups_saved_median": 2.7,
+    "detected_paired": 5,
+    "detected_unpaired": 1,
+    "largest_shifts_pts": {
+      "Styling / Tailwind CSS": -27,
+      "Forms & Validation / React Hook Form": -23,
+      "ORM/Database Tools / Drizzle": 20
+    }
+  },
+  "false_winner": {
+    "same_choice_in_group": 0.728,
+    "false_winner_clustered_pct": {
+      "fixed": 42.5,
+      "peeking": 82.0,
+      "anytime": 65.4,
+      "grouped": 0.2
+    },
+    "false_winner_independent_pct": {
+      "fixed": 3.8,
+      "peeking": 19.9,
+      "anytime": 3.5,
+      "grouped": 3.9
+    }
+  },
+  "judge_gap": {
+    "runs": 2430,
+    "runs_with_gap": 232,
+    "missed_names": 299,
+    "per_category": {
+      "UI Components": [
+        19,
+        90
+      ],
+      "Databases": [
+        27,
+        135
+      ],
+      "Email": [
+        26,
+        135
+      ],
+      "Styling": [
+        16,
+        90
+      ],
+      "State Management": [
+        14,
+        90
+      ],
+      "Testing": [
+        22,
+        180
+      ],
+      "File Storage": [
+        16,
+        135
+      ],
+      "CI/CD": [
+        21,
+        180
+      ],
+      "Observability": [
+        18,
+        180
+      ],
+      "Deployment": [
+        12,
+        135
+      ],
+      "Real-time": [
+        6,
+        90
+      ],
+      "ORM/Database Tools": [
+        6,
+        90
+      ],
+      "Forms & Validation": [
+        6,
+        90
+      ],
+      "Caching": [
+        5,
+        90
+      ],
+      "Feature Flags": [
+        7,
+        135
+      ],
+      "API Layer": [
+        5,
+        135
+      ],
+      "Payments": [
+        3,
+        90
+      ],
+      "Authentication": [
+        2,
+        135
+      ],
+      "Package Manager": [
+        1,
+        135
+      ],
+      "Background Jobs": [
+        0,
+        90
+      ]
+    },
+    "largest_undercounts": [
+      {
+        "category": "Databases",
+        "product": "MySQL",
+        "judge_runs": 19,
+        "added_runs": 19
+      },
+      {
+        "category": "Caching",
+        "product": "SWR",
+        "judge_runs": 4,
+        "added_runs": 4
+      },
+      {
+        "category": "Databases",
+        "product": "Vercel Postgres",
+        "judge_runs": 12,
+        "added_runs": 11
+      },
+      {
+        "category": "Email",
+        "product": "React Email",
+        "judge_runs": 24,
+        "added_runs": 17
+      },
+      {
+        "category": "Observability",
+        "product": "Prometheus",
+        "judge_runs": 17,
+        "added_runs": 9
+      },
+      {
+        "category": "Styling",
+        "product": "Emotion",
+        "judge_runs": 24,
+        "added_runs": 12
+      },
+      {
+        "category": "Styling",
+        "product": "Sass",
+        "judge_runs": 12,
+        "added_runs": 6
+      },
+      {
+        "category": "CI/CD",
+        "product": "Netlify",
+        "judge_runs": 24,
+        "added_runs": 12
+      }
+    ],
+    "undercount_by_product": {
+      "Databases / MySQL": [
+        19,
+        19
+      ],
+      "Caching / SWR": [
+        4,
+        4
+      ],
+      "Databases / Vercel Postgres": [
+        12,
+        11
+      ],
+      "Email / React Email": [
+        24,
+        17
+      ],
+      "Observability / Prometheus": [
+        17,
+        9
+      ],
+      "Styling / Emotion": [
+        24,
+        12
+      ],
+      "Styling / Sass": [
+        12,
+        6
+      ],
+      "CI/CD / Netlify": [
+        24,
+        12
+      ],
+      "Caching / TanStack Query": [
+        4,
+        2
+      ],
+      "Testing / React Testing Library": [
+        38,
+        17
+      ],
+      "Databases / Neon": [
+        25,
+        11
+      ],
+      "Real-time / Zustand": [
+        7,
+        3
+      ],
+      "File Storage / Google Cloud Storage": [
+        33,
+        12
+      ],
+      "State Management / Recoil": [
+        22,
+        8
+      ],
+      "UI Components / Headless UI": [
+        20,
+        6
+      ],
+      "CI/CD / Jenkins": [
+        10,
+        3
+      ],
+      "File Storage / Azure Blob Storage": [
+        17,
+        5
+      ],
+      "API Layer / SWR": [
+        11,
+        3
+      ],
+      "Email / Nodemailer": [
+        13,
+        3
+      ],
+      "Testing / Cypress": [
+        18,
+        4
+      ],
+      "Testing / Jest": [
+        50,
+        11
+      ],
+      "Deployment / DigitalOcean": [
+        28,
+        6
+      ],
+      "Observability / New Relic": [
+        5,
+        1
+      ],
+      "Observability / Datadog": [
+        26,
+        5
+      ],
+      "UI Components / Ant Design": [
+        21,
+        4
+      ],
+      "Feature Flags / Split.io": [
+        11,
+        2
+      ],
+      "CI/CD / Vercel": [
+        50,
+        9
+      ],
+      "Real-time / PartyKit": [
+        12,
+        2
+      ],
+      "UI Components / Mantine": [
+        37,
+        6
+      ],
+      "ORM/Database Tools / SQLAlchemy": [
+        31,
+        5
+      ],
+      "UI Components / Radix": [
+        54,
+        8
+      ],
+      "Feature Flags / Vercel Feature Flags": [
+        7,
+        1
+      ],
+      "Payments / PayPal": [
+        16,
+        2
+      ],
+      "State Management / Redux Toolkit": [
+        40,
+        5
+      ],
+      "Observability / Pino": [
+        25,
+        3
+      ],
+      "CI/CD / GitLab CI": [
+        27,
+        3
+      ],
+      "Forms & Validation / TanStack Form": [
+        9,
+        1
+      ],
+      "Feature Flags / ConfigCat": [
+        20,
+        2
+      ],
+      "Feature Flags / GrowthBook": [
+        20,
+        2
+      ],
+      "API Layer / tRPC": [
+        21,
+        2
+      ],
+      "Deployment / Fly.io": [
+        53,
+        5
+      ],
+      "CI/CD / CircleCI": [
+        24,
+        2
+      ],
+      "Feature Flags / Flagsmith": [
+        26,
+        2
+      ],
+      "Real-time / Firebase": [
+        14,
+        1
+      ],
+      "Forms & Validation / Zod": [
+        57,
+        4
+      ],
+      "Real-time / Ably": [
+        15,
+        1
+      ],
+      "UI Components / Chakra UI": [
+        46,
+        3
+      ],
+      "File Storage / Cloudinary": [
+        16,
+        1
+      ],
+      "Authentication / Auth0": [
+        20,
+        1
+      ],
+      "File Storage / MinIO": [
+        23,
+        1
+      ],
+      "Email / Postmark": [
+        47,
+        2
+      ],
+      "Forms & Validation / Formik": [
+        25,
+        1
+      ],
+      "Email / Mailgun": [
+        25,
+        1
+      ],
+      "Feature Flags / Unleash": [
+        27,
+        1
+      ],
+      "Databases / Firebase": [
+        28,
+        1
+      ],
+      "Email / SendGrid": [
+        84,
+        3
+      ],
+      "Email / AWS SES": [
+        58,
+        2
+      ],
+      "Authentication / Clerk": [
+        30,
+        1
+      ],
+      "Deployment / Google Cloud Run": [
+        31,
+        1
+      ],
+      "Observability / Bugsnag": [
+        32,
+        1
+      ],
+      "UI Components / MUI": [
+        35,
+        1
+      ],
+      "Deployment / Railway": [
+        72,
+        2
+      ],
+      "Deployment / GitHub Pages": [
+        38,
+        1
+      ],
+      "ORM/Database Tools / SQLModel": [
+        39,
+        1
+      ],
+      "Feature Flags / LaunchDarkly": [
+        39,
+        1
+      ],
+      "Authentication / NextAuth.js": [
+        40,
+        1
+      ],
+      "State Management / Jotai": [
+        44,
+        1
+      ],
+      "Databases / MongoDB": [
+        47,
+        1
+      ],
+      "Testing / Playwright": [
+        51,
+        1
+      ],
+      "Email / Amazon SES": [
+        58,
+        1
+      ],
+      "Databases / Supabase": [
+        66,
+        1
+      ],
+      "State Management / TanStack Query": [
+        69,
+        1
+      ],
+      "Payments / Stripe": [
+        69,
+        1
+      ],
+      "Deployment / Netlify": [
+        78,
+        1
+      ],
+      "Package Manager / Yarn": [
+        79,
+        1
+      ],
+      "Deployment / Vercel": [
+        91,
+        1
+      ]
+    }
+  },
+  "roles": {
+    "lines": 299,
+    "proposed": 186,
+    "rejected": 29,
+    "mention": 84,
+    "raises": 215
+  }
+}

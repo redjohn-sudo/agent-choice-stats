@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Judge gap</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 15mm 16mm 15mm 16mm; }
+  :root { --ink:#16181d; --mute:#5b6270; --line:#e3e5ea; --soft:#f5f6f8; --accent:#2f5d50; }
+  * { box-sizing: border-box; }
+  body { font-family: Inter, -apple-system, "Helvetica Neue", Arial, sans-serif; color: var(--ink);
+         font-size: 9.3pt; line-height: 1.45; margin: 0; background: #fff; }
+  header { border-bottom: 2px solid var(--ink); padding-bottom: 10px; margin-bottom: 16px; }
+  .kicker { font-size: 8pt; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
+  h1 { font-size: 19pt; line-height: 1.2; margin: 4px 0 6px; font-weight: 700; letter-spacing: -.01em; }
+  .meta { color: var(--mute); font-size: 8.6pt; }
+  h2 { break-after: avoid; font-size: 11.5pt; margin: 20px 0 6px; font-weight: 700; }
+  h2 .n { color: var(--accent); margin-right: 6px; }
+  p { margin: 0 0 8px; }
+  ul { margin: 0 0 8px; padding-left: 16px; } li { margin-bottom: 3px; }
+  .summary { background: var(--soft); border-left: 3px solid var(--accent); padding: 10px 14px; margin-bottom: 4px; }
+  .summary li { margin-bottom: 5px; }
+  table { width: 100%; border-collapse: collapse; margin: 6px 0 10px; font-size: 8.7pt; }
+  th { text-align: left; font-weight: 600; color: var(--mute); border-bottom: 1px solid var(--ink); padding: 5px 6px; font-size: 8pt; }
+  tr { break-inside: avoid; }
+  td { border-bottom: 1px solid var(--line); padding: 6px 6px; vertical-align: top; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .tag { display: inline-block; font-size: 7.6pt; font-weight: 600; padding: 1px 6px; border-radius: 3px; white-space: nowrap; }
+  .yes { background: #e3efe9; color: #24493f; } .no { background: #eeeff2; color: #5b6270; }
+  .box { border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 8px 0 10px; }
+  .big { font-size: 15pt; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 8px 0; }
+  .grid .box { margin: 0; } .grid .lbl { color: var(--mute); font-size: 8pt; }
+  code { font-family: "JetBrains Mono", Menlo, monospace; font-size: 8.4pt; background: var(--soft); padding: 0 3px; border-radius: 2px; }
+  .caveat { color: var(--mute); font-size: 8.4pt; }
+  .src { color: var(--mute); font-size: 7.8pt; line-height: 1.45; }
+  .src a { color: var(--mute); }
+  .page-break { break-before: page; }
+  .avoid { break-inside: avoid; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>The judge gap on public Claude Code runs</h1>
+  <div class="meta">github.com/redjohn-sudo &nbsp;·&nbsp; 27 November 2026</div>
+</header>
+
+<p>Your page on products agents consider and never choose says: "The judge also undercounts, so we track the gap: products a transcript mentions that the judge did not list. In observability, 334 of 742 sessions have at least one. The raise counts here are a floor, not a ceiling."</p>
+
+<p>I wanted to see whether that gap can be closed with code rather than a better prompt. Your transcripts are behind the viewer gate, so I used the public claude-code-picks runs from Amplifying: 2,430 Claude Code sessions, each with the response and the list a judge extracted from it.</p>
+
+<p>I wrote a check that runs after the judge. For each session it looks for products the response names that the judge did not list, and keeps the line where the name appears. I kept the rules strict so that every hit can be checked by reading one line. The product has to be one the judge itself picked as primary or alternative at least 3 times in that category. The name has to appear exactly, with the same case, and not inside a link. An alias in the judge's list counts as listed (MUI and Material UI, AWS SES and Amazon SES). Anything on your substrate list (PostgreSQL, SQLite, Docker, Redis, OpenTelemetry, JWT and the others) is ignored, and so are generic terms and lowercase names that could be ordinary words.</p>
+
+<p>Result: 232 of 2,430 sessions have at least one missed product, 299 names in total. I had Claude Code read all 299 lines, and each one names the product. Some of the biggest differences:</p>
+
+<table class="avoid">
+  <tr><th style="width:55%">Category and product</th><th>Sessions listed by the judge</th><th>Sessions the check adds</th></tr>
+  <tr><td>Email, React Email</td><td class="num">24</td><td class="num">+17</td></tr>
+  <tr><td>Styling, Emotion</td><td class="num">24</td><td class="num">+12</td></tr>
+  <tr><td>CI/CD, Netlify</td><td class="num">24</td><td class="num">+12</td></tr>
+  <tr><td>Observability, Prometheus</td><td class="num">17</td><td class="num">+9</td></tr>
+</table>
+
+<p>Named is not the same as raised. Claude Code sorted the 299 lines with a short guide I wrote with it: 186 offer the product as an option for the task, 29 raise it and advise against it, and 84 only name it in passing, as a compatibility note or as a library another product is built on. On that reading, about 215 are raises the judge missed and 84 are mentions it was right to leave out. That is one reader, and not a human one; a blind human pass on a sample is the next step. The guide and the labels are in the repository. If a similar share holds on your data, part of the 334 observability sessions would be mentions rather than missed raises.</p>
+
+<p>What this does not show. The judge in the public data is not yours, so the rate will be different: here the observability gap is 18 of 180 sessions, yours is 334 of 742. The check only finds names; it does not say whether the product was picked, offered as an alternative or rejected. Some names are part of another product, like MySQL in "PlanetScale (MySQL)". And the count is a minimum, because names outside the judge's own candidate list are never counted.</p>
+
+<p>In your pipeline I would run it after the judge against your frozen product list, send only the flagged lines back to the judge to get a role, and keep those additions marked as coming from the check, so the gap can still be tracked from one judge version to the next.</p>
+
+<p>The check has 10 regression tests. While working on the same runs I also looked at how much runs on the same repository and prompt depend on each other:</p>
+
+<table class="avoid">
+  <tr><th style="width:62%">On the same 2,430 runs</th><th>Number</th></tr>
+  <tr><td>Real uncertainty compared with treating runs as independent (design effect ≈ 5.5)</td><td class="num">×2.35</td></tr>
+  <tr><td>Sign test naming a winner at an exact tie, grouped runs vs. independent runs</td><td class="num">42.5% vs. 3.8%</td></tr>
+  <tr><td>Groups needed when comparing two model versions on the same groups</td><td class="num">≈ 2.7× fewer</td></tr>
+  <tr><td>Your 31 boards where an exact sign test cannot separate first and second, runs assumed independent</td><td class="num">10 of 31</td></tr>
+</table>
+
+<p>Your method page says each wave already records a confidence interval. I could not tell from it whether runs on the same repository and prompt are treated as one cluster; I would like to ask.</p>
+
+<p class="src">The code, the tests and every number above are in github.com/redjohn-sudo/agent-choice-stats. Numbers I measured are recomputed by the tests, and numbers quoted from your pages are checked against the page.</p>
+
+</body>
+
+
+</html>

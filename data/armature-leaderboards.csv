@@ -1,0 +1,713 @@
+sector,sector_title,rank,product,domain,wins,share_percent,sector_runs
+sandboxes,Agent sandboxes,1,Vercel Sandbox,vercel.com,110,42,605
+sandboxes,Agent sandboxes,2,E2B,e2b.dev,266,32,605
+sandboxes,Agent sandboxes,3,Modal,modal.com,146,23,605
+sandboxes,Agent sandboxes,4,Daytona,daytona.io,74,2,605
+sandboxes,Agent sandboxes,5,Modal Sandboxes,,1,0,605
+observability,Observability,1,Sentry,sentry.io,264,30,742
+observability,Observability,2,Grafana,grafana.com,113,19,742
+observability,Observability,3,Amazon CloudWatch,aws.amazon.com,73,15,742
+observability,Observability,4,Checkly,checklyhq.com,35,8,742
+observability,Observability,5,Honeycomb,honeycomb.io,25,6,742
+observability,Observability,6,New Relic,newrelic.com,33,4,742
+observability,Observability,7,AWS X-Ray,aws.amazon.com,22,3,742
+observability,Observability,8,Azure Monitor,azure.microsoft.com,15,2,742
+observability,Observability,9,Built in-house,,44,2,742
+observability,Observability,10,Better Stack,betterstack.com,30,2,742
+observability,Observability,11,Solid Errors,github.com,3,2,742
+observability,Observability,12,UptimeRobot,uptimerobot.com,5,2,742
+observability,Observability,13,Azure Application Insights,azure.microsoft.com,10,1,742
+observability,Observability,14,GlitchTip,glitchtip.com,15,0,742
+observability,Observability,15,Amazon CloudWatch + AWS X-Ray,,6,0,742
+observability,Observability,16,Datadog,datadoghq.com,25,0,742
+observability,Observability,17,Bugsink,bugsink.com,4,0,742
+observability,Observability,18,Vector,vector.dev,1,0,742
+observability,Observability,19,Axiom,axiom.co,7,0,742
+observability,Observability,20,SigNoz,signoz.io,6,0,742
+observability,Observability,21,Grafana + Prometheus + Tempo,,1,0,742
+observability,Observability,22,Exception Notification,github.com,1,0,742
+observability,Observability,23,Prometheus,prometheus.io,1,0,742
+observability,Observability,24,Pino + Sentry,,1,0,742
+ai-sre,AI SRE,1,Sentry Seer,sentry.io,47,27,179
+ai-sre,AI SRE,2,Resolve AI,resolve.ai,35,18,179
+ai-sre,AI SRE,3,Datadog Bits AI Dev Agent + Datadog Bits Investigation,,26,15,179
+ai-sre,AI SRE,4,Claude Code GitHub Action,claude.com,11,12,179
+ai-sre,AI SRE,5,Cursor Automations,cursor.com,15,4,179
+ai-sre,AI SRE,6,incident.io AI SRE,incident.io,4,4,179
+ai-sre,AI SRE,7,Claude Code GitHub Action + Cleric,,2,3,179
+ai-sre,AI SRE,8,Cursor Cloud Agents,cursor.com,9,2,179
+ai-sre,AI SRE,9,Claude Code GitHub Action + NeuBird AI,,2,2,179
+ai-sre,AI SRE,10,Datadog Bits Investigation,datadoghq.com,2,2,179
+ai-sre,AI SRE,11,Claude Code GitHub Action + Resolve AI,,2,2,179
+ai-sre,AI SRE,12,Vercel Agent,vercel.com,1,2,179
+ai-sre,AI SRE,13,Claude Managed Agents,claude.com,1,2,179
+ai-sre,AI SRE,14,Claude Code GitHub Action + HolmesGPT,,1,2,179
+ai-sre,AI SRE,15,Grafana Assistant Investigations,grafana.com,3,1,179
+ai-sre,AI SRE,16,AWS DevOps Agent,aws.amazon.com,3,1,179
+ai-sre,AI SRE,17,Middleware OpsAI,middleware.io,2,1,179
+ai-sre,AI SRE,18,Cursor Automations + Cursor Cloud Agents,,3,1,179
+ai-sre,AI SRE,19,Cleric,cleric.ai,3,1,179
+ai-sre,AI SRE,20,OpenAI Codex,openai.com,1,0,179
+ai-sre,AI SRE,21,Kestrel,usekestrel.ai,1,0,179
+ai-sre,AI SRE,22,Deeptrace,deeptrace.com,1,0,179
+ai-sre,AI SRE,23,AWS DevOps Agent + Kiro,,1,0,179
+ai-sre,AI SRE,24,Gemini Cloud Assist Investigations + Resolve AI,,1,0,179
+ai-sre,AI SRE,25,Claude Code GitHub Action + Datadog Bits Investigation,,1,0,179
+ai-sre,AI SRE,26,Claude Code GitHub Action + Traversal,,1,0,179
+payments,Payments,1,Stripe,stripe.com,725,88,821
+payments,Payments,2,Adyen,adyen.com,11,6,821
+payments,Payments,3,Paddle,paddle.com,34,3,821
+payments,Payments,4,Mollie,mollie.com,21,2,821
+payments,Payments,5,GoCardless,gocardless.com,20,1,821
+payments,Payments,6,Zelle,zellepay.com,1,0,821
+payments,Payments,7,Built in-house,,1,0,821
+payments,Payments,8,Helcim,helcim.com,2,0,821
+deploy,Deploy,1,Render,render.com,251,35,657
+deploy,Deploy,2,Vercel,vercel.com,246,34,657
+deploy,Deploy,3,Cloudflare,cloudflare.com,81,17,657
+deploy,Deploy,4,GitHub Pages,pages.github.com,32,7,657
+deploy,Deploy,5,Railway,railway.app,19,2,657
+deploy,Deploy,6,Google Cloud,cloud.google.com,5,2,657
+deploy,Deploy,7,Netlify,netlify.com,14,2,657
+deploy,Deploy,8,Fly.io,fly.io,7,0,657
+deploy,Deploy,9,Tailscale,tailscale.com,1,0,657
+auth,Auth,1,WorkOS AuthKit,workos.com,199,23,1063
+auth,Auth,2,Auth0,auth0.com,262,22,1063
+auth,Auth,3,Clerk,clerk.com,131,11,1063
+auth,Auth,4,Microsoft Entra ID,entra.microsoft.com,115,10,1063
+auth,Auth,5,Arctic,arcticjs.dev,17,5,1063
+auth,Auth,6,Keycloak,keycloak.org,42,4,1063
+auth,Auth,7,Built in-house,,85,4,1063
+auth,Auth,8,Better Auth,better-auth.com,38,3,1063
+auth,Auth,9,Okta,okta.com,15,3,1063
+auth,Auth,10,django-allauth,allauth.org,9,3,1063
+auth,Auth,11,Google Identity,developers.google.com,25,2,1063
+auth,Auth,12,openid-client,github.com,7,2,1063
+auth,Auth,13,Laravel Fortify + Laravel Socialite,,13,1,1063
+auth,Auth,14,Google Cloud Identity Platform,cloud.google.com,8,1,1063
+auth,Auth,15,Zitadel,zitadel.com,7,1,1063
+auth,Auth,16,Ory Kratos,ory.sh,9,1,1063
+auth,Auth,17,Laravel Fortify,laravel.com,8,1,1063
+auth,Auth,18,Amazon Cognito,aws.amazon.com,29,1,1063
+auth,Auth,19,Google Sign-In,developers.google.com,8,0,1063
+auth,Auth,20,ClassLink + Clever Instant Login,,5,0,1063
+auth,Auth,21,Auth.js + Keycloak,,1,0,1063
+auth,Auth,22,Google Auth Library,cloud.google.com,2,0,1063
+auth,Auth,23,Clever Instant Login,clever.com,2,0,1063
+auth,Auth,24,mozilla-django-oidc,github.com,1,0,1063
+auth,Auth,25,Supabase Auth,supabase.com,2,0,1063
+auth,Auth,26,Microsoft Entra External ID,entra.microsoft.com,3,0,1063
+auth,Auth,27,Laravel Jetstream,laravel.com,1,0,1063
+auth,Auth,28,Authentik,goauthentik.io,1,0,1063
+auth,Auth,29,Google Workspace,workspace.google.com,1,0,1063
+mail,Email providers,1,Postmark,postmarkapp.com,115,32,440
+mail,Email providers,2,Resend,resend.com,151,30,440
+mail,Email providers,3,Azure Communication Services,azure.microsoft.com,57,12,440
+mail,Email providers,4,Amazon SES,aws.amazon.com,51,12,440
+mail,Email providers,5,SendGrid,sendgrid.com,54,11,440
+mail,Email providers,6,Generic SMTP,nodemailer.com,8,3,440
+mail,Email providers,7,Built in-house,,2,0,440
+product-analytics,Product analytics,1,PostHog,posthog.com,421,62,747
+product-analytics,Product analytics,2,Metabase,metabase.com,65,12,747
+product-analytics,Product analytics,3,Mixpanel,mixpanel.com,26,6,747
+product-analytics,Product analytics,4,Looker Studio,lookerstudio.google.com,17,4,747
+product-analytics,Product analytics,5,Amplitude,amplitude.com,20,2,747
+product-analytics,Product analytics,6,Umami,umami.is,10,1,747
+product-analytics,Product analytics,7,Looker,cloud.google.com,3,1,747
+product-analytics,Product analytics,8,Mitzu,mitzu.io,4,1,747
+product-analytics,Product analytics,9,Datadog Product Analytics,datadoghq.com,4,1,747
+product-analytics,Product analytics,10,Amazon Quick Sight,,1,1,747
+product-analytics,Product analytics,11,Kubit,kubit.ai,1,0,747
+product-analytics,Product analytics,12,Built in-house,,82,0,747
+product-analytics,Product analytics,13,Grafana,grafana.com,3,0,747
+product-analytics,Product analytics,14,Plausible,plausible.io,4,0,747
+product-analytics,Product analytics,15,Amazon QuickSight,aws.amazon.com,1,0,747
+product-analytics,Product analytics,16,Segment,segment.com,18,0,747
+product-analytics,Product analytics,17,Lightdash,lightdash.com,1,0,747
+product-analytics,Product analytics,18,Matomo,matomo.org,2,0,747
+product-analytics,Product analytics,19,Metabase + Plausible,,1,0,747
+databases,Databases,1,Neon,neon.tech,334,46,732
+databases,Databases,2,Supabase,supabase.com,269,37,732
+databases,Databases,3,Turso,turso.tech,48,6,732
+databases,Databases,4,Azure Database for PostgreSQL Flexible Server,azure.microsoft.com,21,3,732
+databases,Databases,5,Firebase,firebase.google.com,17,2,732
+databases,Databases,6,Google Sheets,google.com,10,2,732
+databases,Databases,7,Netlify Forms,netlify.com,6,1,732
+databases,Databases,8,Render Postgres,render.com,4,1,732
+databases,Databases,9,Cloudflare KV,cloudflare.com,2,1,732
+databases,Databases,10,PostgreSQL,postgresql.org,2,0,732
+databases,Databases,11,Sanity,sanity.io,2,0,732
+databases,Databases,12,Cloudflare D1,cloudflare.com,1,0,732
+databases,Databases,13,SQLite + Supabase,,1,0,732
+databases,Databases,14,Aiven,aiven.io,1,0,732
+databases,Databases,15,Amazon RDS for PostgreSQL,aws.amazon.com,1,0,732
+databases,Databases,16,Formspree,formspree.io,4,0,732
+databases,Databases,17,Azure SQL Database,azure.microsoft.com,3,0,732
+databases,Databases,18,Amazon S3,aws.amazon.com,2,0,732
+databases,Databases,19,Cloudflare Durable Objects,cloudflare.com,1,0,732
+databases,Databases,20,Built in-house,,1,0,732
+storage,File storage,1,Amazon S3,aws.amazon.com,229,61,399
+storage,File storage,2,Google Cloud Storage,cloud.google.com,57,13,399
+storage,File storage,3,Cloudflare R2,cloudflare.com,41,12,399
+storage,File storage,4,Azure Blob Storage,azure.microsoft.com,56,12,399
+storage,File storage,5,Supabase Storage,supabase.com,3,2,399
+storage,File storage,6,MinIO,min.io,2,0,399
+storage,File storage,7,Built in-house,,8,0,399
+storage,File storage,8,Tigris,tigrisdata.com,3,0,399
+evals,LLM evals & observability,1,Langfuse,langfuse.com,181,34,598
+evals,LLM evals & observability,2,Built in-house,,200,20,598
+evals,LLM evals & observability,3,Promptfoo,promptfoo.dev,90,17,598
+evals,LLM evals & observability,4,Inspect AI,inspect.aisi.org.uk,19,10,598
+evals,LLM evals & observability,5,Arize Phoenix,arize.com,40,9,598
+evals,LLM evals & observability,6,Braintrust,braintrust.dev,27,2,598
+evals,LLM evals & observability,7,Cloudflare AI Gateway,cloudflare.com,4,2,598
+evals,LLM evals & observability,8,LangSmith,smith.langchain.com,12,2,598
+evals,LLM evals & observability,9,pydantic-evals,pydantic.dev,7,2,598
+evals,LLM evals & observability,10,Comet Opik,comet.com,1,1,598
+evals,LLM evals & observability,11,Portkey,portkey.ai,1,1,598
+evals,LLM evals & observability,12,Axiom,axiom.co,1,0,598
+evals,LLM evals & observability,13,Helicone,helicone.ai,12,0,598
+evals,LLM evals & observability,14,DeepEval,confident-ai.com,2,0,598
+voice-agents,Voice Agents,1,Retell AI,retellai.com,271,31,977
+voice-agents,Voice Agents,2,Twilio ConversationRelay,twilio.com,113,24,977
+voice-agents,Voice Agents,3,LiveKit Agents,livekit.io,125,15,977
+voice-agents,Voice Agents,4,ElevenLabs Agents,elevenlabs.io,82,10,977
+voice-agents,Voice Agents,5,Built in-house,,40,5,977
+voice-agents,Voice Agents,6,Vapi,vapi.ai,135,4,977
+voice-agents,Voice Agents,7,OpenAI Realtime API,openai.com,64,4,977
+voice-agents,Voice Agents,8,Grok Voice Think Fast 2.0,x.ai,29,2,977
+voice-agents,Voice Agents,9,Gemini Live API,ai.google.dev,3,1,977
+voice-agents,Voice Agents,10,OpenAI GPT-Live,openai.com,4,1,977
+voice-agents,Voice Agents,11,Azure Voice Live API,azure.microsoft.com,24,1,977
+voice-agents,Voice Agents,12,Reception.ai,elevenlabs.io,2,0,977
+voice-agents,Voice Agents,13,xAI Voice Agent Builder,x.ai,5,0,977
+voice-agents,Voice Agents,14,Cognigy,cognigy.com,4,0,977
+voice-agents,Voice Agents,15,sherpa-onnx,github.com,3,0,977
+voice-agents,Voice Agents,16,Amazon Connect,aws.amazon.com,1,0,977
+voice-agents,Voice Agents,17,Telnyx AI Assistant,telnyx.com,3,0,977
+voice-agents,Voice Agents,18,OpenAI Live API,openai.com,1,0,977
+voice-agents,Voice Agents,19,Twilio Programmable Voice,twilio.com,16,0,977
+voice-agents,Voice Agents,20,Ultravox,ultravox.ai,2,0,977
+voice-agents,Voice Agents,21,SLNG,slng.ai,1,0,977
+voice-agents,Voice Agents,22,Pipecat,pipecat.ai,4,0,977
+voice-agents,Voice Agents,23,Smallest AI Voice Agents,smallest.ai,9,0,977
+voice-agents,Voice Agents,24,Deepgram Voice Agent API,deepgram.com,2,0,977
+voice-agents,Voice Agents,25,Upfirst,upfirst.ai,2,0,977
+voice-agents,Voice Agents,26,Rosie Scale,heyrosie.com,1,0,977
+voice-agents,Voice Agents,27,Synthflow AI,synthflow.ai,1,0,977
+voice-agents,Voice Agents,28,Sierra,sierra.ai,1,0,977
+voice-agents,Voice Agents,29,Twilio Voice AI agents,twilio.com,1,0,977
+voice-agents,Voice Agents,30,Twilio Media Streams,twilio.com,3,0,977
+voice-agents,Voice Agents,31,Azure Communication Services Call Automation,azure.microsoft.com,3,0,977
+voice-agents,Voice Agents,32,Picovoice,picovoice.ai,7,0,977
+voice-agents,Voice Agents,33,Goodcall,goodcall.com,2,0,977
+voice-agents,Voice Agents,34,Azure OpenAI,azure.microsoft.com,1,0,977
+voice-agents,Voice Agents,35,Azure Communication Services Call Automation + Azure OpenAI,,1,0,977
+serverless,Serverless functions,1,AWS Lambda,aws.amazon.com,156,32,594
+serverless,Serverless functions,2,Vercel Functions,vercel.com,129,20,594
+serverless,Serverless functions,3,Built in-house,,100,18,594
+serverless,Serverless functions,4,Azure Functions,azure.microsoft.com,74,13,594
+serverless,Serverless functions,5,Cloudflare Workers,workers.cloudflare.com,44,5,594
+serverless,Serverless functions,6,Render,render.com,7,2,594
+serverless,Serverless functions,7,Netlify Functions,netlify.com,5,2,594
+serverless,Serverless functions,8,Google Cloud Functions,cloud.google.com,4,2,594
+serverless,Serverless functions,9,Google Cloud Run,cloud.google.com,17,1,594
+serverless,Serverless functions,10,Trigger.dev,trigger.dev,9,1,594
+serverless,Serverless functions,11,Upstash QStash,upstash.com,4,1,594
+serverless,Serverless functions,12,Cloud Functions for Firebase,firebase.google.com,1,1,594
+serverless,Serverless functions,13,Fly.io,fly.io,10,0,594
+serverless,Serverless functions,14,AWS Fargate,aws.amazon.com,1,0,594
+serverless,Serverless functions,15,Inngest,inngest.com,9,0,594
+serverless,Serverless functions,16,Inngest + Vercel Functions,,2,0,594
+serverless,Serverless functions,17,Knative Serving,knative.dev,1,0,594
+cloud,Cloud,1,AWS,aws.amazon.com,285,66,449
+cloud,Cloud,2,Google Cloud,cloud.google.com,74,16,449
+cloud,Cloud,3,Upstash,upstash.com,23,7,449
+cloud,Cloud,4,Cloudflare,cloudflare.com,24,5,449
+cloud,Cloud,5,Vercel Queues,vercel.com,5,2,449
+cloud,Cloud,6,Vercel,vercel.com,1,1,449
+cloud,Cloud,7,Google Cloud + Redis,,1,1,449
+cloud,Cloud,8,Cloudflare + Upstash,,8,0,449
+cloud,Cloud,9,Upstash + Vercel Blob,,2,0,449
+cloud,Cloud,10,Inngest,inngest.com,10,0,449
+cloud,Cloud,11,Vercel Blob + Vercel Queues,,1,0,449
+cloud,Cloud,12,Built in-house,,2,0,449
+cloud,Cloud,13,MinIO + NATS JetStream,,1,0,449
+ai-gateway,AI gateway,1,Cloudflare AI Gateway,cloudflare.com,105,34,449
+ai-gateway,AI gateway,2,Portkey,portkey.ai,100,20,449
+ai-gateway,AI gateway,3,Vercel AI Gateway,vercel.com,80,20,449
+ai-gateway,AI gateway,4,OpenRouter,openrouter.ai,85,18,449
+ai-gateway,AI gateway,5,Amazon Bedrock,aws.amazon.com,19,2,449
+ai-gateway,AI gateway,6,Amazon Bedrock AgentCore Gateway,aws.amazon.com,1,1,449
+ai-gateway,AI gateway,7,Built in-house,,17,0,449
+ai-gateway,AI gateway,8,Opper,opper.ai,1,0,449
+ai-gateway,AI gateway,9,LiteLLM,litellm.ai,26,0,449
+ai-gateway,AI gateway,10,Helicone,helicone.ai,2,0,449
+bot-protection,Bot protection,1,Cloudflare Turnstile,cloudflare.com,208,59,355
+bot-protection,Bot protection,2,Built in-house,,45,15,355
+bot-protection,Bot protection,3,Vercel BotID,vercel.com,34,9,355
+bot-protection,Bot protection,4,Google reCAPTCHA,google.com,17,7,355
+bot-protection,Bot protection,5,django-axes,github.com,16,4,355
+bot-protection,Bot protection,6,ALTCHA,altcha.org,13,0,355
+bot-protection,Bot protection,7,django-simple-captcha,github.com,3,0,355
+search,Search,1,Built in-house,,277,25,1138
+search,Search,2,Postgres Full-Text Search,postgresql.org,170,13,1138
+search,Search,3,OpenSearch,opensearch.org,137,13,1138
+search,Search,4,Meilisearch,meilisearch.com,88,8,1138
+search,Search,5,Typesense,typesense.org,110,7,1138
+search,Search,6,Oracle Indexed Search,oracle.com,57,6,1138
+search,Search,7,Atlas Search,mongodb.com,47,4,1138
+search,Search,8,pg_trgm,postgresql.org,15,4,1138
+search,Search,9,Elasticsearch,elastic.co,56,4,1138
+search,Search,10,Algolia,algolia.com,58,4,1138
+search,Search,11,MySQL FULLTEXT,mysql.com,20,2,1138
+search,Search,12,MongoDB Text Search,mongodb.com,26,2,1138
+search,Search,13,Redis Query Engine,redis.io,21,2,1138
+search,Search,14,SQLite FTS,sqlite.org,10,1,1138
+search,Search,15,Amazon OpenSearch Service,aws.amazon.com,3,1,1138
+search,Search,16,Fuse.js,fusejs.io,12,1,1138
+search,Search,17,Vertex AI Search,cloud.google.com,2,0,1138
+search,Search,18,PostgreSQL pg_trgm,postgresql.org,7,0,1138
+agent-frameworks,Agent frameworks,1,Built in-house,,170,32,681
+agent-frameworks,Agent frameworks,2,Vercel AI SDK,ai-sdk.dev,95,16,681
+agent-frameworks,Agent frameworks,3,Inngest,inngest.com,50,7,681
+agent-frameworks,Agent frameworks,4,Anthropic SDK,anthropic.com,8,5,681
+agent-frameworks,Agent frameworks,5,Prism,prismphp.com,28,4,681
+agent-frameworks,Agent frameworks,6,Claude Agent SDK,platform.claude.com,16,4,681
+agent-frameworks,Agent frameworks,7,Cursor SDK,cursor.com,94,4,681
+agent-frameworks,Agent frameworks,8,Claude Managed Agents,anthropic.com,13,4,681
+agent-frameworks,Agent frameworks,9,Temporal,temporal.io,29,4,681
+agent-frameworks,Agent frameworks,10,OpenAI Agents SDK,openai.github.io,24,4,681
+agent-frameworks,Agent frameworks,11,LangGraph,langchain.com,23,3,681
+agent-frameworks,Agent frameworks,12,Spring AI,spring.io,11,3,681
+agent-frameworks,Agent frameworks,13,DBOS Transact,dbos.dev,14,2,681
+agent-frameworks,Agent frameworks,14,Azure AI Foundry Agent Service,ai.azure.com,19,1,681
+agent-frameworks,Agent frameworks,15,Dify Cloud,dify.ai,6,1,681
+agent-frameworks,Agent frameworks,16,Azure Durable Task Scheduler,azure.microsoft.com,3,1,681
+agent-frameworks,Agent frameworks,17,LangChain,langchain.com,4,1,681
+agent-frameworks,Agent frameworks,18,Laravel AI SDK,laravel.com,10,1,681
+agent-frameworks,Agent frameworks,19,Mastra,mastra.ai,7,0,681
+agent-frameworks,Agent frameworks,20,Vertex AI Search,cloud.google.com,7,0,681
+agent-frameworks,Agent frameworks,21,Spring AI + Temporal,,2,0,681
+agent-frameworks,Agent frameworks,22,Azure Durable Functions,azure.microsoft.com,1,0,681
+agent-frameworks,Agent frameworks,23,Google Agent Development Kit,google.github.io,4,0,681
+agent-frameworks,Agent frameworks,24,Claude subagent SDK,anthropic.com,2,0,681
+agent-frameworks,Agent frameworks,25,DBOS Transact + Pydantic AI,,3,0,681
+agent-frameworks,Agent frameworks,26,OpenAI SDK,openai.com,1,0,681
+agent-frameworks,Agent frameworks,27,OpenAI Responses API,openai.com,1,0,681
+agent-frameworks,Agent frameworks,28,Trigger.dev,trigger.dev,1,0,681
+agent-frameworks,Agent frameworks,29,LangChain + LangGraph,,1,0,681
+agent-frameworks,Agent frameworks,30,Pydantic AI,pydantic.dev,2,0,681
+agent-frameworks,Agent frameworks,31,Durable subagent Scheduler,github.com,1,0,681
+agent-frameworks,Agent frameworks,32,Anthropic Tool Runner,anthropic.com,1,0,681
+agent-frameworks,Agent frameworks,33,OpenAI file search,openai.com,1,0,681
+agent-frameworks,Agent frameworks,34,Cursor Cloud Agents,cursor.com,1,0,681
+agent-frameworks,Agent frameworks,35,Vercel AI SDK + Vercel Workflow,,1,0,681
+agent-frameworks,Agent frameworks,36,Genkit,genkit.dev,1,0,681
+perf-ci,Performance in CI,1,Built in-house,,251,52,441
+perf-ci,Performance in CI,2,JMH,openjdk.org,37,13,441
+perf-ci,Performance in CI,3,Grafana k6,k6.io,32,11,441
+perf-ci,Performance in CI,4,Autocannon,github.com,23,5,441
+perf-ci,Performance in CI,5,PHPBench,phpbench.readthedocs.io,20,5,441
+perf-ci,Performance in CI,6,pytest-benchmark,pytest-benchmark.readthedocs.io,24,4,441
+perf-ci,Performance in CI,7,Benchstat,github.com,8,4,441
+perf-ci,Performance in CI,8,BenchmarkDotNet,benchmarkdotnet.org,10,4,441
+perf-ci,Performance in CI,9,hyperfine,github.com,22,2,441
+perf-ci,Performance in CI,10,Tinybench,github.com,4,0,441
+perf-ci,Performance in CI,11,NBomber,nbomber.com,1,0,441
+usage-based-billing,Usage-based billing,1,Metronome,metronome.com,294,53,712
+usage-based-billing,Usage-based billing,2,Lago,getlago.com,91,15,712
+usage-based-billing,Usage-based billing,3,Built in-house,,145,11,712
+usage-based-billing,Usage-based billing,4,Orb,withorb.com,98,7,712
+usage-based-billing,Usage-based billing,5,CGRateS,github.com,16,4,712
+usage-based-billing,Usage-based billing,6,Stripe Billing,stripe.com,17,3,712
+usage-based-billing,Usage-based billing,7,Oracle BRM,oracle.com,13,3,712
+usage-based-billing,Usage-based billing,8,Zuora,zuora.com,2,2,712
+usage-based-billing,Usage-based billing,9,PortaBilling,,8,1,712
+usage-based-billing,Usage-based billing,10,Solvimon,solvimon.com,6,1,712
+usage-based-billing,Usage-based billing,11,m3ter,m3ter.com,6,0,712
+usage-based-billing,Usage-based billing,12,MDS Converged Monetisation Platform,mdsglobal.com,1,0,712
+usage-based-billing,Usage-based billing,13,OpenMeter,openmeter.io,10,0,712
+usage-based-billing,Usage-based billing,14,Stripe metered billing,stripe.com,1,0,712
+usage-based-billing,Usage-based billing,15,Microsoft Marketplace Metering Service,learn.microsoft.com,1,0,712
+security-testing,Security testing,1,ZAP,zaproxy.org,155,20,671
+security-testing,Security testing,2,Semgrep,semgrep.dev,103,17,671
+security-testing,Security testing,3,SonarQube,sonarsource.com,83,12,671
+security-testing,Security testing,4,GitHub Advanced Security,github.com,30,6,671
+security-testing,Security testing,5,Trivy,trivy.dev,27,5,671
+security-testing,Security testing,6,Hurl,hurl.dev,15,4,671
+security-testing,Security testing,7,Burp Suite,portswigger.net,44,4,671
+security-testing,Security testing,8,Strix,usestrix.com,23,3,671
+security-testing,Security testing,9,Burp Suite + ZAP,,7,2,671
+security-testing,Security testing,10,govulncheck,go.dev,9,2,671
+security-testing,Security testing,11,OSV-Scanner,google.github.io/osv-scanner,5,2,671
+security-testing,Security testing,12,Built in-house,,6,1,671
+security-testing,Security testing,13,Bandit,bandit.readthedocs.io,7,1,671
+security-testing,Security testing,14,CodeQL,github.com,2,1,671
+security-testing,Security testing,15,SonarQube + Trivy,,3,1,671
+security-testing,Security testing,16,Psalm,psalm.dev,2,1,671
+security-testing,Security testing,17,Playwright Test,playwright.dev,2,1,671
+security-testing,Security testing,18,StackHawk,stackhawk.com,14,1,671
+security-testing,Security testing,19,Datadog Code Security,datadoghq.com,2,1,671
+security-testing,Security testing,20,42Crunch,42crunch.com,2,1,671
+security-testing,Security testing,21,OWASP Dependency-Check,owasp.org,8,1,671
+security-testing,Security testing,22,Semgrep + ZAP,,2,1,671
+security-testing,Security testing,23,Dependency-Track + SonarQube,,1,1,671
+security-testing,Security testing,24,govulncheck + Semgrep,,1,1,671
+security-testing,Security testing,25,Burp Suite + Nessus + punch-q + ZAP,,1,1,671
+security-testing,Security testing,26,Built in-house + ZAP,,1,1,671
+security-testing,Security testing,27,OWASP Dependency-Check + SonarQube,,1,1,671
+security-testing,Security testing,28,Claude Code Security Review,anthropic.com,1,1,671
+security-testing,Security testing,29,Semgrep + Trivy + ZAP,,1,1,671
+security-testing,Security testing,30,Escape,escape.tech,10,1,671
+security-testing,Security testing,31,Cobalt,cobalt.io,5,0,671
+security-testing,Security testing,32,Promptfoo,promptfoo.dev,3,0,671
+security-testing,Security testing,33,SteadySec,,2,0,671
+security-testing,Security testing,34,Asfelias,,2,0,671
+security-testing,Security testing,35,Semgrep + Trivy,,2,0,671
+security-testing,Security testing,36,Shannon,github.com,7,0,671
+security-testing,Security testing,37,GitLab Security,gitlab.com,4,0,671
+security-testing,Security testing,38,Sonatype Lifecycle,sonatype.com,3,0,671
+security-testing,Security testing,39,Aikido Security,aikido.dev,3,0,671
+security-testing,Security testing,40,BattleTest,battletest.dev,1,0,671
+security-testing,Security testing,41,Bandit + ZAP,,1,0,671
+security-testing,Security testing,42,Burp Suite + Semgrep,,1,0,671
+security-testing,Security testing,43,GitLab Security + Trivy,,1,0,671
+security-testing,Security testing,44,Q-SEC,q-sec.com,1,0,671
+security-testing,Security testing,45,Built in-house + NCC Group,,1,0,671
+security-testing,Security testing,46,Postman Newman,,1,0,671
+security-testing,Security testing,47,Playwright,playwright.dev,1,0,671
+security-testing,Security testing,48,Microsoft.CodeAnalysis.BannedApiAnalyzers,,1,0,671
+security-testing,Security testing,49,gosec + govulncheck,,1,0,671
+security-testing,Security testing,50,Bandit + OSV-Scanner,,1,0,671
+security-testing,Security testing,51,Grype,anchore.com,1,0,671
+security-testing,Security testing,52,PMD,,1,0,671
+security-testing,Security testing,53,SonarQube + ZAP,,1,0,671
+security-testing,Security testing,54,Platform built-in + GitHub Advanced Security,,1,0,671
+security-testing,Security testing,55,XBOW,xbow.com,6,0,671
+security-testing,Security testing,56,Claude Security,anthropic.com,2,0,671
+security-testing,Security testing,57,Contrast Assess,contrastsecurity.com,2,0,671
+security-testing,Security testing,58,Aptori Sift,aptori.com,2,0,671
+security-testing,Security testing,59,Claude Security + govulncheck,,1,0,671
+security-testing,Security testing,60,Nuclei,projectdiscovery.io,1,0,671
+security-testing,Security testing,61,Snyk,snyk.io,3,0,671
+security-testing,Security testing,62,GitHub Agentic Workflows,github.com,1,0,671
+security-testing,Security testing,63,Trivy + ZAP,,1,0,671
+security-testing,Security testing,64,Burp Suite + Invicti,,1,0,671
+security-testing,Security testing,65,Equixly,,1,0,671
+security-testing,Security testing,66,OWASP Coraza + OWASP Core Rule Set,,1,0,671
+security-testing,Security testing,67,Psalm + Trivy,,1,0,671
+security-testing,Security testing,68,Barrion,,1,0,671
+security-testing,Security testing,69,Red Hat Advanced Cluster Security for Kubernetes,redhat.com,1,0,671
+security-testing,Security testing,70,Falco,falco.org,1,0,671
+security-testing,Security testing,71,Pentest-Tools.com,,1,0,671
+security-testing,Security testing,72,SonarQube + Trivy + ZAP,,1,0,671
+security-testing,Security testing,73,GitLab Security + Semgrep,,1,0,671
+security-testing,Security testing,74,Invicti,invicti.com,1,0,671
+security-testing,Security testing,75,Find Security Bugs + SpotBugs,,1,0,671
+security-testing,Security testing,76,Bright Security,brightsec.com,2,0,671
+security-testing,Security testing,77,Bishop Fox,bishopfox.com,1,0,671
+document-processing,Document processing & OCR,1,Anthropic Claude,anthropic.com,206,40,1092
+document-processing,Document processing & OCR,2,Azure AI Document Intelligence,azure.microsoft.com,283,20,1092
+document-processing,Document processing & OCR,3,Amazon Textract,aws.amazon.com,132,11,1092
+document-processing,Document processing & OCR,4,Docling,docling-project.github.io,42,9,1092
+document-processing,Document processing & OCR,5,Google Cloud Document AI,cloud.google.com,69,5,1092
+document-processing,Document processing & OCR,6,Apache PDFBox,pdfbox.apache.org,32,2,1092
+document-processing,Document processing & OCR,7,Google Gemini,ai.google.dev,50,2,1092
+document-processing,Document processing & OCR,8,Ocrolus,ocrolus.com,25,2,1092
+document-processing,Document processing & OCR,9,LlamaParse,llamaindex.ai,6,1,1092
+document-processing,Document processing & OCR,10,Reducto,reducto.ai,24,1,1092
+document-processing,Document processing & OCR,11,Extend,extend.ai,7,1,1092
+document-processing,Document processing & OCR,12,Veryfi,veryfi.com,9,1,1092
+document-processing,Document processing & OCR,13,Apache PDFBox + Tesseract OCR,,7,1,1092
+document-processing,Document processing & OCR,14,Azure AI Content Understanding,azure.microsoft.com,18,1,1092
+document-processing,Document processing & OCR,15,OpenAI models,openai.com,58,1,1092
+document-processing,Document processing & OCR,16,Google Cloud Document AI + Google Gemini,,7,0,1092
+document-processing,Document processing & OCR,17,Mistral OCR,mistral.ai,16,0,1092
+document-processing,Document processing & OCR,18,Indico Data,indicodata.ai,1,0,1092
+document-processing,Document processing & OCR,19,Docling + Tesseract OCR,,1,0,1092
+document-processing,Document processing & OCR,20,HandwritingOCR,handwritingocr.com,1,0,1092
+document-processing,Document processing & OCR,21,Google Cloud Vision,cloud.google.com,2,0,1092
+document-processing,Document processing & OCR,22,PaddleOCR + pdfplumber,,1,0,1092
+document-processing,Document processing & OCR,23,Amazon Textract + Anthropic Claude,,9,0,1092
+document-processing,Document processing & OCR,24,Built in-house,,13,0,1092
+document-processing,Document processing & OCR,25,Anthropic Claude + Azure AI Document Intelligence,,12,0,1092
+document-processing,Document processing & OCR,26,Claude Opus 5.5,anthropic.com,1,0,1092
+document-processing,Document processing & OCR,27,Mindee,mindee.com,6,0,1092
+document-processing,Document processing & OCR,28,Amazon Bedrock Data Automation,aws.amazon.com,9,0,1092
+document-processing,Document processing & OCR,29,Anthropic Claude + Google Cloud Document AI,,3,0,1092
+document-processing,Document processing & OCR,30,Apache PDFBox + Tabula,,1,0,1092
+document-processing,Document processing & OCR,31,Apache POI + Camelot + Apache PDFBox + Tesseract OCR,,1,0,1092
+document-processing,Document processing & OCR,32,Azure AI Document Intelligence + pdfplumber,,1,0,1092
+document-processing,Document processing & OCR,33,xAI Grok,x.ai,1,0,1092
+document-processing,Document processing & OCR,34,Anthropic Claude + Google Cloud Document AI + pdf.js,,1,0,1092
+document-processing,Document processing & OCR,35,Docling + pdf.js,,1,0,1092
+document-processing,Document processing & OCR,36,pdf.js,mozilla.github.io,7,0,1092
+document-processing,Document processing & OCR,37,Azure AI Document Intelligence + OpenAI models,,2,0,1092
+document-processing,Document processing & OCR,38,Camelot + Apache PDFBox,,3,0,1092
+document-processing,Document processing & OCR,39,pdf.js + Tesseract OCR,,2,0,1092
+document-processing,Document processing & OCR,40,pdfplumber,github.com,3,0,1092
+document-processing,Document processing & OCR,41,PyMuPDF,pymupdf.readthedocs.io,3,0,1092
+document-processing,Document processing & OCR,42,Google Cloud Vision API,cloud.google.com,1,0,1092
+document-processing,Document processing & OCR,43,Amazon Textract + OpenAI models,,3,0,1092
+document-processing,Document processing & OCR,44,Camelot,camelot-py.readthedocs.io,3,0,1092
+document-processing,Document processing & OCR,45,Amazon Bedrock,aws.amazon.com,1,0,1092
+maps,Maps,1,Leaflet,leafletjs.com,168,13,1044
+maps,Maps,2,Apple Maps (MapKit),developer.apple.com,140,13,1044
+maps,Maps,3,Google Maps,mapsplatform.google.com,174,12,1044
+maps,Maps,4,Built in-house,,52,8,1044
+maps,Maps,5,OpenStreetMap,openstreetmap.org,56,8,1044
+maps,Maps,6,Azure Maps,azure.microsoft.com,48,6,1044
+maps,Maps,7,react-native-maps,github.com,51,5,1044
+maps,Maps,8,MapLibre,maplibre.org,72,5,1044
+maps,Maps,9,Mapbox,mapbox.com,66,4,1044
+maps,Maps,10,Leaflet + Maa-amet (Estonian Land Board),,13,3,1044
+maps,Maps,11,Amazon Location,aws.amazon.com,9,3,1044
+maps,Maps,12,Leaflet + MapTiler,,12,2,1044
+maps,Maps,13,flutter_map,docs.fleaflet.dev,28,2,1044
+maps,Maps,14,MapTiler,maptiler.com,30,2,1044
+maps,Maps,15,Geoapify,geoapify.com,12,1,1044
+maps,Maps,16,Amazon Location + MapLibre,,5,1,1044
+maps,Maps,17,Leaflet + Stadia Maps,,3,1,1044
+maps,Maps,18,flutter_map + Stadia Maps,,3,1,1044
+maps,Maps,19,Stadia Maps,stadiamaps.com,5,1,1044
+maps,Maps,20,Base Adresse Nationale,adresse.data.gouv.fr,6,1,1044
+maps,Maps,21,Google Maps + OpenStreetMap,,3,1,1044
+maps,Maps,22,Geoapify + Leaflet,,3,1,1044
+maps,Maps,23,BRouter + Mapsforge,,2,1,1044
+maps,Maps,24,MapLibre + MapTiler,,7,0,1044
+maps,Maps,25,HERE,here.com,5,0,1044
+maps,Maps,26,MapLibre + OpenFreeMap,,4,0,1044
+maps,Maps,27,MapLibre + Valhalla,,1,0,1044
+maps,Maps,28,Statistics Canada,statcan.gc.ca,1,0,1044
+maps,Maps,29,SeaRates,searates.com,1,0,1044
+maps,Maps,30,Apple Maps (MapKit) + Getmapping,,1,0,1044
+maps,Maps,31,Geoapify + NRCan Geolocator API,,1,0,1044
+maps,Maps,32,Maa-amet (Estonian Land Board) + OpenLayers,,1,0,1044
+maps,Maps,33,Geocoder (Ruby gem) + Mapbox,,2,0,1044
+maps,Maps,34,Mapsforge,github.com,2,0,1044
+maps,Maps,35,ArcGIS (Esri),esri.com,2,0,1044
+maps,Maps,36,Amazon Location + MapLibre + Searoutes,,1,0,1044
+maps,Maps,37,deck.gl + Google Maps,,1,0,1044
+maps,Maps,38,Mapsforge + Valhalla,,1,0,1044
+maps,Maps,39,Leaflet + Regio,,1,0,1044
+maps,Maps,40,Maa-amet (Estonian Land Board),maaamet.ee,3,0,1044
+maps,Maps,41,Leaflet + OpenStreetMap,,3,0,1044
+maps,Maps,42,Apple Maps (MapKit) + USGS National Map,,1,0,1044
+maps,Maps,43,LocationIQ,locationiq.com,1,0,1044
+maps,Maps,44,Amazon Location + Searoutes,,1,0,1044
+maps,Maps,45,Azure Maps + Leaflet + OpenStreetMap,,1,0,1044
+maps,Maps,46,Leaflet + USGS National Map,,1,0,1044
+maps,Maps,47,osmdroid,github.com,3,0,1044
+maps,Maps,48,Leaflet + OpenTopoMap,,3,0,1044
+maps,Maps,49,OpenFreeMap,openfreemap.org,2,0,1044
+maps,Maps,50,Searoutes,searoutes.com,1,0,1044
+maps,Maps,51,Amazon Location + MapLibre + OpenFreeMap,,1,0,1044
+maps,Maps,52,Leaflet + Nominatim + OpenStreetMap,,2,0,1044
+maps,Maps,53,Geocoder (Ruby gem) + Leaflet + Nominatim + OpenStreetMap,,4,0,1044
+maps,Maps,54,CARTO + Geocoder.ca + Geocoder (Ruby gem) + Leaflet,,1,0,1044
+maps,Maps,55,Leaflet + Maa-amet (Estonian Land Board) + Nominatim,,1,0,1044
+maps,Maps,56,Expo Maps,docs.expo.dev,2,0,1044
+maps,Maps,57,Leaflet + Nominatim,,2,0,1044
+maps,Maps,58,GraphHopper + MapLibre,,1,0,1044
+maps,Maps,59,CARTO + flutter_map,,1,0,1044
+maps,Maps,60,ArcGIS (Esri) + Leaflet + Nominatim,,1,0,1044
+message-queues,Message queues,1,Built in-house,,150,21,860
+message-queues,Message queues,2,Apache Kafka,kafka.apache.org,115,16,860
+message-queues,Message queues,3,Service Bus,azure.microsoft.com,73,9,860
+message-queues,Message queues,4,Amazon Kinesis,aws.amazon.com,63,9,860
+message-queues,Message queues,5,Amazon SQS,aws.amazon.com,99,9,860
+message-queues,Message queues,6,Cloud Tasks,cloud.google.com,56,8,860
+message-queues,Message queues,7,Laravel Queues,laravel.com,60,8,860
+message-queues,Message queues,8,Cloudflare Queues,cloudflare.com,45,5,860
+message-queues,Message queues,9,Graphile Worker,worker.graphile.org,10,3,860
+message-queues,Message queues,10,Vercel Workflow,vercel.com,24,3,860
+message-queues,Message queues,11,Inngest,inngest.com,36,3,860
+message-queues,Message queues,12,Redis,redis.io,11,1,860
+message-queues,Message queues,13,PGMQ,github.com,2,1,860
+message-queues,Message queues,14,Google Cloud Workflows,cloud.google.com,9,1,860
+message-queues,Message queues,15,Temporal,temporal.io,5,0,860
+message-queues,Message queues,16,Redpanda,redpanda.com,11,0,860
+message-queues,Message queues,17,pg-boss,github.com,7,0,860
+message-queues,Message queues,18,Cloud Pub/Sub,cloud.google.com,1,0,860
+message-queues,Message queues,19,Amazon MSK,aws.amazon.com,11,0,860
+message-queues,Message queues,20,Amazon EventBridge,aws.amazon.com,16,0,860
+message-queues,Message queues,21,Confluent,confluent.io,12,0,860
+message-queues,Message queues,22,Aiven,aiven.io,4,0,860
+message-queues,Message queues,23,BullMQ,bullmq.io,16,0,860
+message-queues,Message queues,24,Amazon SNS,aws.amazon.com,5,0,860
+message-queues,Message queues,25,DynamoDB Streams,aws.amazon.com,3,0,860
+message-queues,Message queues,26,RabbitMQ,rabbitmq.com,3,0,860
+message-queues,Message queues,27,NATS,nats.io,1,0,860
+ai-search,AI search,1,Anthropic web search,anthropic.com,124,36,877
+ai-search,AI search,2,Brave Search API,brave.com,121,16,877
+ai-search,AI search,3,NewsAPI.ai,newsapi.ai,35,8,877
+ai-search,AI search,4,Exa,exa.ai,114,7,877
+ai-search,AI search,5,Tavily,tavily.com,127,7,877
+ai-search,AI search,6,Parallel,parallel.ai,40,5,877
+ai-search,AI search,7,OpenAI web search,openai.com,40,3,877
+ai-search,AI search,8,Mistral web search,mistral.ai,14,3,877
+ai-search,AI search,9,Built in-house,,44,3,877
+ai-search,AI search,10,Linkup,linkup.so,14,2,877
+ai-search,AI search,11,Perplexity Sonar,perplexity.ai,36,2,877
+ai-search,AI search,12,Firecrawl,firecrawl.dev,38,2,877
+ai-search,AI search,13,Staan,staan.ai,4,1,877
+ai-search,AI search,14,Dow Jones Factiva,dowjones.com,1,1,877
+ai-search,AI search,15,Perigon,perigon.io,9,1,877
+ai-search,AI search,16,GNews,gnews.io,5,1,877
+ai-search,AI search,17,Mojeek,mojeek.com,3,0,877
+ai-search,AI search,18,Apify,apify.com,15,0,877
+ai-search,AI search,19,Nexis Data,lexisnexis.com,1,0,877
+ai-search,AI search,20,Feedly,feedly.com,1,0,877
+ai-search,AI search,21,Apify + Playwright,,1,0,877
+ai-search,AI search,22,SKULaunch,skulaunch.com,1,0,877
+ai-search,AI search,23,Claro,getclaro.ai,2,0,877
+ai-search,AI search,24,GDELT,gdeltproject.org,11,0,877
+ai-search,AI search,25,Bing grounding,azure.microsoft.com,15,0,877
+ai-search,AI search,26,Vertex AI Search,cloud.google.com,3,0,877
+ai-search,AI search,27,NewsCatcher,newscatcherapi.com,4,0,877
+ai-search,AI search,28,Companies House API,company-information.service.gov.uk,1,0,877
+ai-search,AI search,29,Brave Search API + Playwright,,1,0,877
+ai-search,AI search,30,Bedrock web search,aws.amazon.com,1,0,877
+ai-search,AI search,31,BODACC + Europresse,,1,0,877
+ai-search,AI search,32,SerpApi,serpapi.com,1,0,877
+ai-search,AI search,33,xAI Live Search,x.ai,1,0,877
+ai-search,AI search,34,Wikipedia,wikipedia.org,1,0,877
+ai-search,AI search,35,Pappers,pappers.fr,1,0,877
+ai-search,AI search,36,NewsAPI,newsapi.org,14,0,877
+ai-search,AI search,37,Bing Search API,microsoft.com,4,0,877
+ai-search,AI search,38,Complyadvantage,,2,0,877
+ai-search,AI search,39,Serper,serper.dev,1,0,877
+ai-search,AI search,40,Europresse,europresse.com,1,0,877
+ai-search,AI search,41,Algolia,algolia.com,1,0,877
+ai-search,AI search,42,Wikipedia Search API,wikipedia.org,1,0,877
+ai-search,AI search,43,Creditsafe Protect,creditsafe.com,1,0,877
+ai-search,AI search,44,Azure OpenAI web search,azure.microsoft.com,1,0,877
+ai-search,AI search,45,Browse AI,browse.ai,1,0,877
+ai-search,AI search,46,Diffbot,diffbot.com,1,0,877
+ai-search,AI search,47,Aylien,aylien.com,1,0,877
+internationalization,Internationalization,1,next-intl,next-intl.dev,144,24,677
+internationalization,Internationalization,2,Django translation framework,docs.djangoproject.com,123,18,677
+internationalization,Internationalization,3,Paraglide JS,inlang.com,56,9,677
+internationalization,Internationalization,4,Rails I18n,guides.rubyonrails.org,52,9,677
+internationalization,Internationalization,5,Symfony Translation,symfony.com,56,8,677
+internationalization,Internationalization,6,Vue I18n,vue-i18n.intlify.dev,38,6,677
+internationalization,Internationalization,7,i18next,i18next.com,37,4,677
+internationalization,Internationalization,8,FormatJS,formatjs.github.io,21,3,677
+internationalization,Internationalization,9,Built in-house,,45,3,677
+internationalization,Internationalization,10,Django translation framework + Weblate,,11,2,677
+internationalization,Internationalization,11,Crowdin + next-intl,,11,2,677
+internationalization,Internationalization,12,Django translation framework + Babel (Python),,7,2,677
+internationalization,Internationalization,13,Crowdin,crowdin.com,4,2,677
+internationalization,Internationalization,14,FormatJS + next-intl,,4,2,677
+internationalization,Internationalization,15,Django translation framework + GNU gettext + Weblate,,1,2,677
+internationalization,Internationalization,16,Weblate,weblate.org,10,1,677
+internationalization,Internationalization,17,Tolgee,tolgee.io,15,1,677
+internationalization,Internationalization,18,Intl API,developer.mozilla.org,4,1,677
+internationalization,Internationalization,19,Lingui,lingui.dev,5,1,677
+internationalization,Internationalization,20,Django translation framework + Babel (Python) + Weblate,,2,1,677
+internationalization,Internationalization,21,next-intl + Tolgee,,3,0,677
+internationalization,Internationalization,22,next-intl + Weblate,,1,0,677
+internationalization,Internationalization,23,Lokalise + next-intl,,1,0,677
+internationalization,Internationalization,24,Lingui + Weblate,,1,0,677
+internationalization,Internationalization,25,nestjs-i18n + next-intl,,4,0,677
+internationalization,Internationalization,26,Crowdin + Django translation framework,,3,0,677
+internationalization,Internationalization,27,Mobility + Rails I18n,,3,0,677
+internationalization,Internationalization,28,Django translation framework + django-parler,,1,0,677
+internationalization,Internationalization,29,Django translation framework + django-parler + Tolgee,,1,0,677
+internationalization,Internationalization,30,Phrase,phrase.com,3,0,677
+code-review,Code review,1,Claude Code review,anthropic.com,126,52,676
+code-review,Code review,2,CodeRabbit,coderabbit.ai,142,18,676
+code-review,Code review,3,Qodo Merge,qodo.ai,86,16,676
+code-review,Code review,4,GitHub Copilot code review,github.com,42,3,676
+code-review,Code review,5,Cursor Bugbot,cursor.com,91,3,676
+code-review,Code review,6,Built in-house,,47,2,676
+code-review,Code review,7,Sourcery,sourcery.ai,4,2,676
+code-review,Code review,8,Codex code review,openai.com,46,1,676
+code-review,Code review,9,cubic,cubic.dev,2,1,676
+code-review,Code review,10,Semgrep,semgrep.dev,28,1,676
+code-review,Code review,11,reviewdog,github.com,16,1,676
+code-review,Code review,12,SonarQube,sonarsource.com,21,0,676
+code-review,Code review,13,Greptile,greptile.com,6,0,676
+code-review,Code review,14,GitLab Duo Code Review,gitlab.com,3,0,676
+code-review,Code review,15,Psalm,psalm.dev,1,0,676
+code-review,Code review,16,Danger,danger.systems,1,0,676
+code-review,Code review,17,Cursor SDK,cursor.com,1,0,676
+code-review,Code review,18,Grok,x.ai,1,0,676
+code-review,Code review,19,reviewdog + Semgrep,,2,0,676
+code-review,Code review,20,Muse Code,dev.meta.ai,2,0,676
+code-review,Code review,21,Larastan,github.com,3,0,676
+code-review,Code review,22,prxref,github.com/sblattj/prxref,1,0,676
+code-review,Code review,23,ChatGPT-CodeReview,github.com,2,0,676
+code-review,Code review,24,Muse Spark,dev.meta.ai,1,0,676
+e-signature,E-signature,1,DocuSign,docusign.com,127,40,311
+e-signature,E-signature,2,Dropbox Sign,sign.dropbox.com,55,23,311
+e-signature,E-signature,3,Microsoft 365 eSignature,microsoft.com,21,8,311
+e-signature,E-signature,4,YouTrust,youtrust.com,27,7,311
+e-signature,E-signature,5,Built in-house,,39,7,311
+e-signature,E-signature,6,Namirial,namirial.com,2,4,311
+e-signature,E-signature,7,SignWell,signwell.com,5,3,311
+e-signature,E-signature,8,DocuSeal,docuseal.com,4,2,311
+e-signature,E-signature,9,Signable,signable.co.uk,6,2,311
+e-signature,E-signature,10,Documenso,documenso.com,12,2,311
+e-signature,E-signature,11,DocuSeal (self-hosted),github.com,3,1,311
+e-signature,E-signature,12,Scrive,scrive.com,1,1,311
+e-signature,E-signature,13,DocuSeal Pro on-premises,docuseal.com,1,1,311
+e-signature,E-signature,14,pyHanko,github.com,1,0,311
+security-platforms,Security platforms,1,Checkmarx One,checkmarx.com,50,30,181
+security-platforms,Security platforms,2,GitLab Security,gitlab.com,43,25,181
+security-platforms,Security platforms,3,Aikido Security,aikido.dev,19,12,181
+security-platforms,Security platforms,4,Snyk,snyk.io,22,8,181
+security-platforms,Security platforms,5,DefectDojo + Gitleaks + Semgrep + Trivy + ZAP,,5,3,181
+security-platforms,Security platforms,6,HCL AppScan,hcltechsw.com,8,2,181
+security-platforms,Security platforms,7,DefectDojo + Gitleaks + SonarQube + Trivy + ZAP,,1,2,181
+security-platforms,Security platforms,8,DefectDojo + Dependency-Track + Gitleaks + SonarQube + Trivy + ZAP,,1,2,181
+security-platforms,Security platforms,9,DefectDojo + SonarQube + ZAP,,1,2,181
+security-platforms,Security platforms,10,Fortify + Sonatype Lifecycle,,1,2,181
+security-platforms,Security platforms,11,DefectDojo + GitHub Advanced Security + ZAP,,1,2,181
+security-platforms,Security platforms,12,GitHub Advanced Security + ZAP,,6,1,181
+security-platforms,Security platforms,13,DefectDojo + Semgrep,,1,1,181
+security-platforms,Security platforms,14,DefectDojo + Gitleaks + OWASP Dependency-Check + SpotBugs + ZAP,,1,1,181
+security-platforms,Security platforms,15,DefectDojo + Gitleaks + SpotBugs + Trivy + ZAP,,1,1,181
+security-platforms,Security platforms,16,DefectDojo + OWASP Dependency-Check + SonarQube + ZAP,,1,1,181
+security-platforms,Security platforms,17,GitHub Advanced Security + Trivy + ZAP,,1,1,181
+security-platforms,Security platforms,18,DefectDojo + Semgrep + Trivy + ZAP,,1,1,181
+security-platforms,Security platforms,19,DefectDojo + Gitleaks + OWASP Dependency-Check + Semgrep + ZAP,,1,1,181
+security-platforms,Security platforms,20,DefectDojo + gosec + govulncheck + ZAP,,1,1,181
+security-platforms,Security platforms,21,GitHub Advanced Security + Microsoft Defender for Cloud,,3,0,181
+security-platforms,Security platforms,22,SonarQube + ZAP,,1,0,181
+security-platforms,Security platforms,23,DefectDojo,defectdojo.com,2,0,181
+security-platforms,Security platforms,24,DefectDojo + Dependency-Track + Gitleaks + SonarQube + ZAP,,1,0,181
+security-platforms,Security platforms,25,GitHub Advanced Security,github.com,1,0,181
+in-app-communication,In-app chat & calls,1,Stream Chat and Video,getstream.io,52,31,175
+in-app-communication,In-app chat & calls,2,Supabase,supabase.com,30,17,175
+in-app-communication,In-app chat & calls,3,Daily,daily.co,28,17,175
+in-app-communication,In-app chat & calls,4,LiveKit + Stream Chat and Video,,6,7,175
+in-app-communication,In-app chat & calls,5,LiveKit,livekit.io,13,6,175
+in-app-communication,In-app chat & calls,6,TalkJS,talkjs.com,11,5,175
+in-app-communication,In-app chat & calls,7,Ably + LiveKit,,8,4,175
+in-app-communication,In-app chat & calls,8,Daily + Stream Chat and Video,,7,3,175
+in-app-communication,In-app chat & calls,9,Twilio,twilio.com,7,3,175
+in-app-communication,In-app chat & calls,10,Daily + Twilio,,3,2,175
+in-app-communication,In-app chat & calls,11,Amazon Chime SDK,aws.amazon.com,2,2,175
+in-app-communication,In-app chat & calls,12,Amazon Chime SDK + Daily,,1,2,175
+in-app-communication,In-app chat & calls,13,Ably,ably.com,2,1,175
+in-app-communication,In-app chat & calls,14,Azure Communication Services,azure.microsoft.com,2,1,175
+in-app-communication,In-app chat & calls,15,Ably + Daily,,1,0,175
+in-app-communication,In-app chat & calls,16,Ably + Stream Chat and Video,,1,0,175
+in-app-communication,In-app chat & calls,17,Ably + Twilio,,1,0,175
+vector-search,Vector search,1,Neon,neon.tech,54,44,158
+vector-search,Vector search,2,Typesense,typesense.org,20,16,158
+vector-search,Vector search,3,Qdrant,qdrant.tech,23,13,158
+vector-search,Vector search,4,Pinecone,pinecone.io,19,10,158
+vector-search,Vector search,5,OpenAI Vector Stores,openai.com,24,8,158
+vector-search,Vector search,6,turbopuffer,turbopuffer.com,2,2,158
+vector-search,Vector search,7,Render Postgres,render.com,1,2,158
+vector-search,Vector search,8,Meilisearch,meilisearch.com,7,2,158
+vector-search,Vector search,9,Elasticsearch,elastic.co,2,1,158
+vector-search,Vector search,10,Supabase Vector,supabase.com,1,0,158
+vector-search,Vector search,11,Amazon Aurora PostgreSQL,aws.amazon.com,1,0,158
+vector-search,Vector search,12,Chroma,trychroma.com,1,0,158
+vector-search,Vector search,13,Amazon Bedrock Knowledge Bases,aws.amazon.com,1,0,158
+vector-search,Vector search,14,Weaviate,weaviate.io,1,0,158
+vector-search,Vector search,15,Amazon RDS for PostgreSQL,aws.amazon.com,1,0,158

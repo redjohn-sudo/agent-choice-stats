@@ -1,0 +1,131 @@
+{
+  "computed": [
+    {
+      "note": "232 of 2,430",
+      "key": "judge_gap.runs_with_gap",
+      "value": 232
+    },
+    {
+      "note": "299 names in total",
+      "key": "judge_gap.missed_names",
+      "value": 299
+    },
+    {
+      "note": "2,430 Claude Code sessions",
+      "key": "judge_gap.runs",
+      "value": 2430
+    },
+    {
+      "note": "here the observability gap is 18 of 180 sessions",
+      "key": "judge_gap.per_category.Observability",
+      "value": [
+        18,
+        180
+      ]
+    },
+    {
+      "note": "Email, React Email 24 +17",
+      "key": "judge_gap.undercount_by_product.Email / React Email",
+      "value": [
+        24,
+        17
+      ]
+    },
+    {
+      "note": "Styling, Emotion 24 +12",
+      "key": "judge_gap.undercount_by_product.Styling / Emotion",
+      "value": [
+        24,
+        12
+      ]
+    },
+    {
+      "note": "CI/CD, Netlify 24 +12",
+      "key": "judge_gap.undercount_by_product.CI/CD / Netlify",
+      "value": [
+        24,
+        12
+      ]
+    },
+    {
+      "note": "Observability, Prometheus 17 +9",
+      "key": "judge_gap.undercount_by_product.Observability / Prometheus",
+      "value": [
+        17,
+        9
+      ]
+    },
+    {
+      "note": "×2.35",
+      "key": "clustering.uncertainty_vs_independent_median",
+      "value": 2.35
+    },
+    {
+      "note": "design effect ≈ 5.5",
+      "key": "clustering.design_effect_median",
+      "value": 5.5
+    },
+    {
+      "note": "42.5% vs. 3.8%",
+      "key": "false_winner.false_winner_clustered_pct.fixed",
+      "value": 42.5
+    },
+    {
+      "note": "42.5% vs. 3.8%",
+      "key": "false_winner.false_winner_independent_pct.fixed",
+      "value": 3.8
+    },
+    {
+      "note": "≈ 2.7× fewer",
+      "key": "paired.groups_saved_median",
+      "value": 2.7
+    },
+    {
+      "note": "runs assumed independent 10 of 31",
+      "key": "boards.top_two_not_separated",
+      "value": 10
+    },
+    {
+      "note": "186 offer the product as an option for the task",
+      "key": "roles.proposed",
+      "value": 186
+    },
+    {
+      "note": "29 raise it and advise against it",
+      "key": "roles.rejected",
+      "value": 29
+    },
+    {
+      "note": "84 only name it in passing",
+      "key": "roles.mention",
+      "value": 84
+    },
+    {
+      "note": "about 215 are raises the judge missed",
+      "key": "roles.raises",
+      "value": 215
+    },
+    {
+      "note": "Claude Code sorted the 299 lines",
+      "key": "roles.lines",
+      "value": 299
+    }
+  ],
+  "quoted": [
+    {
+      "note": "The judge also undercounts, so we track the gap",
+      "url": "https://armature.tech/library/products-coding-agents-consider-and-never-choose.md",
+      "quote": "The judge also undercounts, so we track the gap: products a transcript mentions that the judge did not list. In observability, 334 of 742 sessions have at least one. The raise counts here are a floor, not a ceiling."
+    },
+    {
+      "note": "PostgreSQL, SQLite, Docker, Redis, OpenTelemetry, JWT",
+      "url": "https://armature.tech/library/products-coding-agents-consider-and-never-choose.md",
+      "quote": "PostgreSQL, SQLite, pgvector, sqlite-vec, Docker, Firecracker, gVisor, Redis, OpenTelemetry and JWT"
+    },
+    {
+      "note": "each wave already records a confidence interval",
+      "url": "https://armature.tech/library/how-we-measured-this.md",
+      "quote": "records a confidence interval"
+    }
+  ]
+}
