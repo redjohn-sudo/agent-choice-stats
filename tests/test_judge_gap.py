@@ -56,3 +56,14 @@ def test_armature_substrate_is_never_a_candidate():
     runs = [dict(category="Deployment", cands=["Docker", "Fly.io"])] * 3
     assert registry(runs) == {"Deployment": ["Fly.io"]}
 
+
+
+def test_a_name_inside_another_found_name_counts_once():
+    """Two candidates that are not aliases, one inside the other, on one session: only the longer is kept."""
+    out = [n for n, _ in misses("Use Supabase Storage for files.\nSupabase also has auth.", [], ["Supabase", "Supabase Storage"])]
+    assert out == ["Supabase Storage"]
+
+
+def test_placeholders_are_never_candidates():
+    runs = [{"category": "Files", "cands": ["Custom/DIY", "None needed", "Uploadthing"]}] * 3
+    assert registry(runs)["Files"] == ["Uploadthing"]

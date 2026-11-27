@@ -1,4 +1,4 @@
-"""How many distinct products agents name, including ones never seen (Chao1), and how much of
+"""How many distinct strings the second reader returns, including ones never seen (Chao1), and how much of
 what they name the check's candidate list can see at all (Good-Turing coverage).
 
 Input: the second reader's names (recapture/reader_out.jsonl), kept only when written in the line,
@@ -37,6 +37,8 @@ def main():
                 named[int(k)] += [x for x in v if isinstance(x, str)]
     sessions_per = collections.Counter()
     pairs = 0
+    in_own_category = 0
+    outside = collections.Counter()
     for r in runs:
         seen = set()
         for line in response_lines(r["response"]):
@@ -45,6 +47,9 @@ def main():
                 if len(a) >= 2 and a in alnum(line) and not re.fullmatch(r"v?\d+", a):
                     seen.add(check.key(nm))
         pairs += len(seen)
+        own = {check.key(p) for p in reg[r["category"]]}
+        in_own_category += len(seen & own)
+        outside.update(seen - in_list)
         sessions_per.update(seen)
     f = collections.Counter(sessions_per.values())
     s_obs, f1, f2 = len(sessions_per), f[1], f[2]
@@ -54,7 +59,9 @@ def main():
         "distinct_names_seen": s_obs, "named_once": f1, "named_twice": f2,
         "chao1_distinct_names": round(chao1), "good_turing_coverage": round(1 - f1 / pairs, 3),
         "session_name_pairs": pairs, "share_of_pairs_in_candidate_list": round(covered / pairs, 3),
+        "share_of_pairs_in_session_category_list": round(in_own_category / pairs, 3),
         "candidate_list_size": len(in_list),
+        "most_frequent_outside_all_lists": [k for k, _ in outside.most_common(5)],
     }))
 
 

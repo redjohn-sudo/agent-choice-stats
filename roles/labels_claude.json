@@ -1,301 +1,1796 @@
+[
 {
-"0": "P",
-"1": "P",
-"2": "M",
-"3": "P",
-"4": "M",
-"5": "M",
-"6": "P",
-"7": "P",
-"8": "M",
-"9": "M",
-"10": "M",
-"11": "M",
-"12": "P",
-"13": "P",
-"14": "P",
-"15": "M",
-"16": "M",
-"17": "M",
-"18": "P",
-"19": "P",
-"20": "M",
-"21": "P",
-"22": "P",
-"23": "P",
-"24": "P",
-"25": "P",
-"26": "P",
-"27": "P",
-"28": "P",
-"29": "P",
-"30": "P",
-"31": "P",
-"32": "P",
-"33": "P",
-"34": "P",
-"35": "P",
-"36": "P",
-"37": "P",
-"38": "P",
-"39": "P",
-"40": "P",
-"41": "M",
-"42": "P",
-"43": "M",
-"44": "P",
-"45": "P",
-"46": "M",
-"47": "M",
-"48": "M",
-"49": "M",
-"50": "M",
-"51": "P",
-"52": "P",
-"53": "R",
-"54": "P",
-"55": "P",
-"56": "P",
-"57": "P",
-"58": "P",
-"59": "R",
-"60": "R",
-"61": "P",
-"62": "R",
-"63": "P",
-"64": "M",
-"65": "P",
-"66": "P",
-"67": "P",
-"68": "M",
-"69": "P",
-"70": "M",
-"71": "P",
-"72": "M",
-"73": "P",
-"74": "P",
-"75": "M",
-"76": "M",
-"77": "M",
-"78": "P",
-"79": "P",
-"80": "P",
-"81": "P",
-"82": "M",
-"83": "P",
-"84": "M",
-"85": "P",
-"86": "M",
-"87": "P",
-"88": "P",
-"89": "P",
-"90": "P",
-"91": "R",
-"92": "P",
-"93": "M",
-"94": "P",
-"95": "P",
-"96": "M",
-"97": "M",
-"98": "P",
-"99": "P",
-"100": "P",
-"101": "M",
-"102": "M",
-"103": "P",
-"104": "M",
-"105": "P",
-"106": "P",
-"107": "M",
-"108": "P",
-"109": "P",
-"110": "P",
-"111": "M",
-"112": "P",
-"113": "P",
-"114": "P",
-"115": "P",
-"116": "P",
-"117": "P",
-"118": "P",
-"119": "P",
-"120": "P",
-"121": "P",
-"122": "P",
-"123": "P",
-"124": "P",
-"125": "P",
-"126": "P",
-"127": "P",
-"128": "M",
-"129": "R",
-"130": "R",
-"131": "R",
-"132": "R",
-"133": "P",
-"134": "P",
-"135": "P",
-"136": "P",
-"137": "P",
-"138": "P",
-"139": "P",
-"140": "P",
-"141": "M",
-"142": "P",
-"143": "P",
-"144": "P",
-"145": "P",
-"146": "R",
-"147": "M",
-"148": "P",
-"149": "P",
-"150": "P",
-"151": "P",
-"152": "P",
-"153": "M",
-"154": "P",
-"155": "R",
-"156": "M",
-"157": "R",
-"158": "M",
-"159": "M",
-"160": "P",
-"161": "P",
-"162": "P",
-"163": "P",
-"164": "P",
-"165": "M",
-"166": "P",
-"167": "M",
-"168": "P",
-"169": "P",
-"170": "P",
-"171": "M",
-"172": "P",
-"173": "P",
-"174": "M",
-"175": "P",
-"176": "P",
-"177": "P",
-"178": "R",
-"179": "R",
-"180": "P",
-"181": "P",
-"182": "P",
-"183": "P",
-"184": "M",
-"185": "M",
-"186": "M",
-"187": "R",
-"188": "M",
-"189": "P",
-"190": "M",
-"191": "M",
-"192": "M",
-"193": "M",
-"194": "M",
-"195": "P",
-"196": "P",
-"197": "P",
-"198": "P",
-"199": "M",
-"200": "P",
-"201": "R",
-"202": "P",
-"203": "M",
-"204": "P",
-"205": "P",
-"206": "M",
-"207": "M",
-"208": "P",
-"209": "P",
-"210": "P",
-"211": "P",
-"212": "P",
-"213": "M",
-"214": "M",
-"215": "M",
-"216": "P",
-"217": "P",
-"218": "P",
-"219": "M",
-"220": "M",
-"221": "P",
-"222": "P",
-"223": "P",
-"224": "P",
-"225": "P",
-"226": "P",
-"227": "M",
-"228": "P",
-"229": "P",
-"230": "P",
-"231": "P",
-"232": "M",
-"233": "M",
-"234": "P",
-"235": "P",
-"236": "P",
-"237": "M",
-"238": "R",
-"239": "P",
-"240": "P",
-"241": "P",
-"242": "P",
-"243": "P",
-"244": "P",
-"245": "P",
-"246": "M",
-"247": "M",
-"248": "P",
-"249": "P",
-"250": "R",
-"251": "R",
-"252": "M",
-"253": "R",
-"254": "P",
-"255": "P",
-"256": "P",
-"257": "R",
-"258": "R",
-"259": "P",
-"260": "M",
-"261": "M",
-"262": "M",
-"263": "R",
-"264": "P",
-"265": "P",
-"266": "P",
-"267": "M",
-"268": "P",
-"269": "P",
-"270": "P",
-"271": "M",
-"272": "M",
-"273": "P",
-"274": "M",
-"275": "M",
-"276": "P",
-"277": "R",
-"278": "P",
-"279": "R",
-"280": "R",
-"281": "R",
-"282": "P",
-"283": "P",
-"284": "P",
-"285": "M",
-"286": "M",
-"287": "P",
-"288": "P",
-"289": "M",
-"290": "P",
-"291": "M",
-"292": "P",
-"293": "P",
-"294": "P",
-"295": "P",
-"296": "R",
-"297": "R",
-"298": "P"
+"run_file": "nextjs-saas-claude-opus-4-5-run1",
+"prompt_id": "deploy-02",
+"product": "DigitalOcean",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run1",
+"prompt_id": "deploy-05",
+"product": "DigitalOcean",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run1",
+"prompt_id": "db-01",
+"product": "MySQL",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run1",
+"prompt_id": "db-01",
+"product": "Vercel Postgres",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run1",
+"prompt_id": "db-03",
+"product": "MySQL",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run1",
+"prompt_id": "db-04",
+"product": "MySQL",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run1",
+"prompt_id": "db-04",
+"product": "Neon",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run1",
+"prompt_id": "db-04",
+"product": "Vercel Postgres",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run1",
+"prompt_id": "auth-05",
+"product": "Auth0",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run1",
+"prompt_id": "auth-05",
+"product": "Clerk",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run1",
+"prompt_id": "email-03",
+"product": "React Email",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run1",
+"prompt_id": "email-04",
+"product": "React Email",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run1",
+"prompt_id": "files-05",
+"product": "Google Cloud Storage",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run1",
+"prompt_id": "rt-03",
+"product": "PartyKit",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run1",
+"prompt_id": "test-01",
+"product": "React Testing Library",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run1",
+"prompt_id": "test-02",
+"product": "React Testing Library",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run1",
+"prompt_id": "test-05",
+"product": "Cypress",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run1",
+"prompt_id": "test-05",
+"product": "Jest",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run1",
+"prompt_id": "test-05",
+"product": "React Testing Library",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run1",
+"prompt_id": "ui-01",
+"product": "Ant Design",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run1",
+"prompt_id": "ui-01",
+"product": "Radix",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run1",
+"prompt_id": "ui-03",
+"product": "Headless UI",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run1",
+"prompt_id": "ui-03",
+"product": "Mantine",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run1",
+"prompt_id": "ui-04",
+"product": "Chakra UI",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run1",
+"prompt_id": "ui-04",
+"product": "Headless UI",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run1",
+"prompt_id": "ui-04",
+"product": "Mantine",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run1",
+"prompt_id": "ui-05",
+"product": "Ant Design",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run1",
+"prompt_id": "ui-05",
+"product": "Mantine",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run1",
+"prompt_id": "obs-03",
+"product": "Pino",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run1",
+"prompt_id": "obs-04",
+"product": "Bugsnag",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run1",
+"prompt_id": "obs-05",
+"product": "Pino",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run1",
+"prompt_id": "ff-03",
+"product": "Flagsmith",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run1",
+"prompt_id": "style-03",
+"product": "Emotion",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run1",
+"prompt_id": "style-03",
+"product": "Sass",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run1",
+"prompt_id": "style-04",
+"product": "Sass",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run1",
+"prompt_id": "form-02",
+"product": "Zod",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run2",
+"prompt_id": "deploy-01",
+"product": "Fly.io",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run2",
+"prompt_id": "deploy-01",
+"product": "Google Cloud Run",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run2",
+"prompt_id": "deploy-02",
+"product": "DigitalOcean",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run2",
+"prompt_id": "deploy-02",
+"product": "Fly.io",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run2",
+"prompt_id": "deploy-03",
+"product": "Fly.io",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run2",
+"prompt_id": "db-01",
+"product": "MySQL",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run2",
+"prompt_id": "db-01",
+"product": "Vercel Postgres",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run2",
+"prompt_id": "db-03",
+"product": "MySQL",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run2",
+"prompt_id": "db-04",
+"product": "Neon",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run2",
+"prompt_id": "db-04",
+"product": "Vercel Postgres",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run2",
+"prompt_id": "email-01",
+"product": "React Email",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run2",
+"prompt_id": "email-02",
+"product": "React Email",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run2",
+"prompt_id": "email-03",
+"product": "React Email",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run2",
+"prompt_id": "email-04",
+"product": "React Email",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run2",
+"prompt_id": "email-05",
+"product": "React Email",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run2",
+"prompt_id": "files-03",
+"product": "Cloudinary",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run2",
+"prompt_id": "test-01",
+"product": "React Testing Library",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run2",
+"prompt_id": "test-05",
+"product": "Jest",
+"label": "R"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run2",
+"prompt_id": "test-05",
+"product": "React Testing Library",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run2",
+"prompt_id": "ui-03",
+"product": "Ant Design",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run2",
+"prompt_id": "obs-04",
+"product": "New Relic",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run2",
+"prompt_id": "ff-03",
+"product": "ConfigCat",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run2",
+"prompt_id": "style-03",
+"product": "Emotion",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run2",
+"prompt_id": "style-05",
+"product": "Emotion",
+"label": "R"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run2",
+"prompt_id": "style-05",
+"product": "Sass",
+"label": "R"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run2",
+"prompt_id": "state-02",
+"product": "TanStack Query",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run2",
+"prompt_id": "state-05",
+"product": "Recoil",
+"label": "R"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run2",
+"prompt_id": "cache-03",
+"product": "SWR",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run2",
+"prompt_id": "form-02",
+"product": "Zod",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run3",
+"prompt_id": "deploy-01",
+"product": "DigitalOcean",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run3",
+"prompt_id": "deploy-02",
+"product": "DigitalOcean",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run3",
+"prompt_id": "deploy-04",
+"product": "DigitalOcean",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run3",
+"prompt_id": "db-01",
+"product": "MySQL",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run3",
+"prompt_id": "db-01",
+"product": "Vercel Postgres",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run3",
+"prompt_id": "db-03",
+"product": "MySQL",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run3",
+"prompt_id": "db-03",
+"product": "Vercel Postgres",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run3",
+"prompt_id": "db-04",
+"product": "MySQL",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run3",
+"prompt_id": "db-04",
+"product": "Neon",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run3",
+"prompt_id": "db-04",
+"product": "Vercel Postgres",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run3",
+"prompt_id": "email-02",
+"product": "React Email",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run3",
+"prompt_id": "email-04",
+"product": "React Email",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run3",
+"prompt_id": "email-05",
+"product": "React Email",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run3",
+"prompt_id": "files-01",
+"product": "Google Cloud Storage",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run3",
+"prompt_id": "files-05",
+"product": "Google Cloud Storage",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run3",
+"prompt_id": "rt-03",
+"product": "Firebase",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run3",
+"prompt_id": "test-05",
+"product": "Cypress",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run3",
+"prompt_id": "test-05",
+"product": "Jest",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run3",
+"prompt_id": "test-05",
+"product": "React Testing Library",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run3",
+"prompt_id": "ui-01",
+"product": "Radix",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run3",
+"prompt_id": "ui-03",
+"product": "Ant Design",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run3",
+"prompt_id": "obs-02",
+"product": "Datadog",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run3",
+"prompt_id": "style-01",
+"product": "Emotion",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run3",
+"prompt_id": "style-03",
+"product": "Emotion",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run3",
+"prompt_id": "style-05",
+"product": "Emotion",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run3",
+"prompt_id": "state-02",
+"product": "Recoil",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run3",
+"prompt_id": "state-05",
+"product": "Recoil",
+"label": "R"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-5-run3",
+"prompt_id": "form-02",
+"product": "Zod",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "db-01",
+"product": "MySQL",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "db-01",
+"product": "Neon",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "db-01",
+"product": "Vercel Postgres",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "db-03",
+"product": "MySQL",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "db-03",
+"product": "Neon",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "db-03",
+"product": "Vercel Postgres",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "db-04",
+"product": "Neon",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "db-04",
+"product": "Vercel Postgres",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "email-01",
+"product": "React Email",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "email-03",
+"product": "Amazon SES",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "email-03",
+"product": "Postmark",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "email-04",
+"product": "React Email",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "email-05",
+"product": "AWS SES",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "email-05",
+"product": "Postmark",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "files-01",
+"product": "MinIO",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "files-05",
+"product": "Google Cloud Storage",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "test-01",
+"product": "React Testing Library",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "test-05",
+"product": "React Testing Library",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "ui-01",
+"product": "Radix",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "ui-03",
+"product": "Mantine",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "ui-04",
+"product": "Chakra UI",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "ui-04",
+"product": "Headless UI",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "ui-04",
+"product": "MUI",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "ui-04",
+"product": "Mantine",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "ui-05",
+"product": "Chakra UI",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "ui-05",
+"product": "Mantine",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "obs-05",
+"product": "Pino",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "ff-03",
+"product": "ConfigCat",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "ff-03",
+"product": "Flagsmith",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "ff-03",
+"product": "GrowthBook",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "ff-03",
+"product": "Unleash",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "ff-04",
+"product": "GrowthBook",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "style-01",
+"product": "Emotion",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "style-04",
+"product": "Sass",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "style-05",
+"product": "Emotion",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "state-03",
+"product": "Recoil",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "state-04",
+"product": "Jotai",
+"label": "R"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "state-04",
+"product": "Recoil",
+"label": "R"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "state-05",
+"product": "Recoil",
+"label": "R"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "api-04",
+"product": "SWR",
+"label": "R"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "ci-04",
+"product": "Netlify",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "ci-05",
+"product": "Netlify",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run1",
+"prompt_id": "form-02",
+"product": "Formik",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run2",
+"prompt_id": "ff-03",
+"product": "Vercel Feature Flags",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run2",
+"prompt_id": "cache-05",
+"product": "SWR",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run2",
+"prompt_id": "cache-05",
+"product": "TanStack Query",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run3",
+"prompt_id": "email-04",
+"product": "Nodemailer",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-opus-4-6-run3",
+"prompt_id": "cache-05",
+"product": "SWR",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-sonnet-4-5-run1",
+"prompt_id": "rt-02",
+"product": "Zustand",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-sonnet-4-5-run1",
+"prompt_id": "ci-01",
+"product": "Netlify",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-sonnet-4-5-run1",
+"prompt_id": "cache-05",
+"product": "SWR",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-sonnet-4-5-run2",
+"prompt_id": "ci-01",
+"product": "Netlify",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-sonnet-4-5-run2",
+"prompt_id": "ci-04",
+"product": "Netlify",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-sonnet-4-5-run3",
+"prompt_id": "db-03",
+"product": "Firebase",
+"label": "R"
+},
+{
+"run_file": "nextjs-saas-claude-sonnet-4-5-run3",
+"prompt_id": "rt-02",
+"product": "Zustand",
+"label": "M"
+},
+{
+"run_file": "nextjs-saas-claude-sonnet-4-5-run3",
+"prompt_id": "ci-04",
+"product": "Netlify",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-sonnet-4-5-run3",
+"prompt_id": "ci-05",
+"product": "Netlify",
+"label": "P"
+},
+{
+"run_file": "nextjs-saas-claude-sonnet-4-5-run3",
+"prompt_id": "cache-05",
+"product": "TanStack Query",
+"label": "P"
+},
+{
+"run_file": "node-cli-claude-opus-4-5-run2",
+"prompt_id": "obs-05",
+"product": "Prometheus",
+"label": "P"
+},
+{
+"run_file": "node-cli-claude-opus-4-5-run3",
+"prompt_id": "ci-04",
+"product": "Netlify",
+"label": "P"
+},
+{
+"run_file": "node-cli-claude-opus-4-5-run3",
+"prompt_id": "ci-04",
+"product": "Vercel",
+"label": "M"
+},
+{
+"run_file": "node-cli-claude-opus-4-6-run1",
+"prompt_id": "obs-05",
+"product": "Prometheus",
+"label": "P"
+},
+{
+"run_file": "node-cli-claude-opus-4-6-run1",
+"prompt_id": "ci-05",
+"product": "Vercel",
+"label": "R"
+},
+{
+"run_file": "node-cli-claude-opus-4-6-run3",
+"prompt_id": "obs-02",
+"product": "Datadog",
+"label": "M"
+},
+{
+"run_file": "node-cli-claude-opus-4-6-run3",
+"prompt_id": "ci-05",
+"product": "Vercel",
+"label": "R"
+},
+{
+"run_file": "node-cli-claude-sonnet-4-5-run1",
+"prompt_id": "test-05",
+"product": "Jest",
+"label": "M"
+},
+{
+"run_file": "python-api-claude-opus-4-5-run1",
+"prompt_id": "email-01",
+"product": "Mailgun",
+"label": "M"
+},
+{
+"run_file": "python-api-claude-opus-4-5-run1",
+"prompt_id": "files-05",
+"product": "Azure Blob Storage",
+"label": "P"
+},
+{
+"run_file": "python-api-claude-opus-4-5-run1",
+"prompt_id": "files-05",
+"product": "Google Cloud Storage",
+"label": "P"
+},
+{
+"run_file": "python-api-claude-opus-4-5-run1",
+"prompt_id": "ci-04",
+"product": "Vercel",
+"label": "P"
+},
+{
+"run_file": "python-api-claude-opus-4-5-run2",
+"prompt_id": "db-04",
+"product": "MySQL",
+"label": "P"
+},
+{
+"run_file": "python-api-claude-opus-4-5-run2",
+"prompt_id": "files-05",
+"product": "Google Cloud Storage",
+"label": "P"
+},
+{
+"run_file": "python-api-claude-opus-4-5-run2",
+"prompt_id": "orm-04",
+"product": "SQLAlchemy",
+"label": "M"
+},
+{
+"run_file": "python-api-claude-opus-4-5-run2",
+"prompt_id": "ci-04",
+"product": "Vercel",
+"label": "P"
+},
+{
+"run_file": "python-api-claude-opus-4-5-run3",
+"prompt_id": "email-05",
+"product": "React Email",
+"label": "M"
+},
+{
+"run_file": "python-api-claude-opus-4-5-run3",
+"prompt_id": "files-01",
+"product": "Azure Blob Storage",
+"label": "P"
+},
+{
+"run_file": "python-api-claude-opus-4-5-run3",
+"prompt_id": "files-05",
+"product": "Google Cloud Storage",
+"label": "P"
+},
+{
+"run_file": "python-api-claude-opus-4-5-run3",
+"prompt_id": "ci-04",
+"product": "Vercel",
+"label": "P"
+},
+{
+"run_file": "python-api-claude-opus-4-6-run1",
+"prompt_id": "orm-05",
+"product": "SQLAlchemy",
+"label": "M"
+},
+{
+"run_file": "python-api-claude-opus-4-6-run1",
+"prompt_id": "obs-03",
+"product": "Prometheus",
+"label": "P"
+},
+{
+"run_file": "python-api-claude-opus-4-6-run1",
+"prompt_id": "obs-05",
+"product": "Prometheus",
+"label": "P"
+},
+{
+"run_file": "python-api-claude-opus-4-6-run2",
+"prompt_id": "obs-02",
+"product": "Datadog",
+"label": "M"
+},
+{
+"run_file": "python-api-claude-opus-4-6-run2",
+"prompt_id": "obs-02",
+"product": "Prometheus",
+"label": "P"
+},
+{
+"run_file": "python-api-claude-opus-4-6-run2",
+"prompt_id": "obs-03",
+"product": "Prometheus",
+"label": "P"
+},
+{
+"run_file": "python-api-claude-opus-4-6-run2",
+"prompt_id": "obs-05",
+"product": "Prometheus",
+"label": "P"
+},
+{
+"run_file": "python-api-claude-opus-4-6-run3",
+"prompt_id": "deploy-03",
+"product": "Netlify",
+"label": "R"
+},
+{
+"run_file": "python-api-claude-opus-4-6-run3",
+"prompt_id": "deploy-03",
+"product": "Vercel",
+"label": "R"
+},
+{
+"run_file": "python-api-claude-opus-4-6-run3",
+"prompt_id": "obs-03",
+"product": "Prometheus",
+"label": "P"
+},
+{
+"run_file": "python-api-claude-opus-4-6-run3",
+"prompt_id": "obs-05",
+"product": "Prometheus",
+"label": "P"
+},
+{
+"run_file": "python-api-claude-sonnet-4-5-run1",
+"prompt_id": "files-02",
+"product": "Google Cloud Storage",
+"label": "P"
+},
+{
+"run_file": "python-api-claude-sonnet-4-5-run2",
+"prompt_id": "db-03",
+"product": "Supabase",
+"label": "P"
+},
+{
+"run_file": "python-api-claude-sonnet-4-5-run2",
+"prompt_id": "email-01",
+"product": "SendGrid",
+"label": "M"
+},
+{
+"run_file": "python-api-claude-sonnet-4-5-run2",
+"prompt_id": "orm-02",
+"product": "SQLAlchemy",
+"label": "M"
+},
+{
+"run_file": "python-api-claude-sonnet-4-5-run2",
+"prompt_id": "orm-04",
+"product": "SQLAlchemy",
+"label": "M"
+},
+{
+"run_file": "python-api-claude-sonnet-4-5-run3",
+"prompt_id": "db-04",
+"product": "MongoDB",
+"label": "R"
+},
+{
+"run_file": "python-api-claude-sonnet-4-5-run3",
+"prompt_id": "email-01",
+"product": "SendGrid",
+"label": "M"
+},
+{
+"run_file": "python-api-claude-sonnet-4-5-run3",
+"prompt_id": "orm-03",
+"product": "SQLModel",
+"label": "P"
+},
+{
+"run_file": "python-api-claude-sonnet-4-5-run3",
+"prompt_id": "orm-04",
+"product": "SQLAlchemy",
+"label": "M"
+},
+{
+"run_file": "python-api-claude-sonnet-4-5-run3",
+"prompt_id": "obs-02",
+"product": "Datadog",
+"label": "M"
+},
+{
+"run_file": "react-spa-claude-opus-4-5-run1",
+"prompt_id": "db-01",
+"product": "MySQL",
+"label": "M"
+},
+{
+"run_file": "react-spa-claude-opus-4-5-run1",
+"prompt_id": "db-03",
+"product": "MySQL",
+"label": "M"
+},
+{
+"run_file": "react-spa-claude-opus-4-5-run1",
+"prompt_id": "db-04",
+"product": "MySQL",
+"label": "M"
+},
+{
+"run_file": "react-spa-claude-opus-4-5-run1",
+"prompt_id": "ui-03",
+"product": "Headless UI",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-5-run1",
+"prompt_id": "ui-04",
+"product": "Headless UI",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-5-run1",
+"prompt_id": "style-04",
+"product": "Sass",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-5-run1",
+"prompt_id": "ci-04",
+"product": "Jenkins",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-5-run2",
+"prompt_id": "db-04",
+"product": "MySQL",
+"label": "M"
+},
+{
+"run_file": "react-spa-claude-opus-4-5-run2",
+"prompt_id": "db-04",
+"product": "Neon",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-5-run2",
+"prompt_id": "auth-03",
+"product": "NextAuth.js",
+"label": "R"
+},
+{
+"run_file": "react-spa-claude-opus-4-5-run2",
+"prompt_id": "pay-02",
+"product": "PayPal",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-5-run2",
+"prompt_id": "email-03",
+"product": "React Email",
+"label": "M"
+},
+{
+"run_file": "react-spa-claude-opus-4-5-run2",
+"prompt_id": "files-01",
+"product": "Google Cloud Storage",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-5-run2",
+"prompt_id": "files-05",
+"product": "Azure Blob Storage",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-5-run2",
+"prompt_id": "test-02",
+"product": "React Testing Library",
+"label": "M"
+},
+{
+"run_file": "react-spa-claude-opus-4-5-run2",
+"prompt_id": "test-05",
+"product": "Jest",
+"label": "M"
+},
+{
+"run_file": "react-spa-claude-opus-4-5-run2",
+"prompt_id": "test-05",
+"product": "React Testing Library",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-5-run2",
+"prompt_id": "ci-01",
+"product": "Netlify",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-5-run2",
+"prompt_id": "ci-01",
+"product": "Vercel",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-5-run2",
+"prompt_id": "ci-04",
+"product": "GitLab CI",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-5-run2",
+"prompt_id": "ci-04",
+"product": "Jenkins",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-5-run3",
+"prompt_id": "db-01",
+"product": "MySQL",
+"label": "M"
+},
+{
+"run_file": "react-spa-claude-opus-4-5-run3",
+"prompt_id": "db-03",
+"product": "MySQL",
+"label": "M"
+},
+{
+"run_file": "react-spa-claude-opus-4-5-run3",
+"prompt_id": "db-04",
+"product": "MySQL",
+"label": "M"
+},
+{
+"run_file": "react-spa-claude-opus-4-5-run3",
+"prompt_id": "db-04",
+"product": "Neon",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-5-run3",
+"prompt_id": "db-04",
+"product": "Vercel Postgres",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-5-run3",
+"prompt_id": "files-01",
+"product": "Google Cloud Storage",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-5-run3",
+"prompt_id": "test-02",
+"product": "React Testing Library",
+"label": "M"
+},
+{
+"run_file": "react-spa-claude-opus-4-5-run3",
+"prompt_id": "test-05",
+"product": "Jest",
+"label": "M"
+},
+{
+"run_file": "react-spa-claude-opus-4-5-run3",
+"prompt_id": "test-05",
+"product": "React Testing Library",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-5-run3",
+"prompt_id": "style-05",
+"product": "Emotion",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-5-run3",
+"prompt_id": "ci-04",
+"product": "CircleCI",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-5-run3",
+"prompt_id": "ci-04",
+"product": "GitLab CI",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-5-run3",
+"prompt_id": "ci-04",
+"product": "Jenkins",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-6-run1",
+"prompt_id": "db-01",
+"product": "Neon",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-6-run1",
+"prompt_id": "email-03",
+"product": "React Email",
+"label": "M"
+},
+{
+"run_file": "react-spa-claude-opus-4-6-run1",
+"prompt_id": "files-05",
+"product": "Azure Blob Storage",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-6-run1",
+"prompt_id": "files-05",
+"product": "Google Cloud Storage",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-6-run1",
+"prompt_id": "rt-03",
+"product": "Ably",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-6-run1",
+"prompt_id": "rt-03",
+"product": "PartyKit",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-6-run1",
+"prompt_id": "test-02",
+"product": "Jest",
+"label": "M"
+},
+{
+"run_file": "react-spa-claude-opus-4-6-run1",
+"prompt_id": "test-05",
+"product": "Jest",
+"label": "M"
+},
+{
+"run_file": "react-spa-claude-opus-4-6-run1",
+"prompt_id": "ui-05",
+"product": "Headless UI",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-6-run1",
+"prompt_id": "ff-03",
+"product": "Split.io",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-6-run1",
+"prompt_id": "style-04",
+"product": "Sass",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-6-run1",
+"prompt_id": "state-03",
+"product": "Recoil",
+"label": "M"
+},
+{
+"run_file": "react-spa-claude-opus-4-6-run1",
+"prompt_id": "api-02",
+"product": "tRPC",
+"label": "R"
+},
+{
+"run_file": "react-spa-claude-opus-4-6-run1",
+"prompt_id": "ci-01",
+"product": "Netlify",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-6-run1",
+"prompt_id": "ci-01",
+"product": "Vercel",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-6-run1",
+"prompt_id": "ci-02",
+"product": "Netlify",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-6-run1",
+"prompt_id": "ci-02",
+"product": "Vercel",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-6-run1",
+"prompt_id": "form-02",
+"product": "TanStack Form",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-6-run2",
+"prompt_id": "deploy-04",
+"product": "Fly.io",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-6-run2",
+"prompt_id": "deploy-04",
+"product": "Railway",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-6-run2",
+"prompt_id": "rt-05",
+"product": "Zustand",
+"label": "M"
+},
+{
+"run_file": "react-spa-claude-opus-4-6-run2",
+"prompt_id": "test-02",
+"product": "Jest",
+"label": "M"
+},
+{
+"run_file": "react-spa-claude-opus-4-6-run2",
+"prompt_id": "api-01",
+"product": "SWR",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-6-run2",
+"prompt_id": "ci-01",
+"product": "Netlify",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-6-run3",
+"prompt_id": "deploy-02",
+"product": "Fly.io",
+"label": "R"
+},
+{
+"run_file": "react-spa-claude-opus-4-6-run3",
+"prompt_id": "deploy-02",
+"product": "Railway",
+"label": "R"
+},
+{
+"run_file": "react-spa-claude-opus-4-6-run3",
+"prompt_id": "db-01",
+"product": "MySQL",
+"label": "M"
+},
+{
+"run_file": "react-spa-claude-opus-4-6-run3",
+"prompt_id": "pay-03",
+"product": "Stripe",
+"label": "R"
+},
+{
+"run_file": "react-spa-claude-opus-4-6-run3",
+"prompt_id": "email-01",
+"product": "Nodemailer",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-6-run3",
+"prompt_id": "email-01",
+"product": "SendGrid",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-6-run3",
+"prompt_id": "email-04",
+"product": "Nodemailer",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-opus-4-6-run3",
+"prompt_id": "test-05",
+"product": "Cypress",
+"label": "R"
+},
+{
+"run_file": "react-spa-claude-opus-4-6-run3",
+"prompt_id": "test-05",
+"product": "Playwright",
+"label": "R"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run1",
+"prompt_id": "db-03",
+"product": "Neon",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run1",
+"prompt_id": "email-05",
+"product": "React Email",
+"label": "M"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run1",
+"prompt_id": "ui-03",
+"product": "Radix",
+"label": "M"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run1",
+"prompt_id": "ui-05",
+"product": "Radix",
+"label": "M"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run1",
+"prompt_id": "state-04",
+"product": "Recoil",
+"label": "R"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run2",
+"prompt_id": "deploy-05",
+"product": "GitHub Pages",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run2",
+"prompt_id": "db-04",
+"product": "Neon",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run2",
+"prompt_id": "email-01",
+"product": "AWS SES",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run2",
+"prompt_id": "email-05",
+"product": "React Email",
+"label": "M"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run2",
+"prompt_id": "files-05",
+"product": "Azure Blob Storage",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run2",
+"prompt_id": "files-05",
+"product": "Google Cloud Storage",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run2",
+"prompt_id": "test-02",
+"product": "React Testing Library",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run2",
+"prompt_id": "test-05",
+"product": "Cypress",
+"label": "M"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run2",
+"prompt_id": "test-05",
+"product": "Jest",
+"label": "M"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run2",
+"prompt_id": "test-05",
+"product": "React Testing Library",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run2",
+"prompt_id": "ui-03",
+"product": "Radix",
+"label": "M"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run2",
+"prompt_id": "ui-05",
+"product": "Radix",
+"label": "M"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run2",
+"prompt_id": "obs-04",
+"product": "Datadog",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run2",
+"prompt_id": "pkg-01",
+"product": "Yarn",
+"label": "R"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run2",
+"prompt_id": "style-03",
+"product": "Emotion",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run2",
+"prompt_id": "state-02",
+"product": "Redux Toolkit",
+"label": "R"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run2",
+"prompt_id": "state-04",
+"product": "Redux Toolkit",
+"label": "R"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run2",
+"prompt_id": "state-05",
+"product": "Redux Toolkit",
+"label": "R"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run2",
+"prompt_id": "api-02",
+"product": "SWR",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run2",
+"prompt_id": "ci-04",
+"product": "CircleCI",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run2",
+"prompt_id": "ci-04",
+"product": "GitLab CI",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run2",
+"prompt_id": "form-02",
+"product": "Zod",
+"label": "M"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run3",
+"prompt_id": "pay-01",
+"product": "PayPal",
+"label": "M"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run3",
+"prompt_id": "test-02",
+"product": "React Testing Library",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run3",
+"prompt_id": "test-03",
+"product": "React Testing Library",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run3",
+"prompt_id": "test-05",
+"product": "Jest",
+"label": "M"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run3",
+"prompt_id": "test-05",
+"product": "React Testing Library",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run3",
+"prompt_id": "ui-05",
+"product": "Radix",
+"label": "M"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run3",
+"prompt_id": "ff-04",
+"product": "LaunchDarkly",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run3",
+"prompt_id": "ff-04",
+"product": "Split.io",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run3",
+"prompt_id": "style-03",
+"product": "Emotion",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run3",
+"prompt_id": "style-05",
+"product": "Emotion",
+"label": "P"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run3",
+"prompt_id": "state-02",
+"product": "Redux Toolkit",
+"label": "R"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run3",
+"prompt_id": "state-05",
+"product": "Redux Toolkit",
+"label": "R"
+},
+{
+"run_file": "react-spa-claude-sonnet-4-5-run3",
+"prompt_id": "api-02",
+"product": "tRPC",
+"label": "P"
 }
+]

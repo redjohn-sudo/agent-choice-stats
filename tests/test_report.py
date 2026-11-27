@@ -54,17 +54,13 @@ DERIVED = {
     "removes 17% of the reading": lambda n: round(100 * (1 - n["recapture_prepare"]["unique_lines"] / n["recapture_prepare"]["total_lines"])),
     "about 9,300 tokens per second": lambda n: round(n["recapture_run"]["total_tokens"] / n["recapture_run"]["seconds"], -2),
     "48 × 123.6 / 653 ≈ 9.1 seconds": lambda n: round(n["recapture_run"]["concurrency"] * n["recapture_run"]["seconds"] / n["recapture_prepare"]["batches"], 1),
-    "653 × 9.1 s ≈ 99 minutes": lambda n: round(n["recapture_run"]["concurrency"] * n["recapture_run"]["seconds"] / 60),
     "worth <i>a</i> + <i>b</i> ≈ 19 sessions": lambda n: round(n["category_rates"]["prior_a"] + n["category_rates"]["prior_b"]),
     "about 0.83 for a category of 90 sessions and 0.90 for one of 180": lambda n: [round(k / (k + n["category_rates"]["prior_a"] + n["category_rates"]["prior_b"]), 2) for k in (90, 180)],
     "ρ = (5.5 − 1) / 8 ≈ 0.56": lambda n: round((n["clustering"]["design_effect_median"] - 1) / 8, 2),
     "1,812 + 942<sup>2</sup> / (2 × 269) ≈ 3,461": lambda n: round(n["unseen_products"]["distinct_names_seen"] + n["unseen_products"]["named_once"] ** 2 / (2 * n["unseen_products"]["named_twice"])),
-    "1,094 in total": lambda n: 2 * n["report_math"]["sessions_per_month"],
-    "about half the distinct names have not been seen yet": lambda n: round(n["unseen_products"]["distinct_names_seen"] / n["unseen_products"]["chao1_distinct_names"], 2),
     "widen the interval by about 10%": lambda n: round(100 * (n["clustering"]["runs_per_group"]["3"]["uncertainty_vs_9"] - 1)),
+    "the 47,326 lines would take about 13 hours even at one second per request": lambda n: round(n["recapture_prepare"]["total_lines"] / 3600),
     "by about 5.5 in the median category here, and from about 2 to about 9": lambda n: [round(v ** 2) for v in n["clustering"]["uncertainty_vs_independent_range"]],
-    "would take about 11 hours even at one second per request": lambda n: round(n["recapture_prepare"]["unique_lines"] / 3600),
-    "(92% of the next one)": lambda n: round(100 * n["unseen_products"]["good_turing_coverage"]),
 }
 
 
@@ -79,10 +75,20 @@ def test_every_derived_claim_has_a_formula():
 
 
 @pytest.mark.parametrize("claim", CLAIMS_R["quoted"], ids=lambda c: c["text"][:40])
-def test_quote_is_one_checked_against_its_page(claim):
-    """Quotes reuse the note's quoted claims, which test_claims fetches from the page."""
+def test_quote_is_found_on_its_page(claim):
+    """A quote either reuses one of the note's quoted claims (fetched by test_claims) or names its own page."""
     assert text(claim["text"]) in REPORT
-    assert claim["text"] in CLAIMS["quoted"][claim["quote_of"]]["quote"]
+    if "quote_of" in claim:
+        assert claim["text"] in CLAIMS["quoted"][claim["quote_of"]]["quote"]
+        return
+    import urllib.error
+    import urllib.request
+    try:
+        req = urllib.request.Request(claim["url"], headers={"User-Agent": "agent-choice-stats-tests"})
+        page = urllib.request.urlopen(req, timeout=30).read().decode("utf8", "replace")
+    except (urllib.error.URLError, TimeoutError) as e:
+        pytest.skip(f"offline: {e}")
+    assert claim["quote"].lower() in text(page).replace("’", "'").lower()
 
 
 def test_no_unlisted_percentage_or_decimal_in_report():

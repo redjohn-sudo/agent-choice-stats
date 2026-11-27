@@ -3,8 +3,8 @@
 Small categories give noisy rates. Each category's rate is drawn from a common Beta(a, b);
 a and b are fitted by maximum marginal likelihood across the categories, then each category
 gets the posterior Beta(a + k, b + n - k). Categories with fewer sessions move more toward
-the overall rate. Sessions are treated as independent within a category, which the appendix
-shows is optimistic, so the intervals are too narrow rather than too wide.
+the overall rate. Sessions are treated as independent within a category, which report
+section 10 shows is optimistic, so the intervals are too narrow rather than too wide.
 """
 import json
 import math
@@ -44,7 +44,10 @@ def main():
         rows.append({"category": c, "sessions": n[c], "with_gap": k[c], "raw_rate": round(k[c] / n[c], 3),
                      "pooled_rate": round(float((a + k[c]) / (a + b + n[c])), 3),
                      "pooled_95": [round(float(x), 3) for x in np.percentile(post, [2.5, 97.5])]})
-    print(json.dumps({"prior_a": round(float(a), 2), "prior_b": round(float(b), 2),
+    sizes = {c: len(reg[c]) for c in n}
+    print(json.dumps({"prior_a": round(float(a), 3), "prior_b": round(float(b), 3),
+                      "candidates_per_category_min": min(sizes.values()), "candidates_per_category_max": max(sizes.values()),
+                      "package_manager_candidates": sizes.get("Package Manager"),
                       "prior_mean": round(float(a / (a + b)), 3), "categories": rows}))
 
 

@@ -41,7 +41,7 @@
   <div class="meta">Technical report &nbsp;·&nbsp; github.com/redjohn-sudo/agent-choice-stats &nbsp;·&nbsp; 27 November 2026</div>
 </header>
 
-<p>This report is the long version of a two-page note. The note says what I found; this one shows how each number is computed, what each method assumes, and where it can be wrong. Every measured number below is either recomputed by <code>reproduce.py</code> and checked by the tests, or quoted from a public page and checked against that page.</p>
+<p>This report is the long version of a two-page note. The note says what I found; this one shows how each number is computed, what each method assumes, and where it can be wrong. Every measured number below is either recomputed by <code>reproduce.py</code> and checked by the tests, or quoted from a public page and checked against that page. The one exception is the second reader's run time and settings, which are read from the run log committed with its output.</p>
 
 <ol class="contents">
   <li>The question</li>
@@ -52,7 +52,7 @@
   <li>How much the check misses</li>
   <li>Reading 39,121 lines in two minutes</li>
   <li>Rates per category, with partial pooling</li>
-  <li>How many products exist</li>
+  <li>What the candidate list can see</li>
   <li>Runs that depend on each other</li>
   <li>Limits</li>
   <li>How this was made, and how to reproduce it</li>
@@ -80,9 +80,9 @@
 
 <h3><span class="n">3.1</span> The candidate list</h3>
 
-<p>A product is a candidate in a category if the judge itself recorded it as a primary or alternative pick in at least 3 sessions of that category. The list is built from the judge's own output, not from me. I then remove four kinds of names: generic terms that are not products (REST API, WebSockets, localStorage and similar), Armature's substrate list (PostgreSQL, SQLite, pgvector, sqlite-vec, Docker, Firecracker, gVisor, Redis, OpenTelemetry and JWT), names that are all lowercase, and placeholders such as "Custom" or "None". What is left is 126 distinct candidate names across the 20 categories.</p>
+<p>A product is a candidate in a category if the judge itself recorded it as a primary or alternative pick in at least 3 sessions of that category. The list is built from the judge's own output, not from me. I then remove four kinds of names: generic terms that are not products (REST API, WebSockets, localStorage and similar), the ten names on Armature's substrate list (PostgreSQL, SQLite, pgvector, sqlite-vec, Docker, Firecracker, gVisor, Redis, OpenTelemetry and JWT), names that are all lowercase, and placeholders such as "Custom" or "None". Armature excludes each substrate name only on the boards where it is substrate (Redis on the cloud and database boards, for example); I remove all ten in every category, which is simpler and stricter. What is left is 126 distinct candidate names across the 20 categories (129 before aliases such as MUI and Material UI are folded). Lists range from 1 to 11 names per category.</p>
 
-<p>The threshold of 3 keeps out names the judge saw once by accident. Lowercase names are dropped because a word like "yarn" or "emotion" can be an ordinary word; the cost is that real lowercase names such as styled-components are never counted. Section 6 measures that cost.</p>
+<p>The threshold of 3 keeps out names the judge saw once by accident. Lowercase names are dropped because a word like "yarn" or "emotion" can be an ordinary word; the cost is that names written only in lowercase are never candidates (npm, pnpm and bun, for example, so Package Manager has a single candidate, Yarn). Section 6 measures part of that cost: capitalised candidates written in another case, such as styled-components for Styled Components. Candidates that exist only in lowercase are outside both detectors.</p>
 
 <h3><span class="n">3.2</span> Matching</h3>
 
@@ -90,11 +90,11 @@
 
 <h3><span class="n">3.3</span> Listed by the judge</h3>
 
-<p>A candidate is <i>listed</i> if the judge's extraction for that session holds it in any field. Names are compared on a key: lowercase, letters and digits only, text in brackets removed, and known aliases folded together (MUI, Material UI and Material-UI are one key; so are AWS SES, Amazon SES and SES; Postgres and PostgreSQL; and five other groups). A candidate also counts as listed if its key contains, or is contained in, a listed key longer than two characters, so "Vercel Postgres + Drizzle" in the judge's list covers the candidate Vercel Postgres. This rule can also hide a real miss (a listed "React" covers React Hook Form), which keeps the count on the low side.</p>
+<p>A candidate is <i>listed</i> if the judge's extraction for that session holds it in any field. Names are compared on a key: lowercase, letters and digits only, text in brackets removed, and known aliases folded together (MUI, Material UI and Material-UI are one key; so are AWS SES, Amazon SES and SES; Postgres and PostgreSQL; and five other groups). A candidate also counts as listed if its key contains, or is contained in, a listed key longer than two characters, so "Vercel Postgres + Drizzle" in the judge's list covers the candidate Vercel Postgres. This rule also hides 72 pairs that may be real misses, mostly where one product's name contains another's: a listed "Supabase Storage" covers the candidate Supabase (26 times), and a listed "Redux" covers Redux Toolkit (22 times). It keeps the count on the low side.</p>
 
 <h3><span class="n">3.4</span> A miss</h3>
 
-<p>A miss is a (session, candidate) pair where the candidate is named and not listed. The check keeps the first line where the name appears. If two found names on one session are one product written two ways (Radix and Radix UI), the shorter one is dropped. Here is a real miss, in the Databases category, for Neon:</p>
+<p>A miss is a (session, candidate) pair where the candidate is named and not listed. The check keeps the first line where the name appears. Names that share an alias key count once on a session (Radix and Radix UI are reported as Radix). If one found name is contained in another found name on the same session, only the longer is kept; on this data that rule never fires, but it has a test. Here is a real miss, in the Databases category, for Neon:</p>
 
 <div class="line">- Hosted options: Vercel Postgres, Supabase, Neon, Railway</div>
 
@@ -102,7 +102,7 @@
 
 <h3><span class="n">3.5</span> Tests</h3>
 
-<p>The check has 10 regression tests, one per rule or edge case: a named and unlisted product is a miss with its line; a listed product is not; an alias or a variant in the judge's list is not; two names of one product count once; matching is case sensitive; word boundaries hold; names inside links do not count; the candidate list keeps only repeated, capitalised, non-generic names; and Armature's substrate is never a candidate.</p>
+<p>The check has 12 regression tests, one per rule or edge case: a named and unlisted product is a miss with its line; a listed product is not; an alias or a variant in the judge's list is not; two names of one product count once; a name inside another found name counts once; matching is case sensitive; word boundaries hold; names inside links do not count; the candidate list keeps only repeated, capitalised, non-generic names; placeholders are never candidates; and Armature's substrate is never a candidate.</p>
 
 <h2><span class="n">4</span>What the check finds</h2>
 
@@ -112,7 +112,7 @@
 
 <p>The rate varies a lot by category, from UI Components (19 of 90 sessions) to Background Jobs (0 of 90). Section 8 gives the full table with a model that handles the small counts. Observability, the category Armature quotes, is 18 of 180 sessions here against 334 of 742 in theirs. The two numbers do not measure the same thing: their gap counts any product a transcript mentions, mine only the 126 candidates, and their judge, prompts and agents are different. So I do not compare the two rates.</p>
 
-<p>Per product, the question that matters is how much the check would change a count. The first eight rows are the products where the check adds the most relative to what the judge listed; the last four are the other products with more than ten additions. Each row shows the role of the added lines from section 5 (P proposed, R rejected, M mention).</p>
+<p>Per product, the question that matters is how much the check would change a count. The first eight rows are the products where the check adds the most relative to what the judge listed (TanStack Query in Caching, 4 listed and 2 added, ties the last three of them and is left out); the last four are the other products with more than ten additions. Each row shows the role of the added lines from section 5 (P proposed, R rejected, M mention).</p>
 
 <table class="avoid">
   <tr><th style="width:44%">Category / product</th><th class="num">Judge listed</th><th class="num">Check adds</th><th class="num">P</th><th class="num">R</th><th class="num">M</th></tr>
@@ -163,7 +163,7 @@ M  Authentication / Auth0      5. **Free** - Unlike Clerk/Auth0, no per-user pri
 
 <p>Catch fish, mark them, release them, catch again. If the second catch is a fair sample, the share of marked fish in it estimates the share of the lake you marked the first time. Here the "fish" are (session, candidate) pairs that are named and not listed. The first catch is the check. The second is an independent reader.</p>
 
-<p>The reader is Qwen3-30B-A3B-Instruct, through Nebius Token Factory. It reads bare lines, with no category, no judge list and no candidate list, and returns every product each line names. A name it returns is kept only if it is written in the line, so it cannot invent one. The same folding and the same "not listed" test as the check are then applied to its names, restricted to the same 126 candidates. So both detectors look for the same thing by different means: one by exact rules, one by reading.</p>
+<p>The reader is Qwen3-30B-A3B-Instruct, through Nebius Token Factory. It reads bare lines, with no category, no judge list and no candidate list, and returns every product each line names. A name it returns is kept only if its letters and digits appear in the line, ignoring case and punctuation, so it cannot invent one. The same folding and the same "not listed" test as the check are then applied to its names, restricted to the candidates of the session's category. So both detectors look for the same thing by different means: one by exact rules, one by reading.</p>
 
 <h3><span class="n">6.2</span> The estimate</h3>
 
@@ -188,13 +188,13 @@ M  Authentication / Auth0      5. **Free** - Unlike Clerk/Auth0, no per-user pri
 
 <h3><span class="n">6.4</span> What the estimate assumes</h3>
 
-<p>Capture-recapture assumes that the population is closed (true here: the sessions are fixed), and that the two catches are independent: being found by the check does not change the chance of being found by the reader. That second assumption fails in a known direction. Both detectors are more likely to catch prominent names, such as a product in bold at the start of a bullet. When catchability is shared like that, the overlap <i>m</i> is larger than it would be under independence, and the estimate comes out too low. So 324 is a lower estimate of the total, and 92% is an upper estimate of the check's recall.</p>
+<p>Capture-recapture assumes that the population is closed (true here: the sessions are fixed), and that the two catches are independent: being found by the check does not change the chance of being found by the reader. That second assumption probably fails, and probably in one direction. Both detectors are likely to catch prominent names more easily, such as a product in bold at the start of a bullet. When catchability is shared like that, the overlap <i>m</i> is larger than it would be under independence, and the estimate comes out too low. I have not measured that dependence. There is also a class the check can never catch (the reader-only finds below), and how that biases the estimate depends on the reader's recall on that class. So 324 is more likely too low than too high, and 92% more likely too high than too low.</p>
 
 <p>The 16 pairs the reader found alone show exactly where the rules are blind. Each is either a short or alternative name the check does not search for (React Query for TanStack Query, 5 times; GCS for Google Cloud Storage) or a name written with a different case than the candidate (styled-components, emotion, yarn, react-email, BugSnag, Uploadthing). Both are fixable: the check already knows these aliases when it compares with the judge's list, and could also search the text for them; lowercase names could be matched inside code spans or package names only. I left the rules as they are so the numbers in this report stay the ones the tests check.</p>
 
 <h2><span class="n">7</span>Reading 39,121 lines in two minutes</h2>
 
-<p>A second reader is only useful if it is cheap enough to run on every wave. Sent one line per request and one request at a time, the 39,121 distinct lines would take about 11 hours even at one second per request. Three changes bring it to minutes.</p>
+<p>A second reader is only useful if it is cheap enough to run on every wave. Sent one line per request and one request at a time, the 47,326 lines would take about 13 hours even at one second per request. Three changes bring it to minutes.</p>
 
 <p><b>Deduplication.</b> Sessions on the same repository and prompt repeat each other, so many lines appear more than once. The 2,430 responses hold 47,326 lines with at least two letters, of which 39,121 are distinct. Each distinct line is read once and its names are mapped back to every session that contains it. That removes 17% of the reading.</p>
 
@@ -202,13 +202,13 @@ M  Authentication / Auth0      5. **Free** - Unlike Clerk/Auth0, no per-user pri
 
 <p><b>Concurrency.</b> A TypeScript client keeps 48 requests in flight, with retries. The whole pass took 123.6 seconds and used 1,146,682 tokens, about 9,300 tokens per second.</p>
 
-<p>Little's law links the three: the number of requests in flight equals throughput times time per request, <i>L</i> = λ<i>W</i>. With <i>L</i> at most 48 and λ = 653 / 123.6 requests per second, the mean time per request is at most 48 × 123.6 / 653 ≈ 9.1 seconds. The same 653 requests one after another would take up to 653 × 9.1 s ≈ 99 minutes, Batching divides the number of requests by 60, concurrency runs up to 48 at once, and deduplication removes 17% of the lines.</p>
+<p>Little's law links the three: the number of requests in flight equals throughput times time per request, <i>L</i> = λ<i>W</i>. With <i>L</i> at most 48 and λ = 653 / 123.6 requests per second, the mean time per request is at most 48 × 123.6 / 653 ≈ 9.1 seconds. The times logged with each request give a mean of 8.3 seconds, below that bound as they should be. The same 653 requests one after another would take about 653 × 8.3 s, roughly an hour and a half.</p>
 
 <h2><span class="n">8</span>Rates per category, with partial pooling</h2>
 
 <p>Raw rates per category are noisy: 90 sessions is not much, and Background Jobs at 0 of 90 does not mean its true rate is zero. I fit a beta-binomial model with empirical Bayes. Each category's true rate <i>p</i><sub>c</sub> is drawn from a common Beta(<i>a</i>, <i>b</i>), and the number of sessions with a gap is binomial given <i>p</i><sub>c</sub>. The marginal likelihood of the data is</p>
 <div class="eq"><i>L</i>(<i>a</i>, <i>b</i>) = ∏<sub><i>c</i></sub> B(<i>a</i> + <i>k</i><sub>c</sub>, <i>b</i> + <i>n</i><sub>c</sub> − <i>k</i><sub>c</sub>) / B(<i>a</i>, <i>b</i>)</div>
-<p>where B is the beta function. Maximising it over a grid gives <i>a</i> = 1.78 and <i>b</i> = 17.29, a prior mean of 0.094. The prior is worth <i>a</i> + <i>b</i> ≈ 19 sessions. Each category then gets the posterior Beta(<i>a</i> + <i>k</i><sub>c</sub>, <i>b</i> + <i>n</i><sub>c</sub> − <i>k</i><sub>c</sub>), whose mean is a weighted average of the raw rate and the prior mean, with weight <i>n</i><sub>c</sub> / (<i>n</i><sub>c</sub> + 19) on the raw rate: about 0.83 for a category of 90 sessions and 0.90 for one of 180.</p>
+<p>where B is the beta function. Maximising it over a grid gives <i>a</i> = 1.784 and <i>b</i> = 17.29, a prior mean of 0.094. The prior is worth <i>a</i> + <i>b</i> ≈ 19 sessions. Each category then gets the posterior Beta(<i>a</i> + <i>k</i><sub>c</sub>, <i>b</i> + <i>n</i><sub>c</sub> − <i>k</i><sub>c</sub>), whose mean is a weighted average of the raw rate and the prior mean, with weight <i>n</i><sub>c</sub> / (<i>n</i><sub>c</sub> + 19) on the raw rate: about 0.83 for a category of 90 sessions and 0.90 for one of 180.</p>
 
 <table>
   <tr><th style="width:34%">Category</th><th class="num">Sessions</th><th class="num">With gap</th><th class="num">Raw</th><th class="num">Pooled</th><th class="num">95% interval</th></tr>
@@ -237,22 +237,19 @@ M  Authentication / Auth0      5. **Free** - Unlike Clerk/Auth0, no per-user pri
 <div class="fig"><img src="fig_rates.svg" alt="Raw and pooled rates per category"></div>
 <p class="caption">Figure 2. Share of sessions with at least one gap, per category. Open circle: raw rate. Filled circle and bar: pooled rate and its 95% interval.</p>
 
-<p>The order of the categories does not change, but the extremes are pulled in: Background Jobs goes from 0 to 0.016, UI Components from 0.211 to 0.191. The model treats sessions inside a category as independent, which section 10 shows is optimistic, so these intervals are too narrow rather than too wide. A model with a group level inside each category would fix that; with 270 groups it is feasible but I did not fit it.</p>
+<p>The order of the categories does not change, but the extremes are pulled in: Background Jobs goes from 0 to 0.016, UI Components from 0.211 to 0.191. The model treats sessions inside a category as independent, which section 10 shows is optimistic, so these intervals are too narrow rather than too wide. A model with a group level inside each category would fix that; with 270 groups it is feasible but I did not fit it. The rates also depend on how many candidates each category has (from 1 to 11), so a low rate can mean a short list rather than a careful judge: Package Manager, with one candidate, is the clearest case.</p>
 
-<h2><span class="n">9</span>How many products exist</h2>
+<h2><span class="n">9</span>What the candidate list can see</h2>
 
 <p>The check can only find products on its candidate list. How much of what agents name is on that list at all? The second reader gives a way to look, because it lists every product a line names, not only candidates.</p>
 
-<p>Across the 2,430 sessions the reader's names, kept only when written in the line and counted once per session, give 12,187 (session, name) pairs and 1,812 distinct names. Of those, 942 appear in exactly one session and 269 in exactly two. Two classic estimators use those counts.</p>
+<p>Across the 2,430 sessions the reader's names, kept only when written in the line and counted once per session, give 12,187 (session, name) pairs. Of those pairs, 29.4% are candidates in the session's own category, which is the only list the check searches; 38.4% are candidates in some category. Most of the rest are names the check cannot see by construction: products outside the list, stack and substrate (npm, TypeScript, PostgreSQL, React and Redis are the most frequent), and strings that are not products at all.</p>
 
-<p><b>Chao1</b> estimates how many distinct names there would be with many more sessions, from how many are rare:</p>
+<p>I also tried to estimate the size of the whole vocabulary. The pairs hold 1,812 distinct strings, 942 of them in exactly one session and 269 in exactly two. Chao1 would put the total at</p>
 <div class="eq"><i>S</i> = <i>S</i><sub>obs</sub> + <i>f</i><sub>1</sub><sup>2</sup> / (2 <i>f</i><sub>2</sub>) = 1,812 + 942<sup>2</sup> / (2 × 269) ≈ 3,461</div>
-<p><b>Good-Turing coverage</b> estimates what share of the next name mentioned would be one already seen:</p>
+<p>and Good-Turing coverage, the share of the next mention that would be a string already seen, at</p>
 <div class="eq"><i>C</i> = 1 − <i>f</i><sub>1</sub> / <i>N</i> = 1 − 942 / 12,187 ≈ 0.923</div>
-
-<p>So the vocabulary is far from exhausted (about half the distinct names have not been seen yet), but the names that are seen cover most mentions (92% of the next one). Of the 12,187 pairs, 38.4% are names on the 126-candidate list; the rest are names the check cannot see by construction. That is one reason the check is a floor: it cannot see a product the judge never recorded as a pick at least 3 times in the category. A product that is new, or that the judge consistently misses, stays invisible.</p>
-
-<p>Chao1 is itself a lower bound under heterogeneous detection, and both estimators assume the reader's names are correct products. The reader also returns some non-products (file names, versions), which inflates both counts; the script drops pure version numbers and path-like names, but not every non-product.</p>
+<p>But a random sample of the strings seen only once is mostly not products ("percentage", "logs", "health endpoint test", an environment variable name), and Chao1 is driven by exactly those. So 3,461 is a count of what the reader returns, not of products, and I do not use it for anything. Doing this properly needs a cleaned product list first.</p>
 
 <h2><span class="n">10</span>Runs that depend on each other</h2>
 
@@ -260,7 +257,7 @@ M  Authentication / Auth0      5. **Free** - Unlike Clerk/Auth0, no per-user pri
 
 <h3><span class="n">10.1</span> Design effect</h3>
 
-<p>Averaged over categories, 72.8% of a group's sessions share the group's most common primary pick. For each category I took the gap between the two leading tools and computed its standard error two ways: the usual formula that treats all sessions as independent, and a bootstrap that resamples whole groups. The median ratio is 2.35 (range 1.45 to 2.93 across categories). Squared, that is a design effect of about 5.5: the 2,430 sessions carry about as much information as 440 independent ones.</p>
+<p>Averaged over categories, 72.8% of a group's sessions share the group's most common primary pick, counting "no primary pick" as a value. For each category I took the gap between the two leading tools and computed its standard error two ways: the usual formula that treats all sessions as independent, and a bootstrap that resamples whole groups. The median ratio is 2.35 (range 1.45 to 2.93 across categories). Squared, that is a design effect of about 5.5: the 2,430 sessions carry about as much information as 440 independent ones.</p>
 
 <p>For groups of <i>m</i> sessions with intraclass correlation ρ, the design effect is 1 + (<i>m</i> − 1)ρ. With <i>m</i> = 9 and a design effect of 5.5, ρ = (5.5 − 1) / 8 ≈ 0.56. Read loosely, more than half the variation in what an agent picks comes from which repository and prompt it got. This is an approximation: the design effect here is for the gap between two tools, not for a single pick.</p>
 
@@ -278,7 +275,7 @@ M  Authentication / Auth0      5. **Free** - Unlike Clerk/Auth0, no per-user pri
 
 <h3><span class="n">10.2</span> False winners</h3>
 
-<p>To see what ignoring the groups does to a decision, I built exact ties from the real data. In each category I kept the real groups and, in a random half of them, swapped the labels of the two leading tools. The two tools are then tied by construction, while the dependence inside groups stays real. Then I asked how often each method declares a winner at the 5% level.</p>
+<p>To see what ignoring the groups does to a decision, I built ties from the real data. In each category I kept the real groups and, in a random half of them, swapped the labels of the two leading tools. Neither tool is then favoured: they are tied in expectation, while the dependence inside groups stays real. Then I asked how often each method declares a winner at the 5% level.</p>
 
 <table class="avoid">
   <tr><th style="width:50%">Method</th><th class="num">Real groups</th><th class="num">Independent runs</th></tr>
@@ -287,17 +284,17 @@ M  Authentication / Auth0      5. **Free** - Unlike Clerk/Auth0, no per-user pri
   <tr><td>Anytime-valid test on run counts</td><td class="num">65.4%</td><td class="num">3.5%</td></tr>
   <tr><td>The same test, one step per group</td><td class="num">0.2%</td><td class="num">3.9%</td></tr>
 </table>
-<p class="caption">Share of exact ties where a winner is declared. The control column uses 135 truly independent runs, 1,000 draws.</p>
+<p class="caption">Share of ties where a winner is declared. Real groups: 200 draws in each of the 20 categories. Control: 135 truly independent runs, 1,000 draws; there, "after every group" means after every run.</p>
 
 <p>On independent runs the sign test behaves as designed (about 5%). On real groups it names a false winner in 42.5% of ties, because it counts 9 near-copies as 9 votes. Peeking makes it worse. Treating each group as one step brings false winners down to 0.2%. I did not measure how much power it keeps on real differences, so I would not call it a fix yet. The direct fix is the one in section 10.1: count groups, not runs, in the uncertainty.</p>
 
 <h3><span class="n">10.3</span> Paired comparisons</h3>
 
-<p>When a client changes its docs and wants to know whether agents pick it more often, the same groups can be run before and after. I used two real model versions, Claude Opus 4.5 and Opus 4.6, as a stand-in for before and after. For every category's top three tools with a shift of at least 10 points (14 effects), I compared the standard error of a paired difference on the same groups with that of an unpaired one. In the median the paired design needs about 2.7 times fewer groups for the same precision. At the usual threshold, the paired test detects 5 of 14 shifts and the unpaired one detects 1 of 14. The largest shifts, from Opus 4.5 to Opus 4.6, are Tailwind CSS in Styling (−27 points), React Hook Form (−23) and Drizzle (+20).</p>
+<p>When a client changes its docs and wants to know whether agents pick it more often, the same groups can be run before and after. I used two real model versions, Claude Opus 4.5 and Opus 4.6, as a stand-in for before and after. For every category's top three tools with a shift of at least 10 points (14 effects), I compared the standard error of a paired difference on the same groups with that of an unpaired one. In the median, the unpaired design needs about 2.7 times as many groups as the paired one for the same precision. Most effects rest on only 10 groups, and the effects were selected on the same data, so I do not report which shifts are significant. The largest shifts, from Opus 4.5 to Opus 4.6, are Tailwind CSS in Styling (−27 points), React Hook Form (−23) and Drizzle (+20).</p>
 
 <h3><span class="n">10.4</span> Armature's public boards</h3>
 
-<p>On Armature's public leaderboard export, I applied an exact sign test to the top two tools of each of the 31 boards, with runs assumed independent. In 10 of 31 boards the test cannot separate first and second at the 5% level. With dependent runs the true number would be higher. Their method page says each wave already records a confidence interval; I could not tell from the page whether runs on the same repository and prompt are treated as one cluster.</p>
+<p>On Armature's public leaderboard export, I applied an exact sign test, with runs assumed independent, to the two products with the most wins on each of the 31 boards. In 10 of 31 boards the test cannot separate them at the 5% level; with dependent runs the true number would likely be higher. One caveat: the export's share column is not wins divided by runs on 30 of 31 boards, and on 8 boards the first-ranked product has fewer raw wins than another, which their sector pages explain: "Shares weight each agent by how much it is really used". The weights are not published, so I cannot test the board's own ranking, and the two products I test are not always first and second on the board. Their method page says each wave already records a confidence interval; I could not tell from the page whether runs on the same repository and prompt are treated as one cluster.</p>
 
 <h3><span class="n">10.5</span> A hypothetical report</h3>
 
@@ -307,9 +304,9 @@ M  Authentication / Auth0      5. **Free** - Unlike Clerk/Auth0, no per-user pri
 
 <ul>
   <li><b>Not Armature's judge.</b> The public judge, prompts and agents differ from theirs. The rates will differ; only the method transfers.</li>
-  <li><b>A floor.</b> Names outside the 126 candidates, lowercase names and unknown aliases are never counted. Capture-recapture puts the check at about 92% of what two readers can see together, but neither reader looks outside the candidate list.</li>
+  <li><b>A floor.</b> Names outside the candidate list, names that exist only in lowercase and aliases not searched in the text are never counted. Capture-recapture puts the check at about 92% of what two readers can see together inside the candidate list; neither reader is counted outside it.</li>
   <li><b>One role reader, not human.</b> The 215 / 84 split depends on one model following one guide. A human pass with an agreement measure is the obvious next step.</li>
-  <li><b>Independence assumptions.</b> Capture-recapture assumes independent detectors (it is likely biased low here). The pooled category rates assume independent sessions (their intervals are too narrow).</li>
+  <li><b>Independence assumptions.</b> Capture-recapture assumes independent detectors (it is more likely biased low than high here). The pooled category rates assume independent sessions (their intervals are too narrow).</li>
   <li><b>Parts of other products.</b> MySQL inside "PlanetScale (MySQL)" is named but is not a separate option. The role step catches it; the check alone does not.</li>
 </ul>
 
@@ -326,7 +323,7 @@ M  Authentication / Auth0      5. **Free** - Unlike Clerk/Auth0, no per-user pri
 python reproduce.py             # recomputes every number into results/numbers.json
 python -m pytest                # checks every number in the note and in this report</div>
 
-<p>The tests check four things: each computed number in the note and in this report matches <code>results/numbers.json</code>; each derived number shown in a formula here is recomputed from those numbers by a formula written in the test; each quote from Armature's pages is fetched and found on the page; and no percentage appears in either document without a source. The second reader's raw output is in the repository, so section 6 can be recomputed without calling the model again.</p>
+<p>The tests check four things: each computed number in the note and in this report matches <code>results/numbers.json</code>; each derived number shown in a formula here is recomputed from those numbers by a formula written in the test; each quote from Armature's pages is fetched and found on the page; and no percentage, or decimal in the report, appears without a source. The second reader's raw output is in the repository, so section 6 can be recomputed without calling the model again.</p>
 
 <p class="src">Sources: Armature library, "Products coding agents consider and never choose" and "How we measured this" (armature.tech/library); Amplifying, claude-code-picks (github.com/amplifying-ai/claude-code-picks, commit 60c74f9725f5347c9d628edbbf7d89d695b6c65d). Methods: Chapman (1951) and Seber (1982) for capture-recapture; Chao (1984) for Chao1; Good (1953) for coverage; Kish (1965) for the design effect.</p>
 

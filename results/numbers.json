@@ -2,8 +2,7 @@
   "report_math": {
     "margin_pts": 18.5,
     "sessions_per_month": 547,
-    "cost_low_usd": 1094,
-    "cost_high_usd": 16410
+    "sessions_total": 1094
   },
   "boards": {
     "boards": 31,
@@ -52,8 +51,7 @@
   "paired": {
     "effects_tested": 14,
     "groups_saved_median": 2.7,
-    "detected_paired": 5,
-    "detected_unpaired": 1,
+    "groups_per_effect_median": 10,
     "largest_shifts_pts": {
       "Styling / Tailwind CSS": -27,
       "Forms & Validation / React Hook Form": -23,
@@ -946,11 +944,15 @@
     "seconds": 123.6,
     "failed_batches": 0,
     "total_tokens": 1146682,
-    "date": "2026-11-27"
+    "date": "2026-11-27",
+    "mean_request_seconds": 8.3
   },
   "category_rates": {
-    "prior_a": 1.78,
+    "prior_a": 1.784,
     "prior_b": 17.29,
+    "candidates_per_category_min": 1,
+    "candidates_per_category_max": 11,
+    "package_manager_candidates": 1,
     "prior_mean": 0.094,
     "categories": [
       {
@@ -1183,6 +1185,14 @@
     "good_turing_coverage": 0.923,
     "session_name_pairs": 12187,
     "share_of_pairs_in_candidate_list": 0.384,
-    "candidate_list_size": 126
+    "share_of_pairs_in_session_category_list": 0.294,
+    "candidate_list_size": 126,
+    "most_frequent_outside_all_lists": [
+      "npm",
+      "typescript",
+      "postgresql",
+      "react",
+      "redis"
+    ]
   }
 }

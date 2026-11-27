@@ -61,10 +61,11 @@ def test_quoted_number_is_at_its_source(claim):
 
 def test_no_unlisted_percentage_in_note():
     """Every percentage in the note appears in some claim, so none can slip in unsourced."""
-    listed = " ".join(c["note"] for c in CLAIMS["computed"] + CLAIMS["quoted"])
-    allowed = set()
-    for p in set(re.findall(r"\d+(?:\.\d+)?%", NOTE)):
-        assert p in listed or p in allowed, f"percentage {p} in the note has no source in claims.json"
+    listed = set()
+    for c in CLAIMS["computed"] + CLAIMS["quoted"]:
+        listed |= set(re.findall(r"(?<![\d.])\d+(?:\.\d+)?%", c["note"]))
+    for p in set(re.findall(r"(?<![\d.])\d+(?:\.\d+)?%", NOTE)):
+        assert p in listed, f"percentage {p} in the note has no source in claims.json"
 
 
 def test_regression_test_count_in_note():

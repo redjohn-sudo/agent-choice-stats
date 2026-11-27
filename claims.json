@@ -44,7 +44,7 @@
    "value": 3.8
   },
   {
-   "note": "≈ 2.7× fewer",
+   "note": "≈ 2.7× more",
    "key": "paired.groups_saved_median",
    "value": 2.7
   },
@@ -132,16 +132,6 @@
    "value": 16
   },
   {
-   "note": "1,812 / ≈ 3,461",
-   "key": "unseen_products.distinct_names_seen",
-   "value": 1812
-  },
-  {
-   "note": "1,812 / ≈ 3,461",
-   "key": "unseen_products.chao1_distinct_names",
-   "value": 3461
-  },
-  {
    "note": "CI/CD, Netlify 24 +12 12",
    "key": "judge_gap.undercount_by_product.CI/CD / Netlify",
    "value": [
@@ -227,7 +217,7 @@
    }
   },
   {
-   "note": "MySQL (19, mostly as the engine",
+   "note": "MySQL (19, 18 of them mentions",
    "key": "judge_gap.undercount_by_product.Databases / MySQL",
    "value": [
     19,
@@ -235,7 +225,24 @@
    ]
   },
   {
-   "note": "MySQL (19, mostly as the engine",
+   "note": "MySQL (19, 18 of them mentions",
+   "key": "roles.by_product.Databases / MySQL",
+   "value": {
+    "P": 1,
+    "R": 0,
+    "M": 18
+   }
+  },
+  {
+   "note": "Databases, MySQL 19 +19 1",
+   "key": "judge_gap.undercount_by_product.Databases / MySQL",
+   "value": [
+    19,
+    19
+   ]
+  },
+  {
+   "note": "Databases, MySQL 19 +19 1",
    "key": "roles.by_product.Databases / MySQL",
    "value": {
     "P": 1,
@@ -633,56 +640,6 @@
     "value": 48
    },
    {
-    "text": "<i>a</i> = 1.78 and <i>b</i> = 17.29, a prior mean of 0.094",
-    "key": "category_rates.prior_a",
-    "value": 1.78
-   },
-   {
-    "text": "<i>a</i> = 1.78 and <i>b</i> = 17.29, a prior mean of 0.094",
-    "key": "category_rates.prior_b",
-    "value": 17.29
-   },
-   {
-    "text": "<i>a</i> = 1.78 and <i>b</i> = 17.29, a prior mean of 0.094",
-    "key": "category_rates.prior_mean",
-    "value": 0.094
-   },
-   {
-    "text": "12,187 (session, name) pairs and 1,812 distinct names",
-    "key": "unseen_products.session_name_pairs",
-    "value": 12187
-   },
-   {
-    "text": "12,187 (session, name) pairs and 1,812 distinct names",
-    "key": "unseen_products.distinct_names_seen",
-    "value": 1812
-   },
-   {
-    "text": "942 appear in exactly one session and 269 in exactly two",
-    "key": "unseen_products.named_once",
-    "value": 942
-   },
-   {
-    "text": "942 appear in exactly one session and 269 in exactly two",
-    "key": "unseen_products.named_twice",
-    "value": 269
-   },
-   {
-    "text": "≈ 3,461",
-    "key": "unseen_products.chao1_distinct_names",
-    "value": 3461
-   },
-   {
-    "text": "1 − 942 / 12,187 ≈ 0.923",
-    "key": "unseen_products.good_turing_coverage",
-    "value": 0.923
-   },
-   {
-    "text": "38.4% are names on the 126-candidate list",
-    "key": "unseen_products.share_of_pairs_in_candidate_list",
-    "value": 0.384
-   },
-   {
     "text": "72.8% of a group's sessions",
     "key": "false_winner.same_choice_in_group",
     "value": 0.728
@@ -779,21 +736,6 @@
     "text": "(14 effects)",
     "key": "paired.effects_tested",
     "value": 14
-   },
-   {
-    "text": "about 2.7 times fewer groups",
-    "key": "paired.groups_saved_median",
-    "value": 2.7
-   },
-   {
-    "text": "detects 5 of 14 shifts and the unpaired one detects 1 of 14",
-    "key": "paired.detected_paired",
-    "value": 5
-   },
-   {
-    "text": "detects 5 of 14 shifts and the unpaired one detects 1 of 14",
-    "key": "paired.detected_unpaired",
-    "value": 1
    },
    {
     "text": "Tailwind CSS in Styling (−27 points)",
@@ -1149,6 +1091,107 @@
     "text": "Share of the cost 0.11 0.22 0.33 0.44 0.67 1.00",
     "key": "clustering.runs_per_group.6.cost_share",
     "value": 0.67
+   },
+   {
+    "text": "<i>a</i> = 1.784 and <i>b</i> = 17.29, a prior mean of 0.094",
+    "key": "category_rates.prior_a",
+    "value": 1.784
+   },
+   {
+    "text": "<i>a</i> = 1.784 and <i>b</i> = 17.29, a prior mean of 0.094",
+    "key": "category_rates.prior_b",
+    "value": 17.29
+   },
+   {
+    "text": "<i>a</i> = 1.784 and <i>b</i> = 17.29, a prior mean of 0.094",
+    "key": "category_rates.prior_mean",
+    "value": 0.094
+   },
+   {
+    "text": "Lists range from 1 to 11 names per category",
+    "key": "category_rates.candidates_per_category_min",
+    "value": 1
+   },
+   {
+    "text": "Lists range from 1 to 11 names per category",
+    "key": "category_rates.candidates_per_category_max",
+    "value": 11
+   },
+   {
+    "text": "so Package Manager has a single candidate, Yarn",
+    "key": "category_rates.package_manager_candidates",
+    "value": 1
+   },
+   {
+    "text": "give 12,187 (session, name) pairs",
+    "key": "unseen_products.session_name_pairs",
+    "value": 12187
+   },
+   {
+    "text": "29.4% are candidates in the session's own category",
+    "key": "unseen_products.share_of_pairs_in_session_category_list",
+    "value": 0.294
+   },
+   {
+    "text": "38.4% are candidates in some category",
+    "key": "unseen_products.share_of_pairs_in_candidate_list",
+    "value": 0.384
+   },
+   {
+    "text": "(npm, TypeScript, PostgreSQL, React and Redis are the most frequent)",
+    "key": "unseen_products.most_frequent_outside_all_lists",
+    "value": [
+     "npm",
+     "typescript",
+     "postgresql",
+     "react",
+     "redis"
+    ]
+   },
+   {
+    "text": "The pairs hold 1,812 distinct strings, 942 of them in exactly one session and 269 in exactly two",
+    "key": "unseen_products.distinct_names_seen",
+    "value": 1812
+   },
+   {
+    "text": "The pairs hold 1,812 distinct strings, 942 of them in exactly one session and 269 in exactly two",
+    "key": "unseen_products.named_once",
+    "value": 942
+   },
+   {
+    "text": "The pairs hold 1,812 distinct strings, 942 of them in exactly one session and 269 in exactly two",
+    "key": "unseen_products.named_twice",
+    "value": 269
+   },
+   {
+    "text": "≈ 3,461",
+    "key": "unseen_products.chao1_distinct_names",
+    "value": 3461
+   },
+   {
+    "text": "1 − 942 / 12,187 ≈ 0.923",
+    "key": "unseen_products.good_turing_coverage",
+    "value": 0.923
+   },
+   {
+    "text": "the unpaired design needs about 2.7 times as many groups",
+    "key": "paired.groups_saved_median",
+    "value": 2.7
+   },
+   {
+    "text": "Most effects rest on only 10 groups",
+    "key": "paired.groups_per_effect_median",
+    "value": 10
+   },
+   {
+    "text": "give a mean of 8.3 seconds",
+    "key": "recapture_run.mean_request_seconds",
+    "value": 8.3
+   },
+   {
+    "text": "1,094 in total",
+    "key": "report_math.sessions_total",
+    "value": 1094
    }
   ],
   "derived": [
@@ -1184,10 +1227,6 @@
     "value": 9.1
    },
    {
-    "text": "653 × 9.1 s ≈ 99 minutes",
-    "value": 99
-   },
-   {
     "text": "worth <i>a</i> + <i>b</i> ≈ 19 sessions",
     "value": 19
    },
@@ -1207,20 +1246,8 @@
     "value": 3461
    },
    {
-    "text": "1,094 in total",
-    "value": 1094
-   },
-   {
-    "text": "about half the distinct names have not been seen yet",
-    "value": 0.52
-   },
-   {
     "text": "widen the interval by about 10%",
     "value": 10
-   },
-   {
-    "text": "(92% of the next one)",
-    "value": 92
    },
    {
     "text": "by about 5.5 in the median category here, and from about 2 to about 9",
@@ -1230,8 +1257,8 @@
     ]
    },
    {
-    "text": "would take about 11 hours even at one second per request",
-    "value": 11
+    "text": "the 47,326 lines would take about 13 hours even at one second per request",
+    "value": 13
    }
   ],
   "quoted": [
@@ -1242,6 +1269,16 @@
    {
     "text": "PostgreSQL, SQLite, pgvector, sqlite-vec, Docker, Firecracker, gVisor, Redis, OpenTelemetry and JWT",
     "quote_of": 1
+   },
+   {
+    "text": "Shares weight each agent by how much it is really used",
+    "url": "https://armature.tech/leaderboards/sandboxes.md",
+    "quote": "Shares weight each agent by how much it is really used"
+   },
+   {
+    "text": "raised and rejected",
+    "url": "https://armature.tech/library/products-coding-agents-consider-and-never-choose.md",
+    "quote": "raised and rejected"
    }
   ]
  }

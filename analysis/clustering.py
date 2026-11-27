@@ -1,4 +1,4 @@
-"""Section 4: how much runs on the same repository and prompt depend on each other.
+"""Report section 10.1: how much runs on the same repository and prompt depend on each other.
 
 Groups are (repository, prompt). Each group holds 9 runs: 3 Claude models x 3 repeats.
 The uncertainty of the gap between the two leading tools is bootstrapped by group,

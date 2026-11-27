@@ -1,4 +1,4 @@
-"""Section 4: how often a leaderboard names a winner when the top two are exactly tied.
+"""Report section 10.2: how often a leaderboard names a winner when the top two are exactly tied.
 
 Real groups (repository, prompt) are kept, and the labels of the top two tools are swapped
 at random in half of the groups, so the tie is true by construction while the dependence

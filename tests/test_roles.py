@@ -1,16 +1,20 @@
-"""The role labels match the misses the check writes."""
+"""The role labels match the misses the check writes, one label per miss, matched by key."""
+import csv
+import json
 import os
 
+import pytest
 
-def test_role_labels_cover_every_miss_exactly_once():
-    import csv
-    import json
-    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-    labels = json.load(open(os.path.join(root, "roles", "labels_claude.json")))
-    path = os.path.join(root, "judge_gap", "misses.csv")
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def test_role_labels_cover_every_miss_exactly_once_by_key():
+    labels = json.load(open(os.path.join(ROOT, "roles", "labels_claude.json")))
+    path = os.path.join(ROOT, "judge_gap", "misses.csv")
     if not os.path.exists(path):
-        import pytest
         pytest.skip("run reproduce.py first")
-    rows = list(csv.DictReader(open(path)))
-    assert sorted(map(int, labels)) == list(range(len(rows)))
-    assert set(labels.values()) <= {"P", "R", "M"}
+    keys = [(x["run_file"], x["prompt_id"], x["product"]) for x in labels]
+    assert len(keys) == len(set(keys))
+    rows = {(r["run_file"], r["prompt_id"], r["missed_product"]) for r in csv.DictReader(open(path))}
+    assert set(keys) == rows
+    assert {x["label"] for x in labels} <= {"P", "R", "M"}

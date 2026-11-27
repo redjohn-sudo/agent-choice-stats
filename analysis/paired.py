@@ -1,4 +1,4 @@
-"""Section 4: paired before/after on the same groups vs. comparing different groups.
+"""Report section 10.3: paired before/after on the same groups vs. comparing different groups.
 
 Two real versions, Claude Opus 4.5 and Opus 4.6, stand in for a client's docs before and
 after a change. For every category's top three tools with a gap of at least 10 points,
@@ -33,12 +33,10 @@ for cat in sorted({r[0] for r in R}):
         se_u = np.sqrt(a.var(ddof=1) / len(a) + b.var(ddof=1) / len(b))
         res.append((cat, tool, len(G), float(eff), float(se_p), float(se_u), float((se_u / se_p) ** 2)))
 r = np.array([x[6] for x in res])
-z = lambda e, s: abs(e) / s
 out = {
     "effects_tested": len(res),
     "groups_saved_median": round(float(np.median(r)), 1),
-    "detected_paired": int(sum(z(x[3], x[4]) > 1.96 for x in res)),
-    "detected_unpaired": int(sum(z(x[3], x[5]) > 1.96 for x in res)),
+    "groups_per_effect_median": int(np.median([x[2] for x in res])),
     "largest_shifts_pts": {f"{x[0]} / {x[1]}": round(100 * x[3]) for x in sorted(res, key=lambda x: -abs(x[3]))[:3]},
 }
 print(json.dumps(out))

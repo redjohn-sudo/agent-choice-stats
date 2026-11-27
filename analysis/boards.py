@@ -1,4 +1,4 @@
-"""Section 3, rows 6 and 7: checks on the public leaderboard export (CC BY 4.0, Armature)."""
+"""Report section 10.4: checks on the public leaderboard export (CC BY 4.0, Armature)."""
 import csv
 import json
 import math
