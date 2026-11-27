@@ -62,6 +62,8 @@ DERIVED = {
     "1,094 in total": lambda n: 2 * n["report_math"]["sessions_per_month"],
     "about half the distinct names have not been seen yet": lambda n: round(n["unseen_products"]["distinct_names_seen"] / n["unseen_products"]["chao1_distinct_names"], 2),
     "widen the interval by about 10%": lambda n: round(100 * (n["clustering"]["runs_per_group"]["3"]["uncertainty_vs_9"] - 1)),
+    "by about 5.5 in the median category here, and from about 2 to about 9": lambda n: [round(v ** 2) for v in n["clustering"]["uncertainty_vs_independent_range"]],
+    "would take about 11 hours even at one second per request": lambda n: round(n["recapture_prepare"]["unique_lines"] / 3600),
     "(92% of the next one)": lambda n: round(100 * n["unseen_products"]["good_turing_coverage"]),
 }
 

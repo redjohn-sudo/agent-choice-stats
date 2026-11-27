@@ -210,7 +210,7 @@
    }
   },
   {
-   "note": "React Email (17, always",
+   "note": "React Email (17, always as a companion",
    "key": "judge_gap.undercount_by_product.Email / React Email",
    "value": [
     24,
@@ -218,7 +218,7 @@
    ]
   },
   {
-   "note": "React Email (17, always",
+   "note": "React Email (17, always as a companion",
    "key": "roles.by_product.Email / React Email",
    "value": {
     "P": 0,
@@ -227,7 +227,7 @@
    }
   },
   {
-   "note": "MySQL (19, nearly always",
+   "note": "MySQL (19, mostly as the engine",
    "key": "judge_gap.undercount_by_product.Databases / MySQL",
    "value": [
     19,
@@ -235,7 +235,7 @@
    ]
   },
   {
-   "note": "MySQL (19, nearly always",
+   "note": "MySQL (19, mostly as the engine",
    "key": "roles.by_product.Databases / MySQL",
    "value": {
     "P": 1,
@@ -593,7 +593,7 @@
     ]
    },
    {
-    "text": "126 candidates across the 20 categories",
+    "text": "126 distinct candidate names across the 20 categories",
     "key": "unseen_products.candidate_list_size",
     "value": 126
    },
@@ -1221,6 +1221,17 @@
    {
     "text": "(92% of the next one)",
     "value": 92
+   },
+   {
+    "text": "by about 5.5 in the median category here, and from about 2 to about 9",
+    "value": [
+     2,
+     9
+    ]
+   },
+   {
+    "text": "would take about 11 hours even at one second per request",
+    "value": 11
    }
   ],
   "quoted": [
