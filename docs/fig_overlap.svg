@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 112" width="640" height="112">
+<rect x="20.0" y="30" width="201.9" height="34" fill="#2f5d50"/>
+<rect x="221.9" y="30" width="351.9" height="34" fill="#16181d"/>
+<rect x="573.7" y="30" width="29.6" height="34" fill="#9fbfb4"/>
+<rect x="603.3" y="30" width="16.7" height="34" fill="#e3e5ea"/>
+<text x="20.0" y="20.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#2f5d50" text-anchor="start" font-weight="600">Check: 299 found</text>
+<text x="225.9" y="20.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#5b6270" text-anchor="start" font-weight="600">Reader: 206 found</text>
+<text x="120.9" y="84.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10.5" fill="#16181d" text-anchor="middle" font-weight="400">109 check only</text>
+<text x="397.8" y="84.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10.5" fill="#16181d" text-anchor="middle" font-weight="400">190 both</text>
+<text x="620.0" y="84.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10.5" fill="#16181d" text-anchor="end" font-weight="400">16 reader only, about 9 neither</text>
+<line x1="620" y1="26" x2="620" y2="68" stroke="#16181d" stroke-width="1"/>
+<text x="620.0" y="104.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10.5" fill="#5b6270" text-anchor="end" font-weight="400">Chapman estimate of the total: 324</text>
+</svg>

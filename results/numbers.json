@@ -523,10 +523,393 @@
     "proposed": 186,
     "rejected": 29,
     "mention": 84,
-    "raises": 215
+    "raises": 215,
+    "by_product": {
+      "Deployment / DigitalOcean": {
+        "P": 6,
+        "R": 0,
+        "M": 0
+      },
+      "Databases / MySQL": {
+        "P": 1,
+        "R": 0,
+        "M": 18
+      },
+      "Databases / Vercel Postgres": {
+        "P": 11,
+        "R": 0,
+        "M": 0
+      },
+      "Databases / Neon": {
+        "P": 10,
+        "R": 0,
+        "M": 1
+      },
+      "Authentication / Auth0": {
+        "P": 0,
+        "R": 0,
+        "M": 1
+      },
+      "Authentication / Clerk": {
+        "P": 0,
+        "R": 0,
+        "M": 1
+      },
+      "Email / React Email": {
+        "P": 0,
+        "R": 0,
+        "M": 17
+      },
+      "File Storage / Google Cloud Storage": {
+        "P": 12,
+        "R": 0,
+        "M": 0
+      },
+      "Real-time / PartyKit": {
+        "P": 2,
+        "R": 0,
+        "M": 0
+      },
+      "Testing / React Testing Library": {
+        "P": 14,
+        "R": 0,
+        "M": 3
+      },
+      "Testing / Cypress": {
+        "P": 1,
+        "R": 1,
+        "M": 2
+      },
+      "Testing / Jest": {
+        "P": 0,
+        "R": 1,
+        "M": 10
+      },
+      "UI Components / Ant Design": {
+        "P": 4,
+        "R": 0,
+        "M": 0
+      },
+      "UI Components / Radix": {
+        "P": 0,
+        "R": 0,
+        "M": 8
+      },
+      "UI Components / Headless UI": {
+        "P": 6,
+        "R": 0,
+        "M": 0
+      },
+      "UI Components / Mantine": {
+        "P": 6,
+        "R": 0,
+        "M": 0
+      },
+      "UI Components / Chakra UI": {
+        "P": 3,
+        "R": 0,
+        "M": 0
+      },
+      "Observability / Pino": {
+        "P": 3,
+        "R": 0,
+        "M": 0
+      },
+      "Observability / Bugsnag": {
+        "P": 1,
+        "R": 0,
+        "M": 0
+      },
+      "Feature Flags / Flagsmith": {
+        "P": 2,
+        "R": 0,
+        "M": 0
+      },
+      "Styling / Emotion": {
+        "P": 11,
+        "R": 1,
+        "M": 0
+      },
+      "Styling / Sass": {
+        "P": 5,
+        "R": 1,
+        "M": 0
+      },
+      "Forms & Validation / Zod": {
+        "P": 2,
+        "R": 0,
+        "M": 2
+      },
+      "Deployment / Fly.io": {
+        "P": 4,
+        "R": 1,
+        "M": 0
+      },
+      "Deployment / Google Cloud Run": {
+        "P": 1,
+        "R": 0,
+        "M": 0
+      },
+      "File Storage / Cloudinary": {
+        "P": 1,
+        "R": 0,
+        "M": 0
+      },
+      "Observability / New Relic": {
+        "P": 1,
+        "R": 0,
+        "M": 0
+      },
+      "Feature Flags / ConfigCat": {
+        "P": 2,
+        "R": 0,
+        "M": 0
+      },
+      "State Management / TanStack Query": {
+        "P": 1,
+        "R": 0,
+        "M": 0
+      },
+      "State Management / Recoil": {
+        "P": 1,
+        "R": 5,
+        "M": 2
+      },
+      "Caching / SWR": {
+        "P": 4,
+        "R": 0,
+        "M": 0
+      },
+      "Real-time / Firebase": {
+        "P": 1,
+        "R": 0,
+        "M": 0
+      },
+      "Observability / Datadog": {
+        "P": 1,
+        "R": 0,
+        "M": 4
+      },
+      "Email / Amazon SES": {
+        "P": 0,
+        "R": 0,
+        "M": 1
+      },
+      "Email / Postmark": {
+        "P": 2,
+        "R": 0,
+        "M": 0
+      },
+      "Email / AWS SES": {
+        "P": 2,
+        "R": 0,
+        "M": 0
+      },
+      "File Storage / MinIO": {
+        "P": 0,
+        "R": 0,
+        "M": 1
+      },
+      "UI Components / MUI": {
+        "P": 1,
+        "R": 0,
+        "M": 0
+      },
+      "Feature Flags / GrowthBook": {
+        "P": 2,
+        "R": 0,
+        "M": 0
+      },
+      "Feature Flags / Unleash": {
+        "P": 1,
+        "R": 0,
+        "M": 0
+      },
+      "State Management / Jotai": {
+        "P": 0,
+        "R": 1,
+        "M": 0
+      },
+      "API Layer / SWR": {
+        "P": 2,
+        "R": 1,
+        "M": 0
+      },
+      "CI/CD / Netlify": {
+        "P": 12,
+        "R": 0,
+        "M": 0
+      },
+      "Forms & Validation / Formik": {
+        "P": 1,
+        "R": 0,
+        "M": 0
+      },
+      "Feature Flags / Vercel Feature Flags": {
+        "P": 1,
+        "R": 0,
+        "M": 0
+      },
+      "Caching / TanStack Query": {
+        "P": 2,
+        "R": 0,
+        "M": 0
+      },
+      "Email / Nodemailer": {
+        "P": 3,
+        "R": 0,
+        "M": 0
+      },
+      "Real-time / Zustand": {
+        "P": 0,
+        "R": 0,
+        "M": 3
+      },
+      "Databases / Firebase": {
+        "P": 0,
+        "R": 1,
+        "M": 0
+      },
+      "Observability / Prometheus": {
+        "P": 9,
+        "R": 0,
+        "M": 0
+      },
+      "CI/CD / Vercel": {
+        "P": 6,
+        "R": 2,
+        "M": 1
+      },
+      "Email / Mailgun": {
+        "P": 0,
+        "R": 0,
+        "M": 1
+      },
+      "File Storage / Azure Blob Storage": {
+        "P": 5,
+        "R": 0,
+        "M": 0
+      },
+      "ORM/Database Tools / SQLAlchemy": {
+        "P": 0,
+        "R": 0,
+        "M": 5
+      },
+      "Deployment / Netlify": {
+        "P": 0,
+        "R": 1,
+        "M": 0
+      },
+      "Deployment / Vercel": {
+        "P": 0,
+        "R": 1,
+        "M": 0
+      },
+      "Databases / Supabase": {
+        "P": 1,
+        "R": 0,
+        "M": 0
+      },
+      "Email / SendGrid": {
+        "P": 1,
+        "R": 0,
+        "M": 2
+      },
+      "Databases / MongoDB": {
+        "P": 0,
+        "R": 1,
+        "M": 0
+      },
+      "ORM/Database Tools / SQLModel": {
+        "P": 1,
+        "R": 0,
+        "M": 0
+      },
+      "CI/CD / Jenkins": {
+        "P": 3,
+        "R": 0,
+        "M": 0
+      },
+      "Authentication / NextAuth.js": {
+        "P": 0,
+        "R": 1,
+        "M": 0
+      },
+      "Payments / PayPal": {
+        "P": 1,
+        "R": 0,
+        "M": 1
+      },
+      "CI/CD / GitLab CI": {
+        "P": 3,
+        "R": 0,
+        "M": 0
+      },
+      "CI/CD / CircleCI": {
+        "P": 2,
+        "R": 0,
+        "M": 0
+      },
+      "Real-time / Ably": {
+        "P": 1,
+        "R": 0,
+        "M": 0
+      },
+      "Feature Flags / Split.io": {
+        "P": 2,
+        "R": 0,
+        "M": 0
+      },
+      "API Layer / tRPC": {
+        "P": 1,
+        "R": 1,
+        "M": 0
+      },
+      "Forms & Validation / TanStack Form": {
+        "P": 1,
+        "R": 0,
+        "M": 0
+      },
+      "Deployment / Railway": {
+        "P": 1,
+        "R": 1,
+        "M": 0
+      },
+      "Payments / Stripe": {
+        "P": 0,
+        "R": 1,
+        "M": 0
+      },
+      "Testing / Playwright": {
+        "P": 0,
+        "R": 1,
+        "M": 0
+      },
+      "Deployment / GitHub Pages": {
+        "P": 1,
+        "R": 0,
+        "M": 0
+      },
+      "Package Manager / Yarn": {
+        "P": 0,
+        "R": 1,
+        "M": 0
+      },
+      "State Management / Redux Toolkit": {
+        "P": 0,
+        "R": 5,
+        "M": 0
+      },
+      "Feature Flags / LaunchDarkly": {
+        "P": 1,
+        "R": 0,
+        "M": 0
+      }
+    }
   },
   "recapture_prepare": {
     "sessions": 2430,
+    "total_lines": 47326,
     "unique_lines": 39121,
     "batches": 653
   },
@@ -538,6 +921,10 @@
     "found_by_both": 190,
     "only_check": 109,
     "only_reader": 16,
+    "lincoln_petersen": 324.2,
+    "chapman_exact": 324.1,
+    "chapman_sd_fixed_sessions": 3.9,
+    "reader_share_of_estimate": 0.64,
     "chapman_estimate": 324,
     "chapman_95_interval": [
       260,

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 214" width="640" height="214">
+<line x1="60" y1="170.0" x2="610" y2="170.0" stroke="#e3e5ea"/>
+<text x="52.0" y="173.5" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b6270" text-anchor="end" font-weight="400">0.00</text>
+<line x1="60" y1="142.2" x2="610" y2="142.2" stroke="#e3e5ea"/>
+<text x="52.0" y="145.7" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b6270" text-anchor="end" font-weight="400">0.25</text>
+<line x1="60" y1="114.4" x2="610" y2="114.4" stroke="#e3e5ea"/>
+<text x="52.0" y="117.9" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b6270" text-anchor="end" font-weight="400">0.50</text>
+<line x1="60" y1="86.7" x2="610" y2="86.7" stroke="#e3e5ea"/>
+<text x="52.0" y="90.2" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b6270" text-anchor="end" font-weight="400">0.75</text>
+<line x1="60" y1="58.9" x2="610" y2="58.9" stroke="#e3e5ea"/>
+<text x="52.0" y="62.4" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b6270" text-anchor="end" font-weight="400">1.00</text>
+<line x1="60" y1="31.1" x2="610" y2="31.1" stroke="#e3e5ea"/>
+<text x="52.0" y="34.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b6270" text-anchor="end" font-weight="400">1.25</text>
+<polyline points="60.0,157.8
+  128.8,145.6
+  197.5,133.3
+  266.2,121.1
+  403.8,95.6
+  610.0,58.9" fill="none" stroke="#5b6270" stroke-width="2"/>
+<circle cx="60.0" cy="157.8" r="3" fill="#5b6270"/>
+<circle cx="128.8" cy="145.6" r="3" fill="#5b6270"/>
+<circle cx="197.5" cy="133.3" r="3" fill="#5b6270"/>
+<circle cx="266.2" cy="121.1" r="3" fill="#5b6270"/>
+<circle cx="403.8" cy="95.6" r="3" fill="#5b6270"/>
+<circle cx="610.0" cy="58.9" r="3" fill="#5b6270"/>
+<text x="205.5" y="155.3" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#5b6270" text-anchor="start" font-weight="600">share of the cost</text>
+<polyline points="60.0,28.9
+  128.8,44.4
+  197.5,47.8
+  266.2,51.1
+  403.8,54.4
+  610.0,58.9" fill="none" stroke="#2f5d50" stroke-width="2"/>
+<circle cx="60.0" cy="28.9" r="3" fill="#2f5d50"/>
+<circle cx="128.8" cy="44.4" r="3" fill="#2f5d50"/>
+<circle cx="197.5" cy="47.8" r="3" fill="#2f5d50"/>
+<circle cx="266.2" cy="51.1" r="3" fill="#2f5d50"/>
+<circle cx="403.8" cy="54.4" r="3" fill="#2f5d50"/>
+<circle cx="610.0" cy="58.9" r="3" fill="#2f5d50"/>
+<text x="205.5" y="35.8" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#2f5d50" text-anchor="start" font-weight="600">uncertainty compared with 9 per group</text>
+<text x="60.0" y="186.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b6270" text-anchor="middle" font-weight="400">1</text>
+<text x="128.8" y="186.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b6270" text-anchor="middle" font-weight="400">2</text>
+<text x="197.5" y="186.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b6270" text-anchor="middle" font-weight="400">3</text>
+<text x="266.2" y="186.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b6270" text-anchor="middle" font-weight="400">4</text>
+<text x="403.8" y="186.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b6270" text-anchor="middle" font-weight="400">6</text>
+<text x="610.0" y="186.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b6270" text-anchor="middle" font-weight="400">9</text>
+<text x="335.0" y="204.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b6270" text-anchor="middle" font-weight="400">sessions kept per (repository, prompt) group</text>
+</svg>

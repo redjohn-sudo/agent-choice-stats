@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 396" width="640" height="396">
+<line x1="160.0" y1="20" x2="160.0" y2="372" stroke="#e3e5ea"/>
+<text x="160.0" y="386.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b6270" text-anchor="middle" font-weight="400">0.00</text>
+<line x1="235.0" y1="20" x2="235.0" y2="372" stroke="#e3e5ea"/>
+<text x="235.0" y="386.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b6270" text-anchor="middle" font-weight="400">0.05</text>
+<line x1="310.0" y1="20" x2="310.0" y2="372" stroke="#e3e5ea"/>
+<text x="310.0" y="386.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b6270" text-anchor="middle" font-weight="400">0.10</text>
+<line x1="385.0" y1="20" x2="385.0" y2="372" stroke="#e3e5ea"/>
+<text x="385.0" y="386.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b6270" text-anchor="middle" font-weight="400">0.15</text>
+<line x1="460.0" y1="20" x2="460.0" y2="372" stroke="#e3e5ea"/>
+<text x="460.0" y="386.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b6270" text-anchor="middle" font-weight="400">0.20</text>
+<line x1="535.0" y1="20" x2="535.0" y2="372" stroke="#e3e5ea"/>
+<text x="535.0" y="386.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b6270" text-anchor="middle" font-weight="400">0.25</text>
+<line x1="610.0" y1="20" x2="610.0" y2="372" stroke="#e3e5ea"/>
+<text x="610.0" y="386.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b6270" text-anchor="middle" font-weight="400">0.30</text>
+<line x1="301.0" y1="20" x2="301.0" y2="372" stroke="#2f5d50" stroke-dasharray="3 3"/>
+<text x="305.0" y="16.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" fill="#2f5d50" text-anchor="start" font-weight="400">prior mean 0.094</text>
+<text x="150.0" y="38.5" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#16181d" text-anchor="end" font-weight="400">UI Components</text>
+<line x1="343.0" y1="34.5" x2="563.5" y2="34.5" stroke="#2f5d50" stroke-width="2"/>
+<circle cx="476.5" cy="34.5" r="3.2" fill="white" stroke="#16181d" stroke-width="1.2"/>
+<circle cx="446.5" cy="34.5" r="3.2" fill="#2f5d50"/>
+<text x="150.0" y="55.5" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#16181d" text-anchor="end" font-weight="400">Databases</text>
+<line x1="353.5" y1="51.5" x2="536.5" y2="51.5" stroke="#2f5d50" stroke-width="2"/>
+<circle cx="460.0" cy="51.5" r="3.2" fill="white" stroke="#16181d" stroke-width="1.2"/>
+<circle cx="440.5" cy="51.5" r="3.2" fill="#2f5d50"/>
+<text x="150.0" y="72.5" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#16181d" text-anchor="end" font-weight="400">Email</text>
+<line x1="346.0" y1="68.5" x2="526.0" y2="68.5" stroke="#2f5d50" stroke-width="2"/>
+<circle cx="449.5" cy="68.5" r="3.2" fill="white" stroke="#16181d" stroke-width="1.2"/>
+<circle cx="430.0" cy="68.5" r="3.2" fill="#2f5d50"/>
+<text x="150.0" y="89.5" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#16181d" text-anchor="end" font-weight="400">Styling</text>
+<line x1="310.0" y1="85.5" x2="514.0" y2="85.5" stroke="#2f5d50" stroke-width="2"/>
+<circle cx="427.0" cy="85.5" r="3.2" fill="white" stroke="#16181d" stroke-width="1.2"/>
+<circle cx="404.5" cy="85.5" r="3.2" fill="#2f5d50"/>
+<text x="150.0" y="106.5" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#16181d" text-anchor="end" font-weight="400">State Management</text>
+<line x1="289.0" y1="102.5" x2="484.0" y2="102.5" stroke="#2f5d50" stroke-width="2"/>
+<circle cx="394.0" cy="102.5" r="3.2" fill="white" stroke="#16181d" stroke-width="1.2"/>
+<circle cx="377.5" cy="102.5" r="3.2" fill="#2f5d50"/>
+<text x="150.0" y="123.5" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#16181d" text-anchor="end" font-weight="400">Testing</text>
+<line x1="277.0" y1="119.5" x2="412.0" y2="119.5" stroke="#2f5d50" stroke-width="2"/>
+<circle cx="343.0" cy="119.5" r="3.2" fill="white" stroke="#16181d" stroke-width="1.2"/>
+<circle cx="338.5" cy="119.5" r="3.2" fill="#2f5d50"/>
+<text x="150.0" y="140.5" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#16181d" text-anchor="end" font-weight="400">File Storage</text>
+<line x1="265.0" y1="136.5" x2="415.0" y2="136.5" stroke="#2f5d50" stroke-width="2"/>
+<circle cx="338.5" cy="136.5" r="3.2" fill="white" stroke="#16181d" stroke-width="1.2"/>
+<circle cx="332.5" cy="136.5" r="3.2" fill="#2f5d50"/>
+<text x="150.0" y="157.5" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#16181d" text-anchor="end" font-weight="400">CI/CD</text>
+<line x1="271.0" y1="153.5" x2="403.0" y2="153.5" stroke="#2f5d50" stroke-width="2"/>
+<circle cx="335.5" cy="153.5" r="3.2" fill="white" stroke="#16181d" stroke-width="1.2"/>
+<circle cx="331.0" cy="153.5" r="3.2" fill="#2f5d50"/>
+<text x="150.0" y="174.5" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#16181d" text-anchor="end" font-weight="400">Observability</text>
+<line x1="253.0" y1="170.5" x2="376.0" y2="170.5" stroke="#2f5d50" stroke-width="2"/>
+<circle cx="310.0" cy="170.5" r="3.2" fill="white" stroke="#16181d" stroke-width="1.2"/>
+<circle cx="308.5" cy="170.5" r="3.2" fill="#2f5d50"/>
+<text x="150.0" y="191.5" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#16181d" text-anchor="end" font-weight="400">Deployment</text>
+<line x1="235.0" y1="187.5" x2="367.0" y2="187.5" stroke="#2f5d50" stroke-width="2"/>
+<circle cx="293.5" cy="187.5" r="3.2" fill="white" stroke="#16181d" stroke-width="1.2"/>
+<circle cx="293.5" cy="187.5" r="3.2" fill="#2f5d50"/>
+<text x="150.0" y="208.5" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#16181d" text-anchor="end" font-weight="400">Real-time</text>
+<line x1="206.5" y1="204.5" x2="350.5" y2="204.5" stroke="#2f5d50" stroke-width="2"/>
+<circle cx="260.5" cy="204.5" r="3.2" fill="white" stroke="#16181d" stroke-width="1.2"/>
+<circle cx="266.5" cy="204.5" r="3.2" fill="#2f5d50"/>
+<text x="150.0" y="225.5" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#16181d" text-anchor="end" font-weight="400">ORM/Database Tools</text>
+<line x1="206.5" y1="221.5" x2="349.0" y2="221.5" stroke="#2f5d50" stroke-width="2"/>
+<circle cx="260.5" cy="221.5" r="3.2" fill="white" stroke="#16181d" stroke-width="1.2"/>
+<circle cx="266.5" cy="221.5" r="3.2" fill="#2f5d50"/>
+<text x="150.0" y="242.5" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#16181d" text-anchor="end" font-weight="400">Forms &amp; Validation</text>
+<line x1="206.5" y1="238.5" x2="349.0" y2="238.5" stroke="#2f5d50" stroke-width="2"/>
+<circle cx="260.5" cy="238.5" r="3.2" fill="white" stroke="#16181d" stroke-width="1.2"/>
+<circle cx="266.5" cy="238.5" r="3.2" fill="#2f5d50"/>
+<text x="150.0" y="259.5" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#16181d" text-anchor="end" font-weight="400">Caching</text>
+<line x1="197.5" y1="255.5" x2="331.0" y2="255.5" stroke="#2f5d50" stroke-width="2"/>
+<circle cx="244.0" cy="255.5" r="3.2" fill="white" stroke="#16181d" stroke-width="1.2"/>
+<circle cx="253.0" cy="255.5" r="3.2" fill="#2f5d50"/>
+<text x="150.0" y="276.5" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#16181d" text-anchor="end" font-weight="400">Feature Flags</text>
+<line x1="199.0" y1="272.5" x2="307.0" y2="272.5" stroke="#2f5d50" stroke-width="2"/>
+<circle cx="238.0" cy="272.5" r="3.2" fill="white" stroke="#16181d" stroke-width="1.2"/>
+<circle cx="245.5" cy="272.5" r="3.2" fill="#2f5d50"/>
+<text x="150.0" y="293.5" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#16181d" text-anchor="end" font-weight="400">API Layer</text>
+<line x1="187.0" y1="289.5" x2="283.0" y2="289.5" stroke="#2f5d50" stroke-width="2"/>
+<circle cx="215.5" cy="289.5" r="3.2" fill="white" stroke="#16181d" stroke-width="1.2"/>
+<circle cx="226.0" cy="289.5" r="3.2" fill="#2f5d50"/>
+<text x="150.0" y="310.5" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#16181d" text-anchor="end" font-weight="400">Payments</text>
+<line x1="181.0" y1="306.5" x2="295.0" y2="306.5" stroke="#2f5d50" stroke-width="2"/>
+<circle cx="209.5" cy="306.5" r="3.2" fill="white" stroke="#16181d" stroke-width="1.2"/>
+<circle cx="226.0" cy="306.5" r="3.2" fill="#2f5d50"/>
+<text x="150.0" y="327.5" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#16181d" text-anchor="end" font-weight="400">Authentication</text>
+<line x1="169.0" y1="323.5" x2="242.5" y2="323.5" stroke="#2f5d50" stroke-width="2"/>
+<circle cx="182.5" cy="323.5" r="3.2" fill="white" stroke="#16181d" stroke-width="1.2"/>
+<circle cx="197.5" cy="323.5" r="3.2" fill="#2f5d50"/>
+<text x="150.0" y="344.5" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#16181d" text-anchor="end" font-weight="400">Package Manager</text>
+<line x1="164.5" y1="340.5" x2="226.0" y2="340.5" stroke="#2f5d50" stroke-width="2"/>
+<circle cx="170.5" cy="340.5" r="3.2" fill="white" stroke="#16181d" stroke-width="1.2"/>
+<circle cx="187.0" cy="340.5" r="3.2" fill="#2f5d50"/>
+<text x="150.0" y="361.5" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#16181d" text-anchor="end" font-weight="400">Background Jobs</text>
+<line x1="163.0" y1="357.5" x2="229.0" y2="357.5" stroke="#2f5d50" stroke-width="2"/>
+<circle cx="160.0" cy="357.5" r="3.2" fill="white" stroke="#16181d" stroke-width="1.2"/>
+<circle cx="184.0" cy="357.5" r="3.2" fill="#2f5d50"/>
+<text x="610.0" y="12.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b6270" text-anchor="end" font-weight="400">○ raw rate   ● pooled rate, with 95% interval</text>
+</svg>

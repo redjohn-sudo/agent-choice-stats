@@ -29,6 +29,11 @@ def chapman(a, b, m):
     return (a + 1) * (b + 1) / (m + 1) - 1
 
 
+def chapman_var(a, b, m):
+    """Seber's variance of the Chapman estimate, for a fixed set of sessions."""
+    return (a + 1) * (b + 1) * (a - m) * (b - m) / ((m + 1) ** 2 * (m + 2))
+
+
 def main():
     runs = check.load()
     reg = check.registry(runs)
@@ -100,6 +105,10 @@ def main():
         "reader_batches_failed": failed, "reader_malformed_entries": bad_keys,
         "found_by_check": len(A), "found_by_reader": len(B), "found_by_both": len(both),
         "only_check": len(A - B), "only_reader": len(B - A),
+        "lincoln_petersen": round(len(A) * len(B) / len(both), 1),
+        "chapman_exact": round(n_hat, 1),
+        "chapman_sd_fixed_sessions": round(chapman_var(len(A), len(B), len(both)) ** 0.5, 1),
+        "reader_share_of_estimate": round(len(B) / n_hat, 2),
         "chapman_estimate": round(n_hat), "chapman_95_interval": [round(lo), round(hi)],
         "check_share_of_estimate": round(len(A) / n_hat, 2),
         "sessions_with_gap_share": round(len(gap_sessions) / len(runs), 3),

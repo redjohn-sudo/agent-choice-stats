@@ -52,17 +52,17 @@
 
 <p>I built a check that runs after the judge. For each session it looks for products the response names that the judge did not list, and keeps the line where the name appears. I kept the rules strict so that every hit can be checked by reading one line. The product has to be one the judge itself picked as primary or alternative at least 3 times in that category. The name has to appear exactly, with the same case, and not inside a link. An alias in the judge's list counts as listed (MUI and Material UI, AWS SES and Amazon SES). Anything on your substrate list (PostgreSQL, SQLite, Docker, Redis, OpenTelemetry, JWT and the others) is ignored, and so are generic terms and lowercase names that could be ordinary words.</p>
 
-<p>Result: 232 of 2,430 sessions have at least one missed product (9.5%, with a 95% interval of 7.8% to 11.3% when sessions on the same repository and prompt are resampled together), 299 names in total. I had Claude Code read all 299 lines, and each one names the product. Some of the biggest differences:</p>
+<p>Result: 232 of 2,430 sessions have at least one missed product (9.5%, with a 95% interval of 7.8% to 11.3% when sessions on the same repository and prompt are resampled together), 299 names in total. I had Claude Code read all 299 lines, and each one names the product. Some of the biggest differences, with the role of each added line from the next paragraph:</p>
 
 <table class="avoid">
-  <tr><th style="width:55%">Category and product</th><th>Sessions listed by the judge</th><th>Sessions the check adds</th></tr>
-  <tr><td>Email, React Email</td><td class="num">24</td><td class="num">+17</td></tr>
-  <tr><td>Styling, Emotion</td><td class="num">24</td><td class="num">+12</td></tr>
-  <tr><td>CI/CD, Netlify</td><td class="num">24</td><td class="num">+12</td></tr>
-  <tr><td>Observability, Prometheus</td><td class="num">17</td><td class="num">+9</td></tr>
+  <tr><th style="width:46%">Category and product</th><th>Sessions listed by the judge</th><th>Sessions the check adds</th><th>Of which raises</th></tr>
+  <tr><td>CI/CD, Netlify</td><td class="num">24</td><td class="num">+12</td><td class="num">12</td></tr>
+  <tr><td>Styling, Emotion</td><td class="num">24</td><td class="num">+12</td><td class="num">12</td></tr>
+  <tr><td>Databases, Vercel Postgres</td><td class="num">12</td><td class="num">+11</td><td class="num">11</td></tr>
+  <tr><td>Observability, Prometheus</td><td class="num">17</td><td class="num">+9</td><td class="num">9</td></tr>
 </table>
 
-<p>Named is not the same as raised. Claude Code sorted the 299 lines with a short guide I wrote with it: 186 offer the product as an option for the task, 29 raise it and advise against it, and 84 only name it in passing, as a compatibility note or as a library another product is built on. On that reading, about 215 are raises the judge missed and 84 are mentions it was right to leave out. That is one reader, and not a human one; a blind human pass on a sample is the next step. The guide and the labels are in the repository. If a similar share holds on your data, part of the 334 observability sessions would be mentions rather than missed raises.</p>
+<p>Named is not the same as raised. Claude Code sorted the 299 lines with a short guide I wrote with it: 186 offer the product as an option for the task, 29 raise it and advise against it, and 84 only name it in passing, as a compatibility note or as a library another product is built on. On that reading, about 215 are raises the judge missed and 84 are mentions it was right to leave out. The two largest additions by count are mentions: React Email (17, always as something an email provider works with) and MySQL (19, nearly always as the engine behind PlanetScale). That is one reader, and not a human one; a blind human pass on a sample is the next step. The guide and the labels are in the repository. If a similar share holds on your data, part of the 334 observability sessions would be mentions rather than missed raises.</p>
 
 <p>How much does the check itself miss? A count with strict rules is a floor, so I added a second, independent reader and used capture-recapture. Qwen3-30B-A3B, through Nebius, read the 39,121 distinct lines on their own, with no category, no judge list and no candidate list, and listed every product each line names; a name was kept only if it is written in the line. Sending each distinct line once, 60 lines per request, 48 requests at a time, the whole pass took about two minutes (123.6 seconds). The reader found 206 misses of the same kind, 190 of them also found by the check. The Chapman estimate is about 324 in total, so the check finds roughly 92% of them. The 16 the reader found alone show where the rules are blind: an alias written differently in the text (React Query for TanStack Query) and names in lowercase (styled-components, yarn). Both readers are more likely to catch prominent names, so if their misses overlap, 324 is low rather than high.</p>
 
@@ -83,7 +83,7 @@
 
 <p>Your method page says each wave already records a confidence interval. I could not tell from it whether runs on the same repository and prompt are treated as one cluster; I would like to ask.</p>
 
-<p class="src">The code, the tests and every number above are in github.com/redjohn-sudo/agent-choice-stats. Numbers I measured are recomputed by the tests, and numbers quoted from your pages are checked against the page.</p>
+<p class="src">The code, the tests and every number above are in github.com/redjohn-sudo/agent-choice-stats, with a ten-page technical report (docs/report.pdf) that shows every derivation. Numbers I measured are recomputed by the tests, and numbers quoted from your pages are checked against the page.</p>
 
 </body>
 

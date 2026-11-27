@@ -23,9 +23,11 @@ def response_lines(response):
 def main():
     runs = check.load()
     unique = {}
+    total = 0
     for r in runs:
         for line in response_lines(r["response"]):
             unique.setdefault(line, len(unique))
+            total += 1
     lines = sorted(unique, key=unique.get)
     batches = [{"batch": b, "lines": [{"id": i, "text": lines[i]} for i in range(s, min(s + BATCH, len(lines)))]}
                for b, s in enumerate(range(0, len(lines), BATCH))]
@@ -33,7 +35,7 @@ def main():
         json.dump(lines, f)
     with open(os.path.join(HERE, "batches.jsonl"), "w") as f:
         f.write("\n".join(json.dumps(b) for b in batches))
-    print(json.dumps({"sessions": len(runs), "unique_lines": len(lines), "batches": len(batches)}))
+    print(json.dumps({"sessions": len(runs), "total_lines": total, "unique_lines": len(lines), "batches": len(batches)}))
 
 
 if __name__ == "__main__":

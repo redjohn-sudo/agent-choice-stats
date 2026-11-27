@@ -18,9 +18,12 @@ with the Chapman capture-recapture estimator: about 324 misses in total, so the 
 92%. `models/category_rates.py` pools the per-category rates (beta-binomial, empirical Bayes) and
 `models/unseen_products.py` estimates how many distinct names agents use (Chao1, Good-Turing).
 
-The note in [`docs/note.html`](docs/note.html) explains the rules, the results and the limits. Every
-measured number in it is recomputed by this repository, and every quoted one is checked against
-the page it comes from.
+The note in [`docs/note.html`](docs/note.html) explains the rules, the results and the limits in two
+pages. The technical report in [`docs/report.pdf`](docs/report.pdf) ([HTML](docs/report.html)) shows
+every derivation: the check's rules, the role labels, capture-recapture and its two kinds of
+uncertainty, how the second reader was made fast, partial pooling, Chao1 and Good-Turing, and the
+dependence between runs. Every measured number in both is recomputed by this repository, and every
+quoted one is checked against the page it comes from.
 
 ## Run it
 
@@ -30,6 +33,7 @@ scripts/fetch_runs.sh          # public Claude Code runs, pinned commit
 # optional, to redo the second reader (needs NEBIUS_API_KEY; its output is committed):
 #   .venv/bin/python recapture/prepare.py && node recapture/reader.ts && .venv/bin/python recapture/sanitize.py
 .venv/bin/python reproduce.py  # writes results/numbers.json and judge_gap/misses.csv
+.venv/bin/python docs/figures.py   # redraws the report's figures from results/numbers.json
 .venv/bin/python -m pytest -q
 ```
 
@@ -51,6 +55,9 @@ The count is a lower bound: anything the rules cannot prove is left out.
   must equal.
 - Each quoted number is listed with its URL and exact sentence, fetched at test time (skipped offline).
 - No percentage can appear in the note without an entry in `claims.json`.
+- In the report (`tests/test_report.py`), each measured number has the same kind of entry; each
+  number derived in a formula is recomputed from `results/numbers.json` by a formula written in
+  `tests/test_report.py`; and no percentage or decimal can appear without one.
 
 ## Data
 

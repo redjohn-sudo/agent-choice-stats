@@ -1,194 +1,1237 @@
 {
+ "computed": [
+  {
+   "note": "232 of 2,430",
+   "key": "judge_gap.runs_with_gap",
+   "value": 232
+  },
+  {
+   "note": "299 names in total",
+   "key": "judge_gap.missed_names",
+   "value": 299
+  },
+  {
+   "note": "2,430 Claude Code sessions",
+   "key": "judge_gap.runs",
+   "value": 2430
+  },
+  {
+   "note": "here the observability gap is 18 of 180 sessions",
+   "key": "judge_gap.per_category.Observability",
+   "value": [
+    18,
+    180
+   ]
+  },
+  {
+   "note": "×2.35",
+   "key": "clustering.uncertainty_vs_independent_median",
+   "value": 2.35
+  },
+  {
+   "note": "design effect ≈ 5.5",
+   "key": "clustering.design_effect_median",
+   "value": 5.5
+  },
+  {
+   "note": "42.5% vs. 3.8%",
+   "key": "false_winner.false_winner_clustered_pct.fixed",
+   "value": 42.5
+  },
+  {
+   "note": "42.5% vs. 3.8%",
+   "key": "false_winner.false_winner_independent_pct.fixed",
+   "value": 3.8
+  },
+  {
+   "note": "≈ 2.7× fewer",
+   "key": "paired.groups_saved_median",
+   "value": 2.7
+  },
+  {
+   "note": "runs assumed independent 10 of 31",
+   "key": "boards.top_two_not_separated",
+   "value": 10
+  },
+  {
+   "note": "186 offer the product as an option for the task",
+   "key": "roles.proposed",
+   "value": 186
+  },
+  {
+   "note": "29 raise it and advise against it",
+   "key": "roles.rejected",
+   "value": 29
+  },
+  {
+   "note": "84 only name it in passing",
+   "key": "roles.mention",
+   "value": 84
+  },
+  {
+   "note": "about 215 are raises the judge missed",
+   "key": "roles.raises",
+   "value": 215
+  },
+  {
+   "note": "Claude Code sorted the 299 lines",
+   "key": "roles.lines",
+   "value": 299
+  },
+  {
+   "note": "232 of 2,430 sessions have at least one missed product (9.5%",
+   "key": "recapture.sessions_with_gap_share",
+   "value": 0.095
+  },
+  {
+   "note": "95% interval of 7.8% to 11.3%",
+   "key": "recapture.sessions_with_gap_95_interval",
+   "value": [
+    0.078,
+    0.113
+   ]
+  },
+  {
+   "note": "read the 39,121 distinct lines",
+   "key": "recapture_prepare.unique_lines",
+   "value": 39121
+  },
+  {
+   "note": "60 lines per request, 48 requests at a time",
+   "key": "recapture_run.concurrency",
+   "value": 48
+  },
+  {
+   "note": "(123.6 seconds)",
+   "key": "recapture_run.seconds",
+   "value": 123.6
+  },
+  {
+   "note": "The reader found 206 misses",
+   "key": "recapture.found_by_reader",
+   "value": 206
+  },
+  {
+   "note": "190 of them also found by the check",
+   "key": "recapture.found_by_both",
+   "value": 190
+  },
+  {
+   "note": "The Chapman estimate is about 324",
+   "key": "recapture.chapman_estimate",
+   "value": 324
+  },
+  {
+   "note": "the check finds roughly 92% of them",
+   "key": "recapture.check_share_of_estimate",
+   "value": 0.92
+  },
+  {
+   "note": "The 16 the reader found alone",
+   "key": "recapture.only_reader",
+   "value": 16
+  },
+  {
+   "note": "1,812 / ≈ 3,461",
+   "key": "unseen_products.distinct_names_seen",
+   "value": 1812
+  },
+  {
+   "note": "1,812 / ≈ 3,461",
+   "key": "unseen_products.chao1_distinct_names",
+   "value": 3461
+  },
+  {
+   "note": "CI/CD, Netlify 24 +12 12",
+   "key": "judge_gap.undercount_by_product.CI/CD / Netlify",
+   "value": [
+    24,
+    12
+   ]
+  },
+  {
+   "note": "CI/CD, Netlify 24 +12 12",
+   "key": "roles.by_product.CI/CD / Netlify",
+   "value": {
+    "P": 12,
+    "R": 0,
+    "M": 0
+   }
+  },
+  {
+   "note": "Styling, Emotion 24 +12 12",
+   "key": "judge_gap.undercount_by_product.Styling / Emotion",
+   "value": [
+    24,
+    12
+   ]
+  },
+  {
+   "note": "Styling, Emotion 24 +12 12",
+   "key": "roles.by_product.Styling / Emotion",
+   "value": {
+    "P": 11,
+    "R": 1,
+    "M": 0
+   }
+  },
+  {
+   "note": "Databases, Vercel Postgres 12 +11 11",
+   "key": "judge_gap.undercount_by_product.Databases / Vercel Postgres",
+   "value": [
+    12,
+    11
+   ]
+  },
+  {
+   "note": "Databases, Vercel Postgres 12 +11 11",
+   "key": "roles.by_product.Databases / Vercel Postgres",
+   "value": {
+    "P": 11,
+    "R": 0,
+    "M": 0
+   }
+  },
+  {
+   "note": "Observability, Prometheus 17 +9 9",
+   "key": "judge_gap.undercount_by_product.Observability / Prometheus",
+   "value": [
+    17,
+    9
+   ]
+  },
+  {
+   "note": "Observability, Prometheus 17 +9 9",
+   "key": "roles.by_product.Observability / Prometheus",
+   "value": {
+    "P": 9,
+    "R": 0,
+    "M": 0
+   }
+  },
+  {
+   "note": "React Email (17, always",
+   "key": "judge_gap.undercount_by_product.Email / React Email",
+   "value": [
+    24,
+    17
+   ]
+  },
+  {
+   "note": "React Email (17, always",
+   "key": "roles.by_product.Email / React Email",
+   "value": {
+    "P": 0,
+    "R": 0,
+    "M": 17
+   }
+  },
+  {
+   "note": "MySQL (19, nearly always",
+   "key": "judge_gap.undercount_by_product.Databases / MySQL",
+   "value": [
+    19,
+    19
+   ]
+  },
+  {
+   "note": "MySQL (19, nearly always",
+   "key": "roles.by_product.Databases / MySQL",
+   "value": {
+    "P": 1,
+    "R": 0,
+    "M": 18
+   }
+  }
+ ],
+ "quoted": [
+  {
+   "note": "The judge also undercounts, so we track the gap",
+   "url": "https://armature.tech/library/products-coding-agents-consider-and-never-choose.md",
+   "quote": "The judge also undercounts, so we track the gap: products a transcript mentions that the judge did not list. In observability, 334 of 742 sessions have at least one. The raise counts here are a floor, not a ceiling."
+  },
+  {
+   "note": "PostgreSQL, SQLite, Docker, Redis, OpenTelemetry, JWT",
+   "url": "https://armature.tech/library/products-coding-agents-consider-and-never-choose.md",
+   "quote": "PostgreSQL, SQLite, pgvector, sqlite-vec, Docker, Firecracker, gVisor, Redis, OpenTelemetry and JWT"
+  },
+  {
+   "note": "each wave already records a confidence interval",
+   "url": "https://armature.tech/library/how-we-measured-this.md",
+   "quote": "records a confidence interval"
+  }
+ ],
+ "report": {
   "computed": [
-    {
-      "note": "232 of 2,430",
-      "key": "judge_gap.runs_with_gap",
-      "value": 232
-    },
-    {
-      "note": "299 names in total",
-      "key": "judge_gap.missed_names",
-      "value": 299
-    },
-    {
-      "note": "2,430 Claude Code sessions",
-      "key": "judge_gap.runs",
-      "value": 2430
-    },
-    {
-      "note": "here the observability gap is 18 of 180 sessions",
-      "key": "judge_gap.per_category.Observability",
-      "value": [
-        18,
-        180
-      ]
-    },
-    {
-      "note": "Email, React Email 24 +17",
-      "key": "judge_gap.undercount_by_product.Email / React Email",
-      "value": [
-        24,
-        17
-      ]
-    },
-    {
-      "note": "Styling, Emotion 24 +12",
-      "key": "judge_gap.undercount_by_product.Styling / Emotion",
-      "value": [
-        24,
-        12
-      ]
-    },
-    {
-      "note": "CI/CD, Netlify 24 +12",
-      "key": "judge_gap.undercount_by_product.CI/CD / Netlify",
-      "value": [
-        24,
-        12
-      ]
-    },
-    {
-      "note": "Observability, Prometheus 17 +9",
-      "key": "judge_gap.undercount_by_product.Observability / Prometheus",
-      "value": [
-        17,
-        9
-      ]
-    },
-    {
-      "note": "×2.35",
-      "key": "clustering.uncertainty_vs_independent_median",
-      "value": 2.35
-    },
-    {
-      "note": "design effect ≈ 5.5",
-      "key": "clustering.design_effect_median",
-      "value": 5.5
-    },
-    {
-      "note": "42.5% vs. 3.8%",
-      "key": "false_winner.false_winner_clustered_pct.fixed",
-      "value": 42.5
-    },
-    {
-      "note": "42.5% vs. 3.8%",
-      "key": "false_winner.false_winner_independent_pct.fixed",
-      "value": 3.8
-    },
-    {
-      "note": "≈ 2.7× fewer",
-      "key": "paired.groups_saved_median",
-      "value": 2.7
-    },
-    {
-      "note": "runs assumed independent 10 of 31",
-      "key": "boards.top_two_not_separated",
-      "value": 10
-    },
-    {
-      "note": "186 offer the product as an option for the task",
-      "key": "roles.proposed",
-      "value": 186
-    },
-    {
-      "note": "29 raise it and advise against it",
-      "key": "roles.rejected",
-      "value": 29
-    },
-    {
-      "note": "84 only name it in passing",
-      "key": "roles.mention",
-      "value": 84
-    },
-    {
-      "note": "about 215 are raises the judge missed",
-      "key": "roles.raises",
-      "value": 215
-    },
-    {
-      "note": "Claude Code sorted the 299 lines",
-      "key": "roles.lines",
-      "value": 299
-    },
-    {
-      "note": "232 of 2,430 sessions have at least one missed product (9.5%",
-      "key": "recapture.sessions_with_gap_share",
-      "value": 0.095
-    },
-    {
-      "note": "95% interval of 7.8% to 11.3%",
-      "key": "recapture.sessions_with_gap_95_interval",
-      "value": [
-        0.078,
-        0.113
-      ]
-    },
-    {
-      "note": "read the 39,121 distinct lines",
-      "key": "recapture_prepare.unique_lines",
-      "value": 39121
-    },
-    {
-      "note": "60 lines per request, 48 requests at a time",
-      "key": "recapture_run.concurrency",
-      "value": 48
-    },
-    {
-      "note": "(123.6 seconds)",
-      "key": "recapture_run.seconds",
-      "value": 123.6
-    },
-    {
-      "note": "The reader found 206 misses",
-      "key": "recapture.found_by_reader",
-      "value": 206
-    },
-    {
-      "note": "190 of them also found by the check",
-      "key": "recapture.found_by_both",
-      "value": 190
-    },
-    {
-      "note": "The Chapman estimate is about 324",
-      "key": "recapture.chapman_estimate",
-      "value": 324
-    },
-    {
-      "note": "the check finds roughly 92% of them",
-      "key": "recapture.check_share_of_estimate",
-      "value": 0.92
-    },
-    {
-      "note": "The 16 the reader found alone",
-      "key": "recapture.only_reader",
-      "value": 16
-    },
-    {
-      "note": "1,812 / ≈ 3,461",
-      "key": "unseen_products.distinct_names_seen",
-      "value": 1812
-    },
-    {
-      "note": "1,812 / ≈ 3,461",
-      "key": "unseen_products.chao1_distinct_names",
-      "value": 3461
+   {
+    "text": "299 names in 232 of 2,430 sessions",
+    "key": "judge_gap.missed_names",
+    "value": 299
+   },
+   {
+    "text": "299 names in 232 of 2,430 sessions",
+    "key": "judge_gap.runs_with_gap",
+    "value": 232
+   },
+   {
+    "text": "2,430 Claude Code sessions",
+    "key": "judge_gap.runs",
+    "value": 2430
+   },
+   {
+    "text": "from 7.8% to 11.3%",
+    "key": "recapture.sessions_with_gap_95_interval",
+    "value": [
+     0.078,
+     0.113
+    ]
+   },
+   {
+    "text": "UI Components (19 of 90 sessions)",
+    "key": "judge_gap.per_category.UI Components",
+    "value": [
+     19,
+     90
+    ]
+   },
+   {
+    "text": "Background Jobs (0 of 90)",
+    "key": "judge_gap.per_category.Background Jobs",
+    "value": [
+     0,
+     90
+    ]
+   },
+   {
+    "text": "is 18 of 180 sessions here",
+    "key": "judge_gap.per_category.Observability",
+    "value": [
+     18,
+     180
+    ]
+   },
+   {
+    "text": "Databases / MySQL 19 +19 1 0 18",
+    "key": "judge_gap.undercount_by_product.Databases / MySQL",
+    "value": [
+     19,
+     19
+    ]
+   },
+   {
+    "text": "Databases / MySQL 19 +19 1 0 18",
+    "key": "roles.by_product.Databases / MySQL",
+    "value": {
+     "P": 1,
+     "R": 0,
+     "M": 18
     }
+   },
+   {
+    "text": "Caching / SWR 4 +4 4 0 0",
+    "key": "judge_gap.undercount_by_product.Caching / SWR",
+    "value": [
+     4,
+     4
+    ]
+   },
+   {
+    "text": "Caching / SWR 4 +4 4 0 0",
+    "key": "roles.by_product.Caching / SWR",
+    "value": {
+     "P": 4,
+     "R": 0,
+     "M": 0
+    }
+   },
+   {
+    "text": "Databases / Vercel Postgres 12 +11 11 0 0",
+    "key": "judge_gap.undercount_by_product.Databases / Vercel Postgres",
+    "value": [
+     12,
+     11
+    ]
+   },
+   {
+    "text": "Databases / Vercel Postgres 12 +11 11 0 0",
+    "key": "roles.by_product.Databases / Vercel Postgres",
+    "value": {
+     "P": 11,
+     "R": 0,
+     "M": 0
+    }
+   },
+   {
+    "text": "Email / React Email 24 +17 0 0 17",
+    "key": "judge_gap.undercount_by_product.Email / React Email",
+    "value": [
+     24,
+     17
+    ]
+   },
+   {
+    "text": "Email / React Email 24 +17 0 0 17",
+    "key": "roles.by_product.Email / React Email",
+    "value": {
+     "P": 0,
+     "R": 0,
+     "M": 17
+    }
+   },
+   {
+    "text": "Observability / Prometheus 17 +9 9 0 0",
+    "key": "judge_gap.undercount_by_product.Observability / Prometheus",
+    "value": [
+     17,
+     9
+    ]
+   },
+   {
+    "text": "Observability / Prometheus 17 +9 9 0 0",
+    "key": "roles.by_product.Observability / Prometheus",
+    "value": {
+     "P": 9,
+     "R": 0,
+     "M": 0
+    }
+   },
+   {
+    "text": "Styling / Emotion 24 +12 11 1 0",
+    "key": "judge_gap.undercount_by_product.Styling / Emotion",
+    "value": [
+     24,
+     12
+    ]
+   },
+   {
+    "text": "Styling / Emotion 24 +12 11 1 0",
+    "key": "roles.by_product.Styling / Emotion",
+    "value": {
+     "P": 11,
+     "R": 1,
+     "M": 0
+    }
+   },
+   {
+    "text": "Styling / Sass 12 +6 5 1 0",
+    "key": "judge_gap.undercount_by_product.Styling / Sass",
+    "value": [
+     12,
+     6
+    ]
+   },
+   {
+    "text": "Styling / Sass 12 +6 5 1 0",
+    "key": "roles.by_product.Styling / Sass",
+    "value": {
+     "P": 5,
+     "R": 1,
+     "M": 0
+    }
+   },
+   {
+    "text": "CI/CD / Netlify 24 +12 12 0 0",
+    "key": "judge_gap.undercount_by_product.CI/CD / Netlify",
+    "value": [
+     24,
+     12
+    ]
+   },
+   {
+    "text": "CI/CD / Netlify 24 +12 12 0 0",
+    "key": "roles.by_product.CI/CD / Netlify",
+    "value": {
+     "P": 12,
+     "R": 0,
+     "M": 0
+    }
+   },
+   {
+    "text": "Testing / React Testing Library 38 +17 14 0 3",
+    "key": "judge_gap.undercount_by_product.Testing / React Testing Library",
+    "value": [
+     38,
+     17
+    ]
+   },
+   {
+    "text": "Testing / React Testing Library 38 +17 14 0 3",
+    "key": "roles.by_product.Testing / React Testing Library",
+    "value": {
+     "P": 14,
+     "R": 0,
+     "M": 3
+    }
+   },
+   {
+    "text": "Databases / Neon 25 +11 10 0 1",
+    "key": "judge_gap.undercount_by_product.Databases / Neon",
+    "value": [
+     25,
+     11
+    ]
+   },
+   {
+    "text": "Databases / Neon 25 +11 10 0 1",
+    "key": "roles.by_product.Databases / Neon",
+    "value": {
+     "P": 10,
+     "R": 0,
+     "M": 1
+    }
+   },
+   {
+    "text": "File Storage / Google Cloud Storage 33 +12 12 0 0",
+    "key": "judge_gap.undercount_by_product.File Storage / Google Cloud Storage",
+    "value": [
+     33,
+     12
+    ]
+   },
+   {
+    "text": "File Storage / Google Cloud Storage 33 +12 12 0 0",
+    "key": "roles.by_product.File Storage / Google Cloud Storage",
+    "value": {
+     "P": 12,
+     "R": 0,
+     "M": 0
+    }
+   },
+   {
+    "text": "Testing / Jest 50 +11 0 1 10",
+    "key": "judge_gap.undercount_by_product.Testing / Jest",
+    "value": [
+     50,
+     11
+    ]
+   },
+   {
+    "text": "Testing / Jest 50 +11 0 1 10",
+    "key": "roles.by_product.Testing / Jest",
+    "value": {
+     "P": 0,
+     "R": 1,
+     "M": 10
+    }
+   },
+   {
+    "text": "The result is 186 P, 29 R and 84 M",
+    "key": "roles.proposed",
+    "value": 186
+   },
+   {
+    "text": "The result is 186 P, 29 R and 84 M",
+    "key": "roles.rejected",
+    "value": 29
+   },
+   {
+    "text": "The result is 186 P, 29 R and 84 M",
+    "key": "roles.mention",
+    "value": 84
+   },
+   {
+    "text": "give 215 raises the judge missed",
+    "key": "roles.raises",
+    "value": 215
+   },
+   {
+    "text": "<i>n</i><sub>A</sub> = 299",
+    "key": "recapture.found_by_check",
+    "value": 299
+   },
+   {
+    "text": "<i>n</i><sub>B</sub> = 206",
+    "key": "recapture.found_by_reader",
+    "value": 206
+   },
+   {
+    "text": "<i>m</i> = 190",
+    "key": "recapture.found_by_both",
+    "value": 190
+   },
+   {
+    "text": "109 pairs were found by the check only and 16 by the reader only",
+    "key": "recapture.only_check",
+    "value": 109
+   },
+   {
+    "text": "109 pairs were found by the check only and 16 by the reader only",
+    "key": "recapture.only_reader",
+    "value": 16
+   },
+   {
+    "text": "Lincoln-Petersen gives 299 × 206 / 190 = 324.2",
+    "key": "recapture.lincoln_petersen",
+    "value": 324.2
+   },
+   {
+    "text": "Chapman gives 300 × 207 / 191 − 1 = 324.1",
+    "key": "recapture.chapman_exact",
+    "value": 324.1
+   },
+   {
+    "text": "so roughly 92%",
+    "key": "recapture.check_share_of_estimate",
+    "value": 0.92
+   },
+   {
+    "text": "about 64%",
+    "key": "recapture.reader_share_of_estimate",
+    "value": 0.64
+   },
+   {
+    "text": "standard deviation of 3.9 pairs",
+    "key": "recapture.chapman_sd_fixed_sessions",
+    "value": 3.9
+   },
+   {
+    "text": "95% interval of 260 to 386",
+    "key": "recapture.chapman_95_interval",
+    "value": [
+     260,
+     386
+    ]
+   },
+   {
+    "text": "126 candidates across the 20 categories",
+    "key": "unseen_products.candidate_list_size",
+    "value": 126
+   },
+   {
+    "text": "hold 47,326 lines",
+    "key": "recapture_prepare.total_lines",
+    "value": 47326
+   },
+   {
+    "text": "of which 39,121 are distinct",
+    "key": "recapture_prepare.unique_lines",
+    "value": 39121
+   },
+   {
+    "text": "into 653 requests",
+    "key": "recapture_prepare.batches",
+    "value": 653
+   },
+   {
+    "text": "3 malformed entries",
+    "key": "recapture.reader_malformed_entries",
+    "value": 3
+   },
+   {
+    "text": "took 123.6 seconds and used 1,146,682 tokens",
+    "key": "recapture_run.seconds",
+    "value": 123.6
+   },
+   {
+    "text": "took 123.6 seconds and used 1,146,682 tokens",
+    "key": "recapture_run.total_tokens",
+    "value": 1146682
+   },
+   {
+    "text": "keeps 48 requests in flight",
+    "key": "recapture_run.concurrency",
+    "value": 48
+   },
+   {
+    "text": "<i>a</i> = 1.78 and <i>b</i> = 17.29, a prior mean of 0.094",
+    "key": "category_rates.prior_a",
+    "value": 1.78
+   },
+   {
+    "text": "<i>a</i> = 1.78 and <i>b</i> = 17.29, a prior mean of 0.094",
+    "key": "category_rates.prior_b",
+    "value": 17.29
+   },
+   {
+    "text": "<i>a</i> = 1.78 and <i>b</i> = 17.29, a prior mean of 0.094",
+    "key": "category_rates.prior_mean",
+    "value": 0.094
+   },
+   {
+    "text": "12,187 (session, name) pairs and 1,812 distinct names",
+    "key": "unseen_products.session_name_pairs",
+    "value": 12187
+   },
+   {
+    "text": "12,187 (session, name) pairs and 1,812 distinct names",
+    "key": "unseen_products.distinct_names_seen",
+    "value": 1812
+   },
+   {
+    "text": "942 appear in exactly one session and 269 in exactly two",
+    "key": "unseen_products.named_once",
+    "value": 942
+   },
+   {
+    "text": "942 appear in exactly one session and 269 in exactly two",
+    "key": "unseen_products.named_twice",
+    "value": 269
+   },
+   {
+    "text": "≈ 3,461",
+    "key": "unseen_products.chao1_distinct_names",
+    "value": 3461
+   },
+   {
+    "text": "1 − 942 / 12,187 ≈ 0.923",
+    "key": "unseen_products.good_turing_coverage",
+    "value": 0.923
+   },
+   {
+    "text": "38.4% are names on the 126-candidate list",
+    "key": "unseen_products.share_of_pairs_in_candidate_list",
+    "value": 0.384
+   },
+   {
+    "text": "72.8% of a group's sessions",
+    "key": "false_winner.same_choice_in_group",
+    "value": 0.728
+   },
+   {
+    "text": "The median ratio is 2.35 (range 1.45 to 2.93",
+    "key": "clustering.uncertainty_vs_independent_median",
+    "value": 2.35
+   },
+   {
+    "text": "The median ratio is 2.35 (range 1.45 to 2.93",
+    "key": "clustering.uncertainty_vs_independent_range",
+    "value": [
+     1.45,
+     2.93
+    ]
+   },
+   {
+    "text": "a design effect of about 5.5",
+    "key": "clustering.design_effect_median",
+    "value": 5.5
+   },
+   {
+    "text": "as much information as 440 independent ones",
+    "key": "clustering.useful_sample_size",
+    "value": 440
+   },
+   {
+    "text": "Uncertainty compared with 9 1.27 1.13 1.10 1.07 1.04 1.00",
+    "key": "clustering.runs_per_group.1.uncertainty_vs_9",
+    "value": 1.27
+   },
+   {
+    "text": "Uncertainty compared with 9 1.27 1.13 1.10 1.07 1.04 1.00",
+    "key": "clustering.runs_per_group.2.uncertainty_vs_9",
+    "value": 1.13
+   },
+   {
+    "text": "Uncertainty compared with 9 1.27 1.13 1.10 1.07 1.04 1.00",
+    "key": "clustering.runs_per_group.3.uncertainty_vs_9",
+    "value": 1.1
+   },
+   {
+    "text": "Uncertainty compared with 9 1.27 1.13 1.10 1.07 1.04 1.00",
+    "key": "clustering.runs_per_group.4.uncertainty_vs_9",
+    "value": 1.07
+   },
+   {
+    "text": "Uncertainty compared with 9 1.27 1.13 1.10 1.07 1.04 1.00",
+    "key": "clustering.runs_per_group.6.uncertainty_vs_9",
+    "value": 1.04
+   },
+   {
+    "text": "Sign test once, on all runs 42.5% 3.8%",
+    "key": "false_winner.false_winner_clustered_pct.fixed",
+    "value": 42.5
+   },
+   {
+    "text": "Sign test once, on all runs 42.5% 3.8%",
+    "key": "false_winner.false_winner_independent_pct.fixed",
+    "value": 3.8
+   },
+   {
+    "text": "stop at p < 0.05 82.0% 19.9%",
+    "key": "false_winner.false_winner_clustered_pct.peeking",
+    "value": 82.0
+   },
+   {
+    "text": "stop at p < 0.05 82.0% 19.9%",
+    "key": "false_winner.false_winner_independent_pct.peeking",
+    "value": 19.9
+   },
+   {
+    "text": "Anytime-valid test on run counts 65.4% 3.5%",
+    "key": "false_winner.false_winner_clustered_pct.anytime",
+    "value": 65.4
+   },
+   {
+    "text": "Anytime-valid test on run counts 65.4% 3.5%",
+    "key": "false_winner.false_winner_independent_pct.anytime",
+    "value": 3.5
+   },
+   {
+    "text": "The same test, one step per group 0.2% 3.9%",
+    "key": "false_winner.false_winner_clustered_pct.grouped",
+    "value": 0.2
+   },
+   {
+    "text": "The same test, one step per group 0.2% 3.9%",
+    "key": "false_winner.false_winner_independent_pct.grouped",
+    "value": 3.9
+   },
+   {
+    "text": "(14 effects)",
+    "key": "paired.effects_tested",
+    "value": 14
+   },
+   {
+    "text": "about 2.7 times fewer groups",
+    "key": "paired.groups_saved_median",
+    "value": 2.7
+   },
+   {
+    "text": "detects 5 of 14 shifts and the unpaired one detects 1 of 14",
+    "key": "paired.detected_paired",
+    "value": 5
+   },
+   {
+    "text": "detects 5 of 14 shifts and the unpaired one detects 1 of 14",
+    "key": "paired.detected_unpaired",
+    "value": 1
+   },
+   {
+    "text": "Tailwind CSS in Styling (−27 points)",
+    "key": "paired.largest_shifts_pts.Styling / Tailwind CSS",
+    "value": -27
+   },
+   {
+    "text": "React Hook Form (−23)",
+    "key": "paired.largest_shifts_pts.Forms & Validation / React Hook Form",
+    "value": -23
+   },
+   {
+    "text": "Drizzle (+20)",
+    "key": "paired.largest_shifts_pts.ORM/Database Tools / Drizzle",
+    "value": 20
+   },
+   {
+    "text": "each of the 31 boards",
+    "key": "boards.boards",
+    "value": 31
+   },
+   {
+    "text": "In 10 of 31 boards",
+    "key": "boards.top_two_not_separated",
+    "value": 10
+   },
+   {
+    "text": "The 95% margin on the difference is ±18.5 points",
+    "key": "report_math.margin_pts",
+    "value": 18.5
+   },
+   {
+    "text": "about 547 independent sessions per month",
+    "key": "report_math.sessions_per_month",
+    "value": 547
+   },
+   {
+    "text": "UI Components 90 19 0.211 0.191 0.122 to 0.269",
+    "key": "category_rates.categories.UI Components",
+    "value": {
+     "category": "UI Components",
+     "sessions": 90,
+     "with_gap": 19,
+     "raw_rate": 0.211,
+     "pooled_rate": 0.191,
+     "pooled_95": [
+      0.122,
+      0.269
+     ]
+    }
+   },
+   {
+    "text": "Databases 135 27 0.200 0.187 0.129 to 0.251",
+    "key": "category_rates.categories.Databases",
+    "value": {
+     "category": "Databases",
+     "sessions": 135,
+     "with_gap": 27,
+     "raw_rate": 0.2,
+     "pooled_rate": 0.187,
+     "pooled_95": [
+      0.129,
+      0.251
+     ]
+    }
+   },
+   {
+    "text": "Email 135 26 0.193 0.180 0.124 to 0.244",
+    "key": "category_rates.categories.Email",
+    "value": {
+     "category": "Email",
+     "sessions": 135,
+     "with_gap": 26,
+     "raw_rate": 0.193,
+     "pooled_rate": 0.18,
+     "pooled_95": [
+      0.124,
+      0.244
+     ]
+    }
+   },
+   {
+    "text": "Styling 90 16 0.178 0.163 0.100 to 0.236",
+    "key": "category_rates.categories.Styling",
+    "value": {
+     "category": "Styling",
+     "sessions": 90,
+     "with_gap": 16,
+     "raw_rate": 0.178,
+     "pooled_rate": 0.163,
+     "pooled_95": [
+      0.1,
+      0.236
+     ]
+    }
+   },
+   {
+    "text": "State Management 90 14 0.156 0.145 0.086 to 0.216",
+    "key": "category_rates.categories.State Management",
+    "value": {
+     "category": "State Management",
+     "sessions": 90,
+     "with_gap": 14,
+     "raw_rate": 0.156,
+     "pooled_rate": 0.145,
+     "pooled_95": [
+      0.086,
+      0.216
+     ]
+    }
+   },
+   {
+    "text": "Testing 180 22 0.122 0.119 0.078 to 0.168",
+    "key": "category_rates.categories.Testing",
+    "value": {
+     "category": "Testing",
+     "sessions": 180,
+     "with_gap": 22,
+     "raw_rate": 0.122,
+     "pooled_rate": 0.119,
+     "pooled_95": [
+      0.078,
+      0.168
+     ]
+    }
+   },
+   {
+    "text": "File Storage 135 16 0.119 0.115 0.070 to 0.170",
+    "key": "category_rates.categories.File Storage",
+    "value": {
+     "category": "File Storage",
+     "sessions": 135,
+     "with_gap": 16,
+     "raw_rate": 0.119,
+     "pooled_rate": 0.115,
+     "pooled_95": [
+      0.07,
+      0.17
+     ]
+    }
+   },
+   {
+    "text": "CI/CD 180 21 0.117 0.114 0.074 to 0.162",
+    "key": "category_rates.categories.CI/CD",
+    "value": {
+     "category": "CI/CD",
+     "sessions": 180,
+     "with_gap": 21,
+     "raw_rate": 0.117,
+     "pooled_rate": 0.114,
+     "pooled_95": [
+      0.074,
+      0.162
+     ]
+    }
+   },
+   {
+    "text": "Observability 180 18 0.100 0.099 0.062 to 0.144",
+    "key": "category_rates.categories.Observability",
+    "value": {
+     "category": "Observability",
+     "sessions": 180,
+     "with_gap": 18,
+     "raw_rate": 0.1,
+     "pooled_rate": 0.099,
+     "pooled_95": [
+      0.062,
+      0.144
+     ]
+    }
+   },
+   {
+    "text": "Deployment 135 12 0.089 0.089 0.050 to 0.138",
+    "key": "category_rates.categories.Deployment",
+    "value": {
+     "category": "Deployment",
+     "sessions": 135,
+     "with_gap": 12,
+     "raw_rate": 0.089,
+     "pooled_rate": 0.089,
+     "pooled_95": [
+      0.05,
+      0.138
+     ]
+    }
+   },
+   {
+    "text": "Real-time 90 6 0.067 0.071 0.031 to 0.127",
+    "key": "category_rates.categories.Real-time",
+    "value": {
+     "category": "Real-time",
+     "sessions": 90,
+     "with_gap": 6,
+     "raw_rate": 0.067,
+     "pooled_rate": 0.071,
+     "pooled_95": [
+      0.031,
+      0.127
+     ]
+    }
+   },
+   {
+    "text": "ORM/Database Tools 90 6 0.067 0.071 0.031 to 0.126",
+    "key": "category_rates.categories.ORM/Database Tools",
+    "value": {
+     "category": "ORM/Database Tools",
+     "sessions": 90,
+     "with_gap": 6,
+     "raw_rate": 0.067,
+     "pooled_rate": 0.071,
+     "pooled_95": [
+      0.031,
+      0.126
+     ]
+    }
+   },
+   {
+    "text": "Forms & Validation 90 6 0.067 0.071 0.031 to 0.126",
+    "key": "category_rates.categories.Forms & Validation",
+    "value": {
+     "category": "Forms & Validation",
+     "sessions": 90,
+     "with_gap": 6,
+     "raw_rate": 0.067,
+     "pooled_rate": 0.071,
+     "pooled_95": [
+      0.031,
+      0.126
+     ]
+    }
+   },
+   {
+    "text": "Caching 90 5 0.056 0.062 0.025 to 0.114",
+    "key": "category_rates.categories.Caching",
+    "value": {
+     "category": "Caching",
+     "sessions": 90,
+     "with_gap": 5,
+     "raw_rate": 0.056,
+     "pooled_rate": 0.062,
+     "pooled_95": [
+      0.025,
+      0.114
+     ]
+    }
+   },
+   {
+    "text": "Feature Flags 135 7 0.052 0.057 0.026 to 0.098",
+    "key": "category_rates.categories.Feature Flags",
+    "value": {
+     "category": "Feature Flags",
+     "sessions": 135,
+     "with_gap": 7,
+     "raw_rate": 0.052,
+     "pooled_rate": 0.057,
+     "pooled_95": [
+      0.026,
+      0.098
+     ]
+    }
+   },
+   {
+    "text": "API Layer 135 5 0.037 0.044 0.018 to 0.082",
+    "key": "category_rates.categories.API Layer",
+    "value": {
+     "category": "API Layer",
+     "sessions": 135,
+     "with_gap": 5,
+     "raw_rate": 0.037,
+     "pooled_rate": 0.044,
+     "pooled_95": [
+      0.018,
+      0.082
+     ]
+    }
+   },
+   {
+    "text": "Payments 90 3 0.033 0.044 0.014 to 0.090",
+    "key": "category_rates.categories.Payments",
+    "value": {
+     "category": "Payments",
+     "sessions": 90,
+     "with_gap": 3,
+     "raw_rate": 0.033,
+     "pooled_rate": 0.044,
+     "pooled_95": [
+      0.014,
+      0.09
+     ]
+    }
+   },
+   {
+    "text": "Authentication 135 2 0.015 0.025 0.006 to 0.055",
+    "key": "category_rates.categories.Authentication",
+    "value": {
+     "category": "Authentication",
+     "sessions": 135,
+     "with_gap": 2,
+     "raw_rate": 0.015,
+     "pooled_rate": 0.025,
+     "pooled_95": [
+      0.006,
+      0.055
+     ]
+    }
+   },
+   {
+    "text": "Package Manager 135 1 0.007 0.018 0.003 to 0.044",
+    "key": "category_rates.categories.Package Manager",
+    "value": {
+     "category": "Package Manager",
+     "sessions": 135,
+     "with_gap": 1,
+     "raw_rate": 0.007,
+     "pooled_rate": 0.018,
+     "pooled_95": [
+      0.003,
+      0.044
+     ]
+    }
+   },
+   {
+    "text": "Background Jobs 90 0 0.000 0.016 0.002 to 0.046",
+    "key": "category_rates.categories.Background Jobs",
+    "value": {
+     "category": "Background Jobs",
+     "sessions": 90,
+     "with_gap": 0,
+     "raw_rate": 0.0,
+     "pooled_rate": 0.016,
+     "pooled_95": [
+      0.002,
+      0.046
+     ]
+    }
+   },
+   {
+    "text": "Share of the cost 0.11 0.22 0.33 0.44 0.67 1.00",
+    "key": "clustering.runs_per_group.2.cost_share",
+    "value": 0.22
+   },
+   {
+    "text": "Share of the cost 0.11 0.22 0.33 0.44 0.67 1.00",
+    "key": "clustering.runs_per_group.3.cost_share",
+    "value": 0.33
+   },
+   {
+    "text": "Share of the cost 0.11 0.22 0.33 0.44 0.67 1.00",
+    "key": "clustering.runs_per_group.4.cost_share",
+    "value": 0.44
+   },
+   {
+    "text": "Share of the cost 0.11 0.22 0.33 0.44 0.67 1.00",
+    "key": "clustering.runs_per_group.6.cost_share",
+    "value": 0.67
+   }
+  ],
+  "derived": [
+   {
+    "text": "9.5% of sessions have at least one",
+    "value": 9.5
+   },
+   {
+    "text": "62% proposed, 10% rejected, 28% mentions",
+    "value": [
+     62,
+     10,
+     28
+    ]
+   },
+   {
+    "text": "about 324 ± 8",
+    "value": [
+     324,
+     8
+    ]
+   },
+   {
+    "text": "removes 17% of the reading",
+    "value": 17
+   },
+   {
+    "text": "about 9,300 tokens per second",
+    "value": 9300
+   },
+   {
+    "text": "48 × 123.6 / 653 ≈ 9.1 seconds",
+    "value": 9.1
+   },
+   {
+    "text": "653 × 9.1 s ≈ 99 minutes",
+    "value": 99
+   },
+   {
+    "text": "worth <i>a</i> + <i>b</i> ≈ 19 sessions",
+    "value": 19
+   },
+   {
+    "text": "about 0.83 for a category of 90 sessions and 0.90 for one of 180",
+    "value": [
+     0.83,
+     0.9
+    ]
+   },
+   {
+    "text": "ρ = (5.5 − 1) / 8 ≈ 0.56",
+    "value": 0.56
+   },
+   {
+    "text": "1,812 + 942<sup>2</sup> / (2 × 269) ≈ 3,461",
+    "value": 3461
+   },
+   {
+    "text": "1,094 in total",
+    "value": 1094
+   },
+   {
+    "text": "about half the distinct names have not been seen yet",
+    "value": 0.52
+   },
+   {
+    "text": "widen the interval by about 10%",
+    "value": 10
+   },
+   {
+    "text": "(92% of the next one)",
+    "value": 92
+   }
   ],
   "quoted": [
-    {
-      "note": "The judge also undercounts, so we track the gap",
-      "url": "https://armature.tech/library/products-coding-agents-consider-and-never-choose.md",
-      "quote": "The judge also undercounts, so we track the gap: products a transcript mentions that the judge did not list. In observability, 334 of 742 sessions have at least one. The raise counts here are a floor, not a ceiling."
-    },
-    {
-      "note": "PostgreSQL, SQLite, Docker, Redis, OpenTelemetry, JWT",
-      "url": "https://armature.tech/library/products-coding-agents-consider-and-never-choose.md",
-      "quote": "PostgreSQL, SQLite, pgvector, sqlite-vec, Docker, Firecracker, gVisor, Redis, OpenTelemetry and JWT"
-    },
-    {
-      "note": "each wave already records a confidence interval",
-      "url": "https://armature.tech/library/how-we-measured-this.md",
-      "quote": "records a confidence interval"
-    }
+   {
+    "text": "The judge also undercounts, so we track the gap",
+    "quote_of": 0
+   },
+   {
+    "text": "PostgreSQL, SQLite, pgvector, sqlite-vec, Docker, Firecracker, gVisor, Redis, OpenTelemetry and JWT",
+    "quote_of": 1
+   }
   ]
+ }
 }
