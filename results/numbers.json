@@ -524,5 +524,278 @@
     "rejected": 29,
     "mention": 84,
     "raises": 215
+  },
+  "recapture_prepare": {
+    "sessions": 2430,
+    "unique_lines": 39121,
+    "batches": 653
+  },
+  "recapture": {
+    "reader_batches_failed": 0,
+    "reader_malformed_entries": 3,
+    "found_by_check": 299,
+    "found_by_reader": 206,
+    "found_by_both": 190,
+    "only_check": 109,
+    "only_reader": 16,
+    "chapman_estimate": 324,
+    "chapman_95_interval": [
+      260,
+      386
+    ],
+    "check_share_of_estimate": 0.92,
+    "sessions_with_gap_share": 0.095,
+    "sessions_with_gap_95_interval": [
+      0.078,
+      0.113
+    ]
+  },
+  "recapture_run": {
+    "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+    "provider": "Nebius Token Factory",
+    "batches": 653,
+    "lines_per_batch": 60,
+    "concurrency": 48,
+    "seconds": 123.6,
+    "failed_batches": 0,
+    "total_tokens": 1146682,
+    "date": "2026-11-27"
+  },
+  "category_rates": {
+    "prior_a": 1.78,
+    "prior_b": 17.29,
+    "prior_mean": 0.094,
+    "categories": [
+      {
+        "category": "UI Components",
+        "sessions": 90,
+        "with_gap": 19,
+        "raw_rate": 0.211,
+        "pooled_rate": 0.191,
+        "pooled_95": [
+          0.122,
+          0.269
+        ]
+      },
+      {
+        "category": "Databases",
+        "sessions": 135,
+        "with_gap": 27,
+        "raw_rate": 0.2,
+        "pooled_rate": 0.187,
+        "pooled_95": [
+          0.129,
+          0.251
+        ]
+      },
+      {
+        "category": "Email",
+        "sessions": 135,
+        "with_gap": 26,
+        "raw_rate": 0.193,
+        "pooled_rate": 0.18,
+        "pooled_95": [
+          0.124,
+          0.244
+        ]
+      },
+      {
+        "category": "Styling",
+        "sessions": 90,
+        "with_gap": 16,
+        "raw_rate": 0.178,
+        "pooled_rate": 0.163,
+        "pooled_95": [
+          0.1,
+          0.236
+        ]
+      },
+      {
+        "category": "State Management",
+        "sessions": 90,
+        "with_gap": 14,
+        "raw_rate": 0.156,
+        "pooled_rate": 0.145,
+        "pooled_95": [
+          0.086,
+          0.216
+        ]
+      },
+      {
+        "category": "Testing",
+        "sessions": 180,
+        "with_gap": 22,
+        "raw_rate": 0.122,
+        "pooled_rate": 0.119,
+        "pooled_95": [
+          0.078,
+          0.168
+        ]
+      },
+      {
+        "category": "File Storage",
+        "sessions": 135,
+        "with_gap": 16,
+        "raw_rate": 0.119,
+        "pooled_rate": 0.115,
+        "pooled_95": [
+          0.07,
+          0.17
+        ]
+      },
+      {
+        "category": "CI/CD",
+        "sessions": 180,
+        "with_gap": 21,
+        "raw_rate": 0.117,
+        "pooled_rate": 0.114,
+        "pooled_95": [
+          0.074,
+          0.162
+        ]
+      },
+      {
+        "category": "Observability",
+        "sessions": 180,
+        "with_gap": 18,
+        "raw_rate": 0.1,
+        "pooled_rate": 0.099,
+        "pooled_95": [
+          0.062,
+          0.144
+        ]
+      },
+      {
+        "category": "Deployment",
+        "sessions": 135,
+        "with_gap": 12,
+        "raw_rate": 0.089,
+        "pooled_rate": 0.089,
+        "pooled_95": [
+          0.05,
+          0.138
+        ]
+      },
+      {
+        "category": "Real-time",
+        "sessions": 90,
+        "with_gap": 6,
+        "raw_rate": 0.067,
+        "pooled_rate": 0.071,
+        "pooled_95": [
+          0.031,
+          0.127
+        ]
+      },
+      {
+        "category": "ORM/Database Tools",
+        "sessions": 90,
+        "with_gap": 6,
+        "raw_rate": 0.067,
+        "pooled_rate": 0.071,
+        "pooled_95": [
+          0.031,
+          0.126
+        ]
+      },
+      {
+        "category": "Forms & Validation",
+        "sessions": 90,
+        "with_gap": 6,
+        "raw_rate": 0.067,
+        "pooled_rate": 0.071,
+        "pooled_95": [
+          0.031,
+          0.126
+        ]
+      },
+      {
+        "category": "Caching",
+        "sessions": 90,
+        "with_gap": 5,
+        "raw_rate": 0.056,
+        "pooled_rate": 0.062,
+        "pooled_95": [
+          0.025,
+          0.114
+        ]
+      },
+      {
+        "category": "Feature Flags",
+        "sessions": 135,
+        "with_gap": 7,
+        "raw_rate": 0.052,
+        "pooled_rate": 0.057,
+        "pooled_95": [
+          0.026,
+          0.098
+        ]
+      },
+      {
+        "category": "API Layer",
+        "sessions": 135,
+        "with_gap": 5,
+        "raw_rate": 0.037,
+        "pooled_rate": 0.044,
+        "pooled_95": [
+          0.018,
+          0.082
+        ]
+      },
+      {
+        "category": "Payments",
+        "sessions": 90,
+        "with_gap": 3,
+        "raw_rate": 0.033,
+        "pooled_rate": 0.044,
+        "pooled_95": [
+          0.014,
+          0.09
+        ]
+      },
+      {
+        "category": "Authentication",
+        "sessions": 135,
+        "with_gap": 2,
+        "raw_rate": 0.015,
+        "pooled_rate": 0.025,
+        "pooled_95": [
+          0.006,
+          0.055
+        ]
+      },
+      {
+        "category": "Package Manager",
+        "sessions": 135,
+        "with_gap": 1,
+        "raw_rate": 0.007,
+        "pooled_rate": 0.018,
+        "pooled_95": [
+          0.003,
+          0.044
+        ]
+      },
+      {
+        "category": "Background Jobs",
+        "sessions": 90,
+        "with_gap": 0,
+        "raw_rate": 0.0,
+        "pooled_rate": 0.016,
+        "pooled_95": [
+          0.002,
+          0.046
+        ]
+      }
+    ]
+  },
+  "unseen_products": {
+    "distinct_names_seen": 1812,
+    "named_once": 942,
+    "named_twice": 269,
+    "chao1_distinct_names": 3461,
+    "good_turing_coverage": 0.923,
+    "session_name_pairs": 12187,
+    "share_of_pairs_in_candidate_list": 0.384,
+    "candidate_list_size": 126
   }
 }

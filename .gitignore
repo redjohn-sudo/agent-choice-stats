@@ -5,3 +5,7 @@ data/runs/
 *.bak
 judge_gap/misses.csv
 roles/items.jsonl
+recapture/lines.json
+recapture/batches.jsonl
+recapture/only_reader.tsv
+recapture/pilot_out.jsonl

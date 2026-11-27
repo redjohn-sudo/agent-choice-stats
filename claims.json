@@ -109,6 +109,69 @@
       "note": "Claude Code sorted the 299 lines",
       "key": "roles.lines",
       "value": 299
+    },
+    {
+      "note": "232 of 2,430 sessions have at least one missed product (9.5%",
+      "key": "recapture.sessions_with_gap_share",
+      "value": 0.095
+    },
+    {
+      "note": "95% interval of 7.8% to 11.3%",
+      "key": "recapture.sessions_with_gap_95_interval",
+      "value": [
+        0.078,
+        0.113
+      ]
+    },
+    {
+      "note": "read the 39,121 distinct lines",
+      "key": "recapture_prepare.unique_lines",
+      "value": 39121
+    },
+    {
+      "note": "60 lines per request, 48 requests at a time",
+      "key": "recapture_run.concurrency",
+      "value": 48
+    },
+    {
+      "note": "(123.6 seconds)",
+      "key": "recapture_run.seconds",
+      "value": 123.6
+    },
+    {
+      "note": "The reader found 206 misses",
+      "key": "recapture.found_by_reader",
+      "value": 206
+    },
+    {
+      "note": "190 of them also found by the check",
+      "key": "recapture.found_by_both",
+      "value": 190
+    },
+    {
+      "note": "The Chapman estimate is about 324",
+      "key": "recapture.chapman_estimate",
+      "value": 324
+    },
+    {
+      "note": "the check finds roughly 92% of them",
+      "key": "recapture.check_share_of_estimate",
+      "value": 0.92
+    },
+    {
+      "note": "The 16 the reader found alone",
+      "key": "recapture.only_reader",
+      "value": 16
+    },
+    {
+      "note": "1,812 / ≈ 3,461",
+      "key": "unseen_products.distinct_names_seen",
+      "value": 1812
+    },
+    {
+      "note": "1,812 / ≈ 3,461",
+      "key": "unseen_products.chao1_distinct_names",
+      "value": 3461
     }
   ],
   "quoted": [

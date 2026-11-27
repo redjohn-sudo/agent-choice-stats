@@ -29,3 +29,20 @@ def test_no_winner_when_nothing_changed():
         a = sum(rng.random() < .5 for _ in range(200))
         wins += sign_test(a, 200 - a) < .05
     assert 0.03 < wins / 4000 < 0.07
+
+
+def test_chapman_matches_hand_computation():
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "recapture"))
+    from estimate import chapman
+    # 299 and 206 found, 190 by both: (300 * 207) / 191 - 1
+    assert abs(chapman(299, 206, 190) - (300 * 207 / 191 - 1)) < 1e-12
+    # two detectors that always agree estimate exactly what they found
+    assert abs(chapman(50, 50, 50) - 50) < 1e-12
+
+
+def test_beta_binomial_marginal_is_a_probability():
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "models"))
+    from category_rates import marginal
+    # summing P(k | n=5) over k = 0..5 gives 1 once binomial coefficients are added back
+    total = sum(math.comb(5, k) * math.exp(marginal(2.0, 3.0, [(k, 5)])) for k in range(6))
+    assert abs(total - 1) < 1e-9

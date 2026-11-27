@@ -12,6 +12,12 @@ Named is not the same as raised. `roles/guide.md` is a short guide for sorting e
 proposed, rejected or passing mention; `roles/labels_claude.json` is labels for all 299 written by Claude Code, a single reader that is not human,
 (186 proposed, 29 rejected, 84 mentions). A second, blind reader has not been done yet.
 
+How much does the check miss? `recapture/` runs a second, independent reader (a model reading
+bare lines through `reader.ts`, 653 requests, 48 at a time, about two minutes) and combines both
+with the Chapman capture-recapture estimator: about 324 misses in total, so the check finds about
+92%. `models/category_rates.py` pools the per-category rates (beta-binomial, empirical Bayes) and
+`models/unseen_products.py` estimates how many distinct names agents use (Chao1, Good-Turing).
+
 The note in [`docs/note.html`](docs/note.html) explains the rules, the results and the limits. Every
 measured number in it is recomputed by this repository, and every quoted one is checked against
 the page it comes from.
@@ -21,6 +27,8 @@ the page it comes from.
 ```sh
 python3 -m venv .venv && .venv/bin/pip install numpy pytest
 scripts/fetch_runs.sh          # public Claude Code runs, pinned commit
+# optional, to redo the second reader (needs NEBIUS_API_KEY; its output is committed):
+#   .venv/bin/python recapture/prepare.py && node recapture/reader.ts && .venv/bin/python recapture/sanitize.py
 .venv/bin/python reproduce.py  # writes results/numbers.json and judge_gap/misses.csv
 .venv/bin/python -m pytest -q
 ```
@@ -57,6 +65,10 @@ The count is a lower bound: anything the rules cannot prove is left out.
 | --- | --- |
 | `judge_gap/check.py` | missed products per run, with lines; undercount per product |
 | `roles/count.py` | counts from the role labels |
+| `recapture/prepare.py`, `recapture/reader.ts` | distinct lines in batches; the second reader (Node, no dependencies) |
+| `recapture/estimate.py` | Chapman estimate and cluster bootstrap intervals |
+| `models/category_rates.py` | per-category gap rates with partial pooling |
+| `models/unseen_products.py` | Chao1 and Good-Turing on the names agents use |
 | `analysis/clustering.py` | dependence inside repository + prompt groups, design effect |
 | `analysis/false_winner.py` | false winner rate at a true tie, grouped vs. independent runs |
 | `analysis/paired.py` | paired vs. unpaired comparison of two model versions |

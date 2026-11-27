@@ -13,6 +13,11 @@ STEPS = {
     "false_winner": "analysis/false_winner.py",
     "judge_gap": "judge_gap/check.py",
     "roles": "roles/count.py",
+    "recapture_prepare": "recapture/prepare.py",
+    "recapture": "recapture/estimate.py",
+    "recapture_run": "recapture/run_log.py",
+    "category_rates": "models/category_rates.py",
+    "unseen_products": "models/unseen_products.py",
 }
 
 
